@@ -2175,36 +2175,54 @@ document.addEventListener("selectionchange",()=>{
 });
 function selSpeak(){if(!SEL_TXT)return;toggleSpeak($("#selspk"),SEL_TXT)}
 function selCopy(){if(!SEL_TXT)return;copy(SEL_TXT);hideSelBar()}
+const STORY_IDX=new WeakMap();
+function storyIndex(st){
+  let ix=STORY_IDX.get(st);if(ix)return ix;
+  const nq=x=>String(x||"").replace(/[\u2018\u2019]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g,"").toLowerCase();
+  const items=[];let full="";
+  st.paras.forEach((pt,pi)=>{
+    const en=splitStorySents(String(pt||"")).map(x=>x.trim()).filter(Boolean);
+    const arP=String((st.arParas&&st.arParas[pi])||"").trim();
+    const arS=splitStorySents(arP).map(x=>x.trim()).filter(Boolean);
+    const aligned=en.length===arS.length;
+    en.forEach((e,si)=>{
+      const t=nq(e);
+      items.push({pi,si,a:full.length,b:full.length+t.length,ar:aligned?arS[si]:null,arP,n:en.length});
+      full+=t;
+    });
+  });
+  ix={full,items,nq};STORY_IDX.set(st,ix);return ix;
+}
 function findStoryAr(txt){
   try{
-    const nq=x=>String(x||"").replace(/[\u2018\u2019]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s/g," ");
-    const q=nq(txt).replace(/ +/g," ").trim().toLowerCase();
-    if(q.length<3)return null;
     const reg=window.AFAQ_STORIES||{};
+    const q0=String(txt||"").replace(/[\u2018\u2019]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g,"").toLowerCase();
+    if(q0.length<4)return null;
     for(const lv of Object.keys(reg)){
       const list=reg[lv];if(!Array.isArray(list))continue;
       for(const st of list){
         if(!st||!Array.isArray(st.arParas)||!Array.isArray(st.paras))continue;
-        for(let i=0;i<st.paras.length;i++){
-          const en=String(st.paras[i]||""),ar=String(st.arParas[i]||"").trim();
-          if(!ar)continue;
-          const k=nq(en).toLowerCase().indexOf(q);
-          if(k<0)continue;
-          const end=k+q.length;
-          const enS=splitStorySents(en),arS=splitStorySents(ar).map(x=>x.trim()).filter(Boolean);
-          const whole=q.length>=en.trim().length*0.85;
-          if(whole)return{text:ar,label:"ترجمة الفقرة كاملة من القصة:"};
-          if(enS.length===arS.length){
-            let pos=0,idx=[];
-            enS.forEach((x,n)=>{const a=pos,b=pos+x.length;pos=b;if(a<end&&b>k)idx.push(n)});
-            if(idx.length){
-              const txtAr=idx.map(n=>arS[n]).join(" ");
-              const exact=idx.length===1&&q.length>=enS[idx[0]].trim().length*0.9;
-              return{text:txtAr,label:exact?"":"ترجمة الجملة كاملة من القصة:"};
-            }
-          }
-          return{text:ar,label:"ترجمة الفقرة التي تحتوي النص المحدد:"};
+        const ix=storyIndex(st);
+        const k=ix.full.indexOf(q0);
+        if(k<0)continue;
+        const end=k+q0.length;
+        const hit=ix.items.filter(it=>it.a<end&&it.b>k);
+        if(!hit.length)continue;
+        const parts=[];const seenP=new Set();
+        let usedPara=false;
+        for(const it of hit){
+          if(it.ar){parts.push(it.ar)}
+          else if(!seenP.has(it.pi)){seenP.add(it.pi);parts.push(it.arP);usedPara=true}
         }
+        const out=parts.filter(Boolean).join(" ");
+        if(!out)continue;
+        const single=hit.length===1;
+        const exact=single&&!usedPara&&q0.length>=(hit[0].b-hit[0].a)*0.9;
+        const whole=hit.length>=2&&hit[0].a>=k-1&&hit[hit.length-1].b<=end+1;
+        let label="";
+        if(usedPara)label="ترجمة الفقرة التي تحتوي النص المحدد:";
+        else if(!exact)label=single?"ترجمة الجملة كاملة من القصة:":"ترجمة الجمل كاملة من القصة:";
+        return{text:out,label};
       }
     }
   }catch(e){}
