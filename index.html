@@ -32,7 +32,7 @@
   color-scheme:dark
 }
 *{box-sizing:border-box}
-html,body{overscroll-behavior-y:none}
+html,body{overscroll-behavior:none;overscroll-behavior-y:none}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,'Segoe UI',Tahoma,sans-serif;-webkit-tap-highlight-color:transparent}
 button,select,input,textarea{font-family:inherit;font-size:14px;color:inherit}
 button{cursor:pointer;border:1px solid var(--bd);background:var(--s2);border-radius:10px;padding:8px 13px;font-weight:500;touch-action:manipulation}
@@ -11953,7 +11953,12 @@ function buildShell(){
   cur=mkSession();sessions.unshift(cur);
   lsSet("reader_seen",Date.now());setInterval(()=>lsSet("reader_seen",Date.now()),20000);
   matchMedia("(prefers-color-scheme:dark)").addEventListener("change",applyS);
-  if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(()=>0);
+  if("serviceWorker"in navigator){
+    const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!hadCtl||reloaded)return;reloaded=true;location.reload()});
+    navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).then(r=>{try{r.update()}catch(e){}}).catch(()=>0);
+    document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>0)}});
+  }
   buildShell();applyLang();renderFeed();tab("home");
   scheduleDailyNotif();
   document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")checkDailyNotif()});
