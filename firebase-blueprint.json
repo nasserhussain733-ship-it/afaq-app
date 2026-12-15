@@ -1,0 +1,135 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Private user account identity and authentication metadata for Afaq PWA.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Authentication user UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "User email address.",
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "provider": {
+          "type": "string",
+          "description": "Authentication provider identifier.",
+          "enum": ["google", "apple", "password"]
+        },
+        "photoURL": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional profile photo URL.",
+          "maxLength": 1024
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Account record creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last account update timestamp."
+        }
+      },
+      "required": ["uid", "email", "displayName", "provider", "createdAt", "updatedAt"]
+    },
+    "UserProgressBundle": {
+      "title": "UserProgressBundle",
+      "description": "Unified cloud sync bundle containing mastered words, saved vocabulary, story progress, grammar progress, study plans, and learner profile.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "schemaVersion": {
+          "type": "integer",
+          "description": "Bundle schema version number."
+        },
+        "bundleRevision": {
+          "type": "integer",
+          "description": "Monotonically incremented sync revision counter."
+        },
+        "profile": {
+          "type": "object",
+          "description": "Learner display name, active level, and compressed avatar."
+        },
+        "settings": {
+          "type": "object",
+          "description": "Reading, theme, and speech preferences."
+        },
+        "studyPlan": {
+          "type": "object",
+          "description": "Selected study preset, weekly schedule, and today task completions."
+        },
+        "notifications": {
+          "type": "object",
+          "description": "Daily reminder time and opt-in state."
+        },
+        "progress": {
+          "type": "object",
+          "description": "Unified mastered words, vocab, stories, grammar, daily log, and month plans."
+        },
+        "summary": {
+          "type": "object",
+          "description": "Computed completion totals snapshot."
+        },
+        "lastDeviceLabel": {
+          "type": "string",
+          "description": "Friendly label of the last synced device.",
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "First cloud sync timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Latest cloud sync timestamp."
+        }
+      },
+      "required": [
+        "uid",
+        "schemaVersion",
+        "bundleRevision",
+        "profile",
+        "settings",
+        "studyPlan",
+        "notifications",
+        "progress",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "Private user authentication account record owned strictly by userId."
+    },
+    "/users/{userId}/sync/{docId}": {
+      "schema": { "$ref": "#/entities/UserProgressBundle" },
+      "description": "Private cloud backup and cross-device progress bundle document (docId = 'progress')."
+    }
+  }
+}

@@ -1,0 +1,132 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: deny all reads and writes by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    function isValidUserAccount(data, userId) {
+      return data is map
+        && data.keys().hasAll(['uid', 'email', 'displayName', 'provider', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'provider', 'photoURL', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.email is string && data.email.size() <= 200
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.provider in ['google', 'apple', 'password']
+        && (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 1024))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidProfileMap(p) {
+      return p is map
+        && p.keys().hasOnly(['name', 'level', 'avatar', 'updatedAt'])
+        && (!('name' in p) || (p.name is string && p.name.size() <= 80))
+        && (!('level' in p) || (p.level in ['A1', 'A2', 'B1', 'B2']))
+        && (!('avatar' in p) || (p.avatar is string && p.avatar.size() <= 120000))
+        && (!('updatedAt' in p) || (p.updatedAt is int || p.updatedAt is float));
+    }
+
+    function isValidProgressMap(prog) {
+      return prog is map
+        && prog.keys().hasAll(['mastered', 'vocab', 'stories', 'grammar', 'daily', 'monthPlan'])
+        && prog.keys().hasOnly(['mastered', 'vocab', 'stories', 'grammar', 'daily', 'monthPlan'])
+        && prog.mastered is map && prog.mastered.size() <= 4500
+        && prog.vocab is list && prog.vocab.size() <= 4500
+        && (prog.vocab.size() == 0 || prog.vocab[0] is map)
+        && prog.stories is map && prog.stories.size() <= 300
+        && prog.grammar is map && prog.grammar.size() <= 100
+        && prog.daily is map && prog.daily.size() <= 20
+        && prog.monthPlan is map && prog.monthPlan.size() <= 400;
+    }
+
+    function isValidProgressBundle(data, userId) {
+      return data is map
+        && data.keys().hasAll([
+          'uid', 'schemaVersion', 'bundleRevision',
+          'profile', 'settings', 'studyPlan', 'notifications',
+          'progress', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'schemaVersion', 'bundleRevision',
+          'profile', 'settings', 'studyPlan', 'notifications',
+          'progress', 'summary', 'lastDeviceLabel',
+          'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.schemaVersion is int && data.schemaVersion >= 1 && data.schemaVersion <= 10
+        && data.bundleRevision is int && data.bundleRevision >= 1 && data.bundleRevision <= 10000000
+        && isValidProfileMap(data.profile)
+        && data.settings is map && data.settings.size() <= 30
+        && data.studyPlan is map && data.studyPlan.size() <= 20
+        && data.notifications is map && data.notifications.size() <= 15
+        && isValidProgressMap(data.progress)
+        && (!('summary' in data) || (data.summary is map && data.summary.size() <= 15))
+        && (!('lastDeviceLabel' in data) || (data.lastDeviceLabel is string && data.lastDeviceLabel.size() <= 120))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false;
+      allow create: if isOwner(userId)
+        && isValidUserAccount(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidUserAccount(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'email', 'provider', 'photoURL', 'updatedAt'
+        ]);
+      allow delete: if isOwner(userId);
+
+      match /sync/{docId} {
+        allow get: if isOwner(userId) && docId == 'progress';
+        allow list: if false;
+        allow create: if isOwner(userId)
+          && docId == 'progress'
+          && isValidProgressBundle(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isOwner(userId)
+          && docId == 'progress'
+          && isValidProgressBundle(incoming(), userId)
+          && incoming().uid == existing().uid
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'schemaVersion', 'bundleRevision',
+            'profile', 'settings', 'studyPlan', 'notifications',
+            'progress', 'summary', 'lastDeviceLabel', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && docId == 'progress';
+      }
+    }
+  }
+}
