@@ -32,7 +32,7 @@
   color-scheme:dark
 }
 *{box-sizing:border-box}
-html,body{overscroll-behavior-y:auto}
+html,body{overscroll-behavior-y:none}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,'Segoe UI',Tahoma,sans-serif;-webkit-tap-highlight-color:transparent}
 button,select,input,textarea{font-family:inherit;font-size:14px;color:inherit}
 button{cursor:pointer;border:1px solid var(--bd);background:var(--s2);border-radius:10px;padding:8px 13px;font-weight:500;touch-action:manipulation}
@@ -85,6 +85,14 @@ html.story-lock .sheet{bottom:calc(56px + env(safe-area-inset-bottom));width:min
 .phrase-ar{font-size:15.5px;font-weight:700;direction:rtl;text-align:right;line-height:1.5;color:var(--tx)}
 .phrase-note{font-size:12px;color:var(--mu);direction:rtl;text-align:right;line-height:1.45}
 .ex{font-size:12.5px;color:var(--mu);direction:ltr;text-align:left;background:var(--s2);border-radius:8px;padding:6px 9px;margin-top:6px;line-height:1.55;max-height:5.5em;overflow-y:auto}
+.off-tr-box{margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--s2);border:1px solid var(--bd);display:flex;flex-direction:column;gap:8px;direction:rtl;text-align:right}
+.off-tr-note{font-size:12.5px;line-height:1.55;color:var(--mu);font-weight:600}
+.off-tr-note.warn{color:var(--tx)}
+.off-vocab-hdr{font-size:12px;font-weight:700;color:var(--ac);padding-top:6px;border-top:1px solid var(--bd)}
+.off-vocab-list{display:flex;flex-direction:column;gap:5px}
+.off-vocab-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:6px 9px;border-radius:9px;background:var(--card);border:1px solid var(--bd)}
+.off-vocab-en{font-family:Literata,Georgia,serif;font-weight:700;font-size:13.5px;color:var(--tx);direction:ltr;text-align:left;flex:none;max-width:46%;overflow-wrap:anywhere}
+.off-vocab-ar{font-size:13px;font-weight:600;color:var(--ac);direction:rtl;text-align:right;flex:1;min-width:0;line-height:1.45}
 .sheet .row{margin-top:7px;gap:6px}
 .sheet .row button{padding:6px 10px;font-size:12.5px}
 .skel{height:16px;border-radius:6px;background:var(--s2);margin:6px 0;animation:p 1s infinite alternate}@keyframes p{to{opacity:.4}}
@@ -1232,7 +1240,13 @@ const I18N={
     expandPhraseBtn:"✂️ تحديد عبارة",expandPhraseHint:"المس الكلمة الأخيرة لتوسيع التحديد",
     phraseCtxLbl:"🔗 تعبير مترابط في السياق",wordSoloLbl:"معنى الكلمة منفردة:",
     savePhraseBtn:"★ حفظ التعبير",phraseSavedToast:"⭐ تم حفظ التعبير في كلماتك",
-    offlineApproxNote:"ترجمة سياقية مبسطة دون إنترنت:",
+    offlineApproxNote:"أبرز الكلمات والعبارات المتاحة دون إنترنت:",
+    offlineSentenceNeedNet:"وضع عدم الاتصال: ترجمة الجملة الكاملة تتطلب اتصالاً بالإنترنت.",
+    onlineSentenceFailFallback:"تعذّرت ترجمة الجملة الكاملة الآن. تحقق من الاتصال أو حاول مجدداً.",
+    offlineKeyVocabHdr:"معاني أبرز الكلمات والعبارات:",
+    offlineNoVocabHint:"لترجمة هذه العبارة كاملةً يلزم توفر اتصال بالإنترنت، ويمكنك لمس أي كلمة منفردة لعرض معناها.",
+    trOfflineNeedNetErr:"وضع عدم الاتصال: ترجمة الجملة الكاملة تتطلب اتصالاً بالإنترنت",
+    retryTrParaBtn:"↻ إعادة ترجمة الفقرة",
     stop:"⏹️ إيقاف",ttsUnsupported:"النطق غير مدعوم في هذا المتصفح",
     histTitle:"سجل المحادثات",histSearch:"بحث في المحادثات…",noHistMatch:"لا نتائج مطابقة.",noHistYet:"لا توجد محادثات محفوظة بعد.",
     vocabTitle:"كلماتي المحفوظة",vocabSearch:"بحث في الكلمات والملاحظات…",exportCsv:"تصدير CSV",
@@ -1694,18 +1708,47 @@ function parseMyMemoryResponse(d){
   )return null;
   return tr;
 }
-async function myMemoryTr(text,langPair="en|ar"){
-  const parts=[],raw=String(text||"").trim();
-  if(!raw)return"";
-  if(raw.length<=450)parts.push(raw);
-  else{
-    let buf="";
-    for(const s of sentsOf(raw)){
-      if((buf+" "+s).length>440&&buf){parts.push(buf.trim());buf=s}else buf+=" "+s;
-    }
-    if(buf.trim())parts.push(buf.trim());
+function splitTrChunks(raw,maxLen=1000){
+  const parts=[],clean=String(raw||"").trim();
+  if(!clean)return parts;
+  if(clean.length<=maxLen){parts.push(clean);return parts}
+  let buf="";
+  for(const s of sentsOf(clean)){
+    if((buf+" "+s).length>maxLen&&buf){parts.push(buf.trim());buf=s}
+    else buf+=(buf?" ":"")+s;
   }
-  const out=[];
+  if(buf.trim())parts.push(buf.trim());
+  return parts;
+}
+async function googleGtxTr(text,langPair="en|ar"){
+  const[sl,tl]=String(langPair||"en|ar").split("|");
+  const parts=splitTrChunks(text,1000),out=[];
+  for(const p of parts){
+    const url="https://translate.googleapis.com/translate_a/single?client=gtx&sl="+encodeURIComponent(sl||"en")+"&tl="+encodeURIComponent(tl||"ar")+"&dt=t&q="+encodeURIComponent(p);
+    const resp=await fetch(url);
+    if(!resp.ok)throw new Error(t("trUnavailableErr"));
+    const d=await resp.json();
+    if(!Array.isArray(d)||!Array.isArray(d[0]))throw new Error(t("trUnavailableErr"));
+    const segs=d[0].map(s=>Array.isArray(s)&&typeof s[0]==="string"?s[0]:"").join("").trim();
+    if(!segs||(langPair==="en|ar"&&isSameLatinEcho(p,segs)))throw new Error(t("trUnavailableErr"));
+    out.push(segs);
+  }
+  return out.join(" ").trim();
+}
+async function serverTranslateTr(text,langPair="en|ar"){
+  const[sl,tl]=String(langPair||"en|ar").split("|");
+  const resp=await fetch("/api/translate",{
+    method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({text:String(text||"").trim(),from:sl||"en",to:tl||"ar"})
+  });
+  const d=await resp.json().catch(()=>({}));
+  const txt=d&&typeof d.text==="string"?d.text.trim():"";
+  if(!resp.ok||!txt||(langPair==="en|ar"&&isSameLatinEcho(text,txt)))throw new Error(d.error||t("trUnavailableErr"));
+  return txt;
+}
+async function myMemoryTr(text,langPair="en|ar"){
+  const parts=splitTrChunks(text,440),out=[];
+  if(!parts.length)return"";
   for(const p of parts){
     let resp,d;
     try{
@@ -1716,13 +1759,18 @@ async function myMemoryTr(text,langPair="en|ar"){
       throw new Error(t("trUnavailableErr"));
     }
     const tr=parseMyMemoryResponse(d);
-    if(!resp.ok||!tr){
+    if(!resp.ok||!tr||(langPair==="en|ar"&&isSameLatinEcho(p,tr))){
       console.warn("MyMemory invalid response:",d&&d.responseStatus,d&&d.responseData&&d.responseData.translatedText);
       throw new Error(t("trUnavailableErr"));
     }
     out.push(tr);
   }
   return out.join(" ");
+}
+async function onlineFallbackTr(text,langPair="en|ar"){
+  try{const g=await googleGtxTr(text,langPair);if(g)return g}catch(e){}
+  try{const sv=await serverTranslateTr(text,langPair);if(sv)return sv}catch(e){}
+  return myMemoryTr(text,langPair);
 }
 const passCache=new Map();
 async function translatePassage(text,langPair="en|ar"){
@@ -1732,6 +1780,17 @@ async function translatePassage(text,langPair="en|ar"){
   if(langPair==="en|ar"){
     const phr=lookupPhrase(clean);
     if(phr&&phr.meaning){passCache.set(ck,phr.meaning);return phr.meaning}
+    if(!/\s/.test(clean)){
+      const pn=properNounLookup(clean,clean);
+      if(pn&&pn.meaning){passCache.set(ck,pn.meaning);return pn.meaning}
+    }
+  }
+  if(navigator.onLine===false){
+    if(langPair==="en|ar"&&!/\s/.test(clean)){
+      const loc=localDictLookup(clean);
+      if(loc&&loc.meaning){passCache.set(ck,loc.meaning);return loc.meaning}
+    }
+    throw new Error(t("trOfflineNeedNetErr"));
   }
   let res="";
   try{
@@ -1739,28 +1798,23 @@ async function translatePassage(text,langPair="en|ar"){
     const prompt=langPair==="ar|en"
       ?"Translate this Arabic text into natural English. Output only the translation:\n\n"
       :(wc<=8
-        ?"Translate this English phrase or expression into accurate, natural Arabic according to its idiomatic contextual meaning (not word-for-word literal parts). Output only the Arabic translation:\n\n"
-        :"Translate this English text into natural Arabic. Output only the translation:\n\n");
-    res=(await gemini([{text:prompt+clean}])).trim();
+        ?"Translate this English phrase or expression into accurate, natural, coherent Arabic according to its idiomatic contextual meaning (never word-for-word literal parts). Output only the Arabic translation:\n\n"
+        :"Translate this English text into fluent, coherent, natural Arabic. Output only the Arabic translation:\n\n");
+    const gm=(await gemini([{text:prompt+clean}])).trim();
+    if(gm&&(langPair!=="en|ar"||!isSameLatinEcho(clean,gm)))res=gm;
   }catch(e){
     console.warn("Gemini translatePassage error:",e);
     res="";
+  }
+  if(!res){
+    try{res=await onlineFallbackTr(clean,langPair)}
+    catch(e){res=""}
   }
   if(!res&&langPair==="en|ar"&&!/\s/.test(clean)){
     const loc=localDictLookup(clean);
     if(loc&&loc.meaning)res=loc.meaning;
   }
-  if(!res){
-    try{res=await myMemoryTr(clean,langPair)}
-    catch(e){
-      if(langPair==="en|ar"){
-        const off=offlinePhraseApprox(clean);
-        if(off)return off.text;
-      }
-      throw e;
-    }
-  }
-  if(!res)throw new Error(t("trUnavailableErr"));
+  if(!res)throw new Error(navigator.onLine===false?t("trOfflineNeedNetErr"):t("trUnavailableErr"));
   passCache.set(ck,res);return res;
 }
 const cache=new Map();
@@ -1781,9 +1835,9 @@ async function translate(word,sen){
   }catch(err){
     console.warn("Gemini translate error:",err);
     r=localDictLookup(word,sen);
-    if(!r){
+    if(!r&&navigator.onLine!==false){
       try{
-        const tr=await myMemoryTr(word,"en|ar");
+        const tr=await onlineFallbackTr(word,"en|ar");
         if(tr&&!isSameLatinEcho(word,tr))r={meaning:tr,fallback:true};
       }catch(e){}
     }
@@ -2002,9 +2056,19 @@ function openTextParaSheet(b,pi,par){
   const tp=b.trp||(b.tr?b.tr.split(/\n+/):null);
   if(tp&&tp[pi]){const a=mk("div","ctx",tp[pi]);a.dir="rtl";a.style.marginTop="6px";sh.append(a)}
   else{
-    const btn=mk("button","pri",t("trParaBtn"));btn.style.marginTop="8px";
-    btn.onclick=async()=>{btn.disabled=true;btn.textContent="⏳ …";try{const x=await translatePassage(par);const a=mk("div","ctx",x);a.dir="rtl";a.style.marginTop="6px";btn.replaceWith(a)}catch(er){btn.disabled=false;btn.textContent=t("trParaBtn");toast("❌ "+er.message)}};
-    sh.append(btn);
+    const btn=mk("button","pri",t("trParaBtn")),fb=mk("div");btn.style.marginTop="8px";
+    btn.onclick=async()=>{
+      btn.disabled=true;btn.textContent="⏳ …";fb.innerHTML="";
+      try{
+        const x=await translatePassage(par);
+        const a=mk("div","ctx",x);a.dir="rtl";a.style.marginTop="6px";fb.remove();btn.replaceWith(a);
+      }catch(er){
+        btn.disabled=false;btn.textContent=t("retryTrParaBtn");
+        renderOfflineVocabBlock(fb,offlineExtractVocab(par),navigator.onLine===false);
+        toast("❌ "+er.message);
+      }
+    };
+    sh.append(btn,fb);
   }
 }
 let SEL_TXT="";
@@ -2132,34 +2196,53 @@ async function selTranslate(){
     saveVocab();if(typeof syncWordsView==="function")syncWordsView();
   };
   try{
-    const phr=lookupPhrase(txt);
-    let tr="",note="",metaParts=[];
+    const cleanTxt=String(txt||"").trim();
+    const isSingle=/^\S+$/.test(cleanTxt);
+    const phr=lookupPhrase(cleanTxt);
+    let tr="",note="",metaParts=[],offFallback=null;
     if(phr&&phr.meaning){
       tr=phr.meaning;
       note=phr.context||"";
       if(phr.pos)metaParts.push(phr.pos);
+    }else if(isSingle){
+      const one=navigator.onLine===false
+        ?(properNounLookup(cleanTxt,cleanTxt)||localDictLookup(cleanTxt,cleanTxt)||unlistedNameOrWordFallback(cleanTxt,cleanTxt))
+        :await translate(cleanTxt,cleanTxt);
+      if(one&&one.meaning){
+        tr=one.meaning;
+        note=one.context||"";
+        if(one.ipa)metaParts.push(one.ipa);
+        if(one.pos)metaParts.push(one.pos);
+      }else throw new Error(t("trOfflineNeedNetErr"));
     }else if(navigator.onLine===false){
-      const off=offlinePhraseApprox(txt);
-      if(off){tr=off.text;note=off.note||""}
-      else tr=await translatePassage(txt);
+      offFallback=offlineExtractVocab(cleanTxt);
     }else{
-      try{tr=await translatePassage(txt)}
-      catch(e){
-        const off=offlinePhraseApprox(txt);
-        if(off){tr=off.text;note=off.note||""}
-        else throw e;
-      }
+      try{tr=await translatePassage(cleanTxt,"en|ar")}
+      catch(e){offFallback=offlineExtractVocab(cleanTxt)}
     }
-    savedMeaning=tr;
     outBox.innerHTML="";
-    if(metaParts.length){const tg=mk("div","tag",metaParts.join(" · "));tg.style.marginTop="6px";outBox.append(tg)}
-    const a=mk("div","mean",tr);a.dir="rtl";a.style.marginTop="6px";a.style.fontSize="16px";a.style.lineHeight="1.65";
-    outBox.append(a);
-    if(note){const nt=mk("div","ctx",note);nt.dir="rtl";outBox.append(nt)}
-    cp.onclick=()=>copy(tr);
-    const r=mk("div","row");r.append(cp);
-    outBox.append(r);
+    if(tr){
+      savedMeaning=tr;
+      stBtn.hidden=false;
+      if(metaParts.length){const tg=mk("div","tag",metaParts.join(" · "));tg.style.marginTop="6px";outBox.append(tg)}
+      const a=mk("div","mean",tr);a.dir="rtl";a.style.marginTop="6px";a.style.fontSize="16px";a.style.lineHeight="1.65";
+      outBox.append(a);
+      if(note){const nt=mk("div","ctx",note);nt.dir="rtl";outBox.append(nt)}
+      cp.onclick=()=>copy(tr);
+      const r=mk("div","row");r.append(cp);
+      outBox.append(r);
+    }else if(offFallback){
+      stBtn.hidden=true;
+      renderOfflineVocabBlock(outBox,offFallback,navigator.onLine===false);
+      if(offFallback.items&&offFallback.items.length){
+        cp.onclick=()=>copy(offFallback.items.map(it=>it.en+" - "+it.ar).join("\n"));
+        const r=mk("div","row");r.append(cp);outBox.append(r);
+      }
+    }else{
+      throw new Error(t("trUnavailableErr"));
+    }
   }catch(e){
+    stBtn.hidden=true;
     outBox.innerHTML="";outBox.append(mk("div","ctx","❌ "+e.message));
   }
 }
@@ -2242,7 +2325,12 @@ async function openWord(word,sen,node,ctx){
       if(arParaLocal){const d=mk("div","ctx",arParaLocal);d.dir="rtl";d.style.marginTop="6px";pb.replaceWith(d);return}
       pb.disabled=true;pb.textContent="⏳ …";
       try{const x=await translatePassage(parText);const d=mk("div","ctx",x);d.dir="rtl";d.style.marginTop="6px";pb.replaceWith(d)}
-      catch(e){pb.disabled=false;pb.textContent=t("trParaBtn").replace(/^🌐\s*/,"");toast("❌ "+e.message)}
+      catch(e){
+        pb.disabled=false;pb.textContent=t("trParaBtn").replace(/^🌐\s*/,"");
+        senTrBox.innerHTML="";senTrBox.hidden=false;
+        renderOfflineVocabBlock(senTrBox,offlineExtractVocab(parText),navigator.onLine===false);
+        toast("❌ "+e.message);
+      }
     };
     row.append(pb,ps);
   }
@@ -2251,12 +2339,15 @@ async function openWord(word,sen,node,ctx){
     tr.disabled=true;tr.textContent="⏳ …";
     try{
       const x=await translatePassage(sen);
-      senTrBox.textContent=x;senTrBox.hidden=false;tr.remove();
+      senTrBox.innerHTML="";senTrBox.textContent=x;senTrBox.hidden=false;tr.remove();
     }catch(e){
       if(localSen&&localSen.text){
-        senTrBox.textContent=localSen.text;senTrBox.hidden=false;tr.remove();
+        senTrBox.innerHTML="";senTrBox.textContent=localSen.text;senTrBox.hidden=false;tr.remove();
       }else{
-        tr.disabled=false;tr.textContent=t("trSen");toast("❌ "+e.message);
+        tr.disabled=false;tr.textContent=t("trSen");
+        senTrBox.innerHTML="";senTrBox.hidden=false;
+        renderOfflineVocabBlock(senTrBox,offlineExtractVocab(sen),navigator.onLine===false);
+        toast("❌ "+e.message);
       }
     }
   };
@@ -2450,12 +2541,22 @@ async function trChunk(pars,idxs,pro,ctx){
   while(todo.length&&att<3){
     att++;
     const body=todo.map(i=>"[["+i+"]] "+pars[i]).join("\n\n");
-    const{text,finish}=await geminiRaw([{text:trPrompt(body,pro,ctx)}],false,1,OUT_MAX);
-    let got=parseMarked(text).filter(([i])=>todo.includes(i));
-    if(!got.length&&todo.length===1){const t=text.replace(/```/g,"").replace(/^\s*\[\[\d+\]\]\s*/,"").trim();if(t)got=[[todo[0],t]]}
-    if(finish==="MAX_TOKENS"&&got.length){if(got.length===1&&todo.length===1)trunc=true;else got.pop()}
-    got.forEach(([i,t])=>{if(t)map[i]=t});
-    todo=todo.filter(i=>map[i]==null);
+    try{
+      const{text,finish}=await geminiRaw([{text:trPrompt(body,pro,ctx)}],false,1,OUT_MAX);
+      let got=parseMarked(text).filter(([i])=>todo.includes(i));
+      if(!got.length&&todo.length===1){const t=text.replace(/```/g,"").replace(/^\s*\[\[\d+\]\]\s*/,"").trim();if(t)got=[[todo[0],t]]}
+      if(finish==="MAX_TOKENS"&&got.length){if(got.length===1&&todo.length===1)trunc=true;else got.pop()}
+      got.forEach(([i,t])=>{if(t)map[i]=t});
+      todo=todo.filter(i=>map[i]==null);
+    }catch(err){
+      if(navigator.onLine===false)throw new Error(t("trOfflineNeedNetErr"));
+      for(const i of todo){
+        const tr=await onlineFallbackTr(pars[i],"en|ar").catch(()=>"");
+        if(tr)map[i]=tr;
+      }
+      todo=todo.filter(i=>map[i]==null);
+      if(todo.length)throw err;
+    }
   }
   return{map,trunc};
 }
@@ -3310,9 +3411,12 @@ async function doTr(){
   try{
     let txt,ex=null;
     if(toAr&&!/\s/.test(inp)){ex=await translate(inp,inp);if(!ex)throw new Error(t("trUnavailableErr"));txt=ex.meaning}
-    else{
-      try{txt=(await gemini([{text:(toAr?"Translate the following text into Arabic. Output only the translation:\n\n":"Translate the following Arabic text into English. If it is a single word, give up to 3 common English equivalents separated by ' • '. Output only the translation:\n\n")+inp}])).trim()}
-      catch(e){console.warn("Gemini doTr error:",e);txt=await myMemoryTr(inp,toAr?"en|ar":"ar|en")}
+    else if(toAr){
+      txt=await translatePassage(inp,"en|ar");
+    }else{
+      if(navigator.onLine===false)throw new Error(t("trOfflineNeedNetErr"));
+      try{txt=(await gemini([{text:"Translate the following Arabic text into natural English. If it is a single word, give up to 3 common English equivalents separated by ' • '. Output only the translation:\n\n"+inp}])).trim()}
+      catch(e){console.warn("Gemini doTr error:",e);txt=await onlineFallbackTr(inp,"ar|en")}
     }
     box.innerHTML="";const card=mk("div","card");card.style.margin="12px 0 0";
     const meta=ex&&[ex.ipa,ex.pos].filter(Boolean).join(" · ");if(meta)card.append(mk("div","tag",meta));
@@ -6700,32 +6804,98 @@ function matchPhraseInSentence(word,sen,node){
   return null;
 }
 
-function offlinePhraseApprox(text){
-  const toks=normPhraseTokens(text);
+const OFFLINE_NOISE_WORDS=new Set([
+  "a","an","the","and","or","but","nor","so","yet","if","as","than","that","these","those","this",
+  "i","me","my","mine","myself","you","your","yours","yourself","yourselves",
+  "he","him","his","himself","she","her","hers","herself","it","its","itself",
+  "we","us","our","ours","ourselves","they","them","their","theirs","themselves",
+  "who","whom","whose","which","what","is","am","are","was","were","be","been","being",
+  "have","has","had","having","do","does","did","doing","can","could","will","would","shall","should","may","might","must",
+  "not","no","yes","very","too","also","just","only","even","then","there","here","when","where","why","how",
+  "in","on","at","to","of","from","with","for","by","into","onto","upon","about",
+  "some","any","all","both","each","few","many","much","more","most","other","another","such","same","own",
+  "s","t","re","ve","ll","d","m"
+]);
+function cleanOfflineMeaning(raw){
+  const first=String(raw||"").split("|")[0].trim();
+  const segs=first.split("/").map(s=>s.trim()).filter(Boolean);
+  return(segs.slice(0,2).join(" / ")||first).trim();
+}
+function isOfflineGrammaticalNoise(tok,loc){
+  if(!tok||OFFLINE_NOISE_WORDS.has(tok.toLowerCase()))return true;
+  if(!loc||!loc.meaning)return true;
+  const pos=String(loc.pos||"").trim().toLowerCase();
+  if(["art.","conj.","pron.","det."].includes(pos))return true;
+  if(/أداة تعريف|أداة تنكير|لغير العاقل|مفعول به|للمفرد الغائب|للإضافة|التصريف الثالث|ماضي do/i.test(loc.meaning))return true;
+  return false;
+}
+function offlineExtractVocab(text){
+  const clean=String(text||"").trim();
+  if(!clean)return null;
+  const exactPhr=lookupPhrase(clean);
+  if(exactPhr&&exactPhr.meaning){
+    return{exact:true,text:exactPhr.meaning,context:exactPhr.context||"",pos:exactPhr.pos||"",items:[]};
+  }
+  const toks=normPhraseTokens(clean);
   if(!toks.length)return null;
-  const parts=[],raw=[];
+  if(toks.length===1){
+    const single=properNounLookup(toks[0],clean)||localDictLookup(toks[0],clean);
+    if(single&&single.meaning){
+      return{exact:true,text:single.meaning,context:single.context||"",pos:single.pos||"",ipa:single.ipa||"",items:[]};
+    }
+    return{exact:false,offline:true,items:[],totalWords:1};
+  }
+  const items=[],seen=new Set();
   let i=0;
-  while(i<toks.length){
+  while(i<toks.length&&items.length<10){
     let matched=false;
     for(let len=Math.min(4,toks.length-i);len>=2;len--){
       const sub=toks.slice(i,i+len).join(" ");
       const hit=lookupPhrase(sub);
-      if(hit){
-        parts.push(hit.meaning.split(/[\/|،]/)[0].trim());
-        raw.push(sub+" ← "+hit.meaning.split(/[\/|،]/)[0].trim());
+      if(hit&&hit.meaning){
+        const key="p:"+String(hit.phrase||sub).toLowerCase();
+        if(!seen.has(key)){
+          seen.add(key);
+          items.push({en:hit.phrase||sub,ar:cleanOfflineMeaning(hit.meaning),pos:hit.pos||"",isPhrase:true});
+        }
         i+=len;matched=true;break;
       }
     }
     if(!matched){
-      const loc=localDictLookup(toks[i]);
-      const m=loc&&loc.meaning?loc.meaning.split(/[\/|،]/)[0].trim():toks[i];
-      parts.push(m);
-      raw.push(toks[i]+" ← "+m);
+      const tok=toks[i],low=tok.toLowerCase();
+      if(tok.length>1&&!/^\d+$/.test(tok)&&!OFFLINE_NOISE_WORDS.has(low)&&!seen.has("w:"+low)){
+        const loc=properNounLookup(tok,clean)||localDictLookup(tok,clean);
+        if(loc&&!isOfflineGrammaticalNoise(tok,loc)){
+          seen.add("w:"+low);
+          items.push({en:tok,ar:cleanOfflineMeaning(loc.meaning),pos:loc.pos||"",isPhrase:false});
+        }
+      }
       i++;
     }
   }
-  if(!parts.length)return null;
-  return{exact:false,text:parts.join(" "),note:t("offlineApproxNote")+" "+raw.join(" · ")};
+  return{exact:false,offline:true,items,totalWords:toks.length};
+}
+function renderOfflineVocabBlock(container,off,isOffline){
+  if(!container)return;
+  container.innerHTML="";
+  const box=mk("div","off-tr-box");
+  const note=mk("div","off-tr-note"+(isOffline?"":" warn"),isOffline?t("offlineSentenceNeedNet"):t("onlineSentenceFailFallback"));
+  box.append(note);
+  if(off&&Array.isArray(off.items)&&off.items.length){
+    box.append(mk("div","off-vocab-hdr",t("offlineKeyVocabHdr")));
+    const list=mk("div","off-vocab-list");
+    off.items.forEach(it=>{
+      const row=mk("div","off-vocab-row");
+      const en=mk("span","off-vocab-en",it.en);en.dir="ltr";
+      const ar=mk("span","off-vocab-ar",it.ar);ar.dir="rtl";
+      row.append(en,ar);
+      list.append(row);
+    });
+    box.append(list);
+  }else{
+    box.append(mk("div","off-tr-note",t("offlineNoVocabHint")));
+  }
+  container.append(box);
 }
 
 function lookupWordLists(forms){
@@ -7920,9 +8090,19 @@ function openParaSheet(st,idxs){
     const ar=st.arParas&&st.arParas[i];
     if(ar){const a=mk("div","ctx",ar);a.dir="rtl";a.style.fontSize="1.05em";sh.append(a)}
     else{
-      const b=mk("button","pri",t("trParaBtn"));b.style.marginTop="8px";
-      b.onclick=async()=>{b.disabled=true;b.textContent="⏳ …";try{const x=await translatePassage(st.paras[i]);const a=mk("div","ctx",x);a.dir="rtl";a.style.marginTop="6px";b.replaceWith(a)}catch(er){b.disabled=false;b.textContent=t("trParaBtn");toast("❌ "+er.message)}};
-      sh.append(b);
+      const b=mk("button","pri",t("trParaBtn")),fb=mk("div");b.style.marginTop="8px";
+      b.onclick=async()=>{
+        b.disabled=true;b.textContent="⏳ …";fb.innerHTML="";
+        try{
+          const x=await translatePassage(st.paras[i]);
+          const a=mk("div","ctx",x);a.dir="rtl";a.style.marginTop="6px";fb.remove();b.replaceWith(a);
+        }catch(er){
+          b.disabled=false;b.textContent=t("retryTrParaBtn");
+          renderOfflineVocabBlock(fb,offlineExtractVocab(st.paras[i]),navigator.onLine===false);
+          toast("❌ "+er.message);
+        }
+      };
+      sh.append(b,fb);
     }
   });
 }

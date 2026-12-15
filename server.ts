@@ -269,6 +269,85 @@ async function startServer() {
     res.status(status).json({ error: rawMsg || "حدث خطأ أثناء الاتصال بالخادم" });
   });
 
+  app.post("/api/translate", async (req: Request, res: Response) => {
+    const body = req.body;
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      res.status(400).json({ error: "محتوى الطلب غير صالح" });
+      return;
+    }
+    const rawText = (body as { text?: unknown }).text;
+    const rawFrom = (body as { from?: unknown }).from;
+    const rawTo = (body as { to?: unknown }).to;
+    if (typeof rawText !== "string" || !rawText.trim() || rawText.length > 15000) {
+      res.status(400).json({ error: "النص المطلوب ترجمته غير صالح أو طويل جداً" });
+      return;
+    }
+    const sl = rawFrom === "ar" ? "ar" : "en";
+    const tl = rawTo === "en" ? "en" : "ar";
+    if (sl === tl) {
+      res.json({ text: rawText.trim() });
+      return;
+    }
+    const clean = rawText.trim();
+    const chunks: string[] = [];
+    if (clean.length <= 1200) {
+      chunks.push(clean);
+    } else {
+      let buf = "";
+      for (const piece of clean.split(/(?<=[.!?؟\n])\s+/)) {
+        if ((buf + " " + piece).length > 1200 && buf) {
+          chunks.push(buf.trim());
+          buf = piece;
+        } else {
+          buf += (buf ? " " : "") + piece;
+        }
+      }
+      if (buf.trim()) chunks.push(buf.trim());
+    }
+    try {
+      const outParts: string[] = [];
+      for (const ch of chunks) {
+        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=${tl}&dt=t&q=${encodeURIComponent(ch)}`;
+        const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+        if (!r.ok) throw new Error("GTX HTTP " + r.status);
+        const data = (await r.json()) as unknown;
+        if (!Array.isArray(data) || !Array.isArray(data[0])) throw new Error("GTX invalid");
+        const segText = (data[0] as unknown[])
+          .map((seg) => (Array.isArray(seg) && typeof seg[0] === "string" ? seg[0] : ""))
+          .join("")
+          .trim();
+        if (!segText) throw new Error("GTX empty");
+        outParts.push(segText);
+      }
+      const joined = outParts.join(" ").trim();
+      if (joined) {
+        res.json({ text: joined });
+        return;
+      }
+    } catch {
+      // fallback below
+    }
+    try {
+      const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean.slice(0, 480))}&langpair=${sl}|${tl}`;
+      const r2 = await fetch(mmUrl);
+      if (r2.ok) {
+        const d2 = (await r2.json()) as {
+          responseStatus?: number;
+          quotaFinished?: boolean;
+          responseData?: { translatedText?: string };
+        };
+        const out2 = d2?.responseData?.translatedText?.trim() || "";
+        if (d2?.responseStatus === 200 && !d2?.quotaFinished && out2 && !/^MYMEMORY WARNING/i.test(out2)) {
+          res.json({ text: out2 });
+          return;
+        }
+      }
+    } catch {
+      // fall through
+    }
+    res.status(502).json({ error: "تعذّرت الترجمة عبر الخادم حالياً" });
+  });
+
   app.all("/api/*", (_req: Request, res: Response) => {
     res.status(404).json({ error: "Endpoint not found" });
   });
