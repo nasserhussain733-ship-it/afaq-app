@@ -2175,6 +2175,41 @@ document.addEventListener("selectionchange",()=>{
 });
 function selSpeak(){if(!SEL_TXT)return;toggleSpeak($("#selspk"),SEL_TXT)}
 function selCopy(){if(!SEL_TXT)return;copy(SEL_TXT);hideSelBar()}
+function findStoryAr(txt){
+  try{
+    const nq=x=>String(x||"").replace(/[\u2018\u2019]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s/g," ");
+    const q=nq(txt).replace(/ +/g," ").trim().toLowerCase();
+    if(q.length<3)return null;
+    const reg=window.AFAQ_STORIES||{};
+    for(const lv of Object.keys(reg)){
+      const list=reg[lv];if(!Array.isArray(list))continue;
+      for(const st of list){
+        if(!st||!Array.isArray(st.arParas)||!Array.isArray(st.paras))continue;
+        for(let i=0;i<st.paras.length;i++){
+          const en=String(st.paras[i]||""),ar=String(st.arParas[i]||"").trim();
+          if(!ar)continue;
+          const k=nq(en).toLowerCase().indexOf(q);
+          if(k<0)continue;
+          const end=k+q.length;
+          const enS=splitStorySents(en),arS=splitStorySents(ar).map(x=>x.trim()).filter(Boolean);
+          const whole=q.length>=en.trim().length*0.85;
+          if(whole)return{text:ar,label:"ترجمة الفقرة كاملة من القصة:"};
+          if(enS.length===arS.length){
+            let pos=0,idx=[];
+            enS.forEach((x,n)=>{const a=pos,b=pos+x.length;pos=b;if(a<end&&b>k)idx.push(n)});
+            if(idx.length){
+              const txtAr=idx.map(n=>arS[n]).join(" ");
+              const exact=idx.length===1&&q.length>=enS[idx[0]].trim().length*0.9;
+              return{text:txtAr,label:exact?"":"ترجمة الجملة كاملة من القصة:"};
+            }
+          }
+          return{text:ar,label:"ترجمة الفقرة التي تحتوي النص المحدد:"};
+        }
+      }
+    }
+  }catch(e){}
+  return null;
+}
 async function selTranslate(){
   const txt=SEL_TXT;if(!txt)return;
   hideSelBar();
@@ -2200,10 +2235,14 @@ async function selTranslate(){
     const isSingle=/^\S+$/.test(cleanTxt);
     const phr=lookupPhrase(cleanTxt);
     let tr="",note="",metaParts=[],offFallback=null;
+    const localStory=(!(phr&&phr.meaning)&&!isSingle)?findStoryAr(cleanTxt):null;
     if(phr&&phr.meaning){
       tr=phr.meaning;
       note=phr.context||"";
       if(phr.pos)metaParts.push(phr.pos);
+    }else if(localStory){
+      tr=localStory.text;
+      note=localStory.label||"";
     }else if(isSingle){
       const one=navigator.onLine===false
         ?(properNounLookup(cleanTxt,cleanTxt)||localDictLookup(cleanTxt,cleanTxt)||unlistedNameOrWordFallback(cleanTxt,cleanTxt))
