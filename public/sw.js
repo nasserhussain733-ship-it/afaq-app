@@ -1,7 +1,8 @@
-const CACHE_NAME = "afaq-pwa-v38";
+const CACHE_NAME = "afaq-pwa-v39";
 const PRECACHE_URLS = [
   "/",
   "/manifest.json",
+  "/theme.css",
   "/firebase-applet-config.json",
   "/icon-192.png",
   "/icon-512.png",
@@ -19,7 +20,7 @@ const PRECACHE_URLS = [
   "/grammar.js"
 ];
 
-const SWR_RE = /^\/(?:(?:stories|words)-[ab][12]\.js|grammar\.js|manifest\.json|firebase-applet-config\.json)$/;
+const SWR_RE = /^\/(?:(?:stories|words)-[ab][12]\.js|grammar\.js|manifest\.json|theme\.css|firebase-applet-config\.json)$/;
 const ASSET_RE = /^\/(?:assets\/|icon-192\.png$|icon-512\.png$|icon-maskable-512\.png$|apple-touch-icon\.png$|icon\.svg$)/;
 
 function isCacheable(res) {
