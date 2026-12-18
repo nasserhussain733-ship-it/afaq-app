@@ -822,6 +822,22 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
 @keyframes obStepIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes obBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 [hidden]{display:none!important}
+.wp-seg{margin-bottom:10px}
+.wp-seg button{display:flex;align-items:center;justify-content:center;gap:7px}
+.wp-seg .n{font-size:12px;font-weight:600;color:var(--mu);font-variant-numeric:tabular-nums}
+.wp-seg button.on .n{color:var(--ac)}
+.wdr .wdr-top .ms-lv{font-size:10px;padding:1px 7px;flex:none}
+.wp-due{font-size:10.5px;font-weight:700;color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 45%,var(--bd));border-radius:99px;padding:0 7px;flex:none;line-height:1.5}
+.wp-note{font-size:12.5px;color:var(--mu);line-height:1.55;margin-top:6px;white-space:pre-wrap}
+.wp-edit{margin-top:8px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:5px 11px;min-height:32px}
+.wp-sum-acts{display:flex;gap:6px;flex-wrap:wrap}
+.crw{position:relative;flex:0 0 auto;max-width:calc(100% - 16px)}
+.hs.hs-one .crw{width:min(100%,340px);max-width:100%}
+.cr-x{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:30px;height:30px;min-height:30px;padding:0;border-radius:99px;display:grid;place-items:center;background:rgba(0,0,0,.28);color:#fff;border:0;text-shadow:none}
+.cr-x:hover{background:rgba(0,0,0,.45)}
+.voice-ctl{display:flex;align-items:center;gap:6px;min-width:0}
+.voice-ctl select{max-width:min(48vw,210px);min-width:0}
+.set-hint{flex:1 1 100%;font-size:12px;color:var(--mu);line-height:1.6}
 </style>
 </head>
 <body>
@@ -852,7 +868,7 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
 <div class="story" id="story"><div class="rbar sbar"><button class="ib" id="sback" onclick="closeStory()" data-i18n-aria="back" aria-label="رجوع"></button><div id="stitle"></div><button type="button" class="sctl" id="sfs-d" onclick="stepStoryFs(-2)" data-i18n-aria="fontSmaller" aria-label="تصغير الخط">A-</button><button type="button" class="sctl" id="sfs-u" onclick="stepStoryFs(2)" data-i18n-aria="fontLarger" aria-label="تكبير الخط">A+</button><button type="button" class="sctl" id="smode-b" onclick="toggleStoryMode()" data-i18n-aria="switchReadMode" aria-label="تبديل وضع القراءة"></button><span id="spct"></span><i id="sbarf"></i></div><div id="sbody"></div></div>
 <div class="room" id="room"><div class="rbar"><button class="ib" id="rback" onclick="backRoom()" data-i18n-aria="back" aria-label="رجوع"></button><div id="rtitle"></div><span id="rpct"></span><i id="rbarf"></i></div><div id="rbody"></div></div>
 <div class="grlesson" id="grlesson" aria-hidden="true"><div class="rbar grl-bar"><button class="ib" id="grl-back" onclick="closeGrammarLesson()" data-i18n-aria="back" aria-label="رجوع"></button><div class="grl-barttl" id="grl-barttl"></div><span class="lvbadge" id="grl-barlv"></span></div><div class="grl-scroll" id="grl-scroll"><div class="grl-body" id="grl-body"></div></div><div class="grl-foot" id="grl-foot"></div></div>
-<div class="masteredpg" id="masteredpg" aria-hidden="true"><div class="rbar mspg-bar"><button class="ib" id="ms-back" onclick="closeMasteredPage()" data-i18n-aria="back" aria-label="رجوع"></button><div class="mspg-ttl" id="mstitle" data-i18n="masteredTitle">الكلمات المُتقَنة</div><span class="ms-badge" id="mscntbadge"></span></div><div class="mspg-scroll" id="ms-scroll"><div class="mspg-body"><div class="ms-sum" id="mssum"></div><div class="stflt" id="msflt"></div><input type="search" id="msq" dir="auto" data-i18n-ph="masteredSearch" placeholder="بحث في الكلمات المُتقَنة…" oninput="renderMastered()" style="width:100%;margin-bottom:10px"><div class="mslist" id="mslist"></div></div></div></div>
+<div class="masteredpg" id="masteredpg" aria-hidden="true"><div class="rbar mspg-bar"><button class="ib" id="ms-back" onclick="closeMasteredPage()" data-i18n-aria="back" aria-label="رجوع"></button><div class="mspg-ttl" id="mstitle" data-i18n="wpTitle">كلماتي</div><span class="ms-badge" id="mscntbadge"></span></div><div class="mspg-scroll" id="ms-scroll"><div class="mspg-body"><div class="seg wp-seg" id="wptabs"></div><div class="ms-sum" id="mssum"></div><div class="stflt" id="msflt"></div><input type="search" id="msq" dir="auto" data-i18n-ph="wpSearch" placeholder="بحث في كلماتي…" oninput="renderWordsPage()" style="width:100%;margin-bottom:10px"><div class="wdlist" id="mslist"></div></div></div></div>
 <div class="selbar" id="selbar" hidden>
   <span id="selcnt"></span>
   <button class="pri" data-i18n="selTrBtn" onclick="selTranslate()">🌐 ترجمة</button>
@@ -873,12 +889,7 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
   </div>
   <div class="pn" id="p-vocab">
     <div class="pn-h"><button class="ib" onclick="vocabBack()" data-ico="back" data-i18n-aria="back" aria-label="رجوع"></button><h2 id="vtitle" data-i18n="vocabTitle">كلماتي المحفوظة</h2></div>
-    <div id="vmain">
-      <div class="vsum" id="vsum"></div>
-      <input type="search" id="vq" dir="auto" data-i18n-ph="vocabSearch" placeholder="بحث في الكلمات والملاحظات…" oninput="renderVocab()" style="width:100%;margin-bottom:10px">
-      <div id="vl"></div>
-      <div class="row"><button data-i18n="exportCsv" onclick="exportCsv()">تصدير CSV</button></div>
-    </div>
+    <div id="vmain" hidden></div>
     <div id="study" hidden></div>
   </div>
   <div class="pn" id="p-notes">
@@ -898,9 +909,10 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
     <div class="pn-h"><button class="ib" onclick="closePn()" data-ico="back" data-i18n-aria="back" aria-label="رجوع"></button><h2 data-i18n="settingsTitle">الإعدادات</h2></div>
     <div class="set-sec" data-i18n="youSetAppearance">المظهر والقراءة</div>
     <div class="set"><span data-i18n="setTheme">المظهر</span><select id="s-theme" onchange="setS('theme',this.value)"><option value="auto" data-i18n="themeAuto">تلقائي</option><option value="dark" data-i18n="themeDark">داكن</option><option value="light" data-i18n="themeLight">فاتح</option></select></div>
-    <div class="set"><span data-i18n="setSmode">وضع قراءة القصص</span><select id="s-smode" onchange="setS('smode',this.value)"><option value="pages" data-i18n="smodePages">📖 صفحات (كتاب)</option><option value="scroll" data-i18n="smodeScroll">📜 تمرير للأسفل</option></select></div>
+    <div class="set"><span data-i18n="setSmode">وضع قراءة القصص</span><select id="s-smode" onchange="setS('smode',this.value)"><option value="pages" data-i18n="smodePages">📖 صفحات (كتاب)</option><option value="scroll" data-i18n="smodeScroll">تمرير للأسفل</option></select></div>
     <div class="set"><span><span data-i18n="setFs">حجم خط القراءة</span> <b id="fsv"></b></span><input type="range" id="s-fs" min="15" max="30" oninput="setS('fs',+this.value)"></div>
     <div class="set"><span data-i18n="setRate">سرعة النطق الصوتي</span><select id="s-rate" onchange="setS('ttsRate',+this.value)"><option value="0.75" data-i18n="rateSlow">0.75× — بطيئة</option><option value="0.9" data-i18n="rateNormal">0.9× — عادية</option><option value="1" data-i18n="rateNatural">1.0× — طبيعية</option><option value="1.15" data-i18n="rateFast">1.15× — سريعة</option></select></div>
+    <div class="set"><span data-i18n="setVoice">صوت النطق</span><div class="voice-ctl"><select id="s-voice" onchange="setVoice(this.value)"></select><button type="button" class="wdbtn" id="s-voice-test" data-i18n-aria="voiceTest" aria-label="تجربة الصوت" onclick="testVoice()"></button></div><div class="set-hint" data-i18n="voiceHint">لصوت أوضح: ثبّت صوتاً إنجليزياً أمريكياً من إعدادات الجوال (تحويل النص إلى كلام) ثم اخترْه من هنا.</div></div>
     <div class="set-sec" data-i18n="notifTitle">التنبيهات اليومية</div>
     <div class="set-notif-box" id="set-notif-slot"></div>
     <div class="set-sec" data-i18n="setDataSec">التطبيق والبيانات</div>
@@ -970,6 +982,7 @@ const arCount=(n,one,two,few,many,zero)=>{
   return x+" "+many;
 };
 const fmtWords=n=>arCount(n,"كلمة واحدة","كلمتان","كلمات","كلمة");
+const fmtMins=n=>arCount(n,"دقيقة واحدة","دقيقتان","دقائق","دقيقة");
 const fmtWordsRem=n=>arCount(n,"كلمة واحدة متبقية","كلمتان متبقيتان","كلمات متبقية","كلمة متبقية");
 const fmtWordsSel=n=>arCount(n,"كلمة واحدة محددة","كلمتان محددتان","كلمات محددة","كلمة محددة");
 const fmtWordsLabel=n=>{const x=Math.max(0,Math.floor(Number(n)||0));if(x===2)return"كلمتان محفوظتان";const m=x%100;return(x>=3&&m>=3&&m<=10)?"كلمات محفوظة":"كلمة محفوظة"};
@@ -1061,8 +1074,8 @@ const I18N={
     syncPending:"بانتظار المزامنة السحابية لتحديثاتك الأخيرة",
     syncOffline:"وضع عدم الاتصال · تقدّمك محفوظ محلياً وسيُزامن تلقائياً عند الاتصال",
     syncError:"تعذّرت المزامنة مؤقتاً — اضغط «مزامنة الآن» لإعادة المحاولة",
-    syncRestoredToast:"☁️ تم استرجاع كامل تقدّمك السحابي بنجاح",
-    syncMergedToast:"☁️ تم ربط الحساب ومزامنة تقدّمك بنجاح",
+    syncRestoredToast:"تم استرجاع كامل تقدّمك السحابي بنجاح",
+    syncMergedToast:"تم ربط الحساب ومزامنة تقدّمك بنجاح",
     syncDoneToast:"✓ تمت المزامنة السحابية",
     syncNeedVerifyEmail:"بريدك غير مفعّل بعد — أرسلنا رسالة تفعيل إذا لزم الأمر، وستعمل المزامنة بسلاسة.",
     syncJustNow:"منذ لحظات",
@@ -1084,7 +1097,7 @@ const I18N={
     notifTitle:"التنبيهات اليومية",notifSubOn:"مفعّل يومياً الساعة \u2066{0}\u2069",notifSubOff:"تذكير يومي بوقت الإنجليزية",
     notifToggleAria:"تفعيل أو إيقاف التنبيه اليومي",notifTimeLabel:"وقت الإشعار",notifTimeSub:"ساعة ودقيقة التذكير اليومي",
     notifPermOk:"✓ إذن الإشعارات: مفعّل",notifPermDefault:"إذن الإشعارات: غير مفعّل بعد",
-    notifPermDenied:"⚠️ إذن الإشعارات: مرفوض من المتصفح",notifPermUnsupported:"⚠️ إشعارات المتصفح غير مدعومة هنا",
+    notifPermDenied:"إذن الإشعارات: مرفوض من المتصفح",notifPermUnsupported:"إشعارات المتصفح غير مدعومة هنا",
     notifGrantBtn:"طلب الإذن",notifTestBtn:"تجربة الإشعار",
     notifLimitation:"ملاحظة: إشعارات المتصفح والويب تتطلب بقاء الإذن مفعّلاً، وقد تحتاج لبقاء المتصفح أو الصفحة مفتوحة للوصول في الوقت المحدد مقارنة بالتطبيقات المثبتة.",
     notifMsgTitle:"أفق — حان وقت الإنجليزية",
@@ -1095,7 +1108,7 @@ const I18N={
     notifDeniedToast:"الإذن مرفوض في المتصفح — يمكنك تفعيله من إعدادات الموقع، وسيظهر تذكير داخل التطبيق عند فتحه.",
     notifTestSentToast:"تم إرسال إشعار تجريبي",
     notifDoneCancelled:"✓ أنجزت مهام اليوم — أُلغي التذكير تلقائياً لهذا اليوم",
-    notifDueInApp:"⏰ حان وقت خطتك اليومية — أكمل مهام اليوم لإغلاق التذكير.",
+    notifDueInApp:"حان وقت خطتك اليومية — أكمل مهام اليوم لإغلاق التذكير.",
     notifEnablePrompt:"فعّل التذكير اليومي",
     profDefaultName:"متعلّم أفق",
     profEditBtn:"تعديل الملف",
@@ -1190,15 +1203,15 @@ const I18N={
     resumeFrom:"متابعة من \u2066{0}%\u2069 · ≈ \u200F\u2066{1}\u2069 د متبقية",
     recentReads:"آخر ما قرأته",dueTodayLabel:"للمراجعة اليوم",
     settingsTitle:"الإعدادات",setTheme:"المظهر",themeAuto:"تلقائي",themeDark:"داكن",themeLight:"فاتح",
-    setSmode:"وضع قراءة القصص",smodePages:"📖 صفحات (كتاب)",smodeScroll:"📜 تمرير للأسفل",
-    setFs:"حجم خط القراءة",setRate:"سرعة النطق الصوتي",
+    setSmode:"وضع قراءة القصص",smodePages:"📖 صفحات (كتاب)",smodeScroll:"تمرير للأسفل",
+    setFs:"حجم خط القراءة",setRate:"سرعة النطق الصوتي",setVoice:"صوت النطق",voiceAuto:"تلقائي (الأفضل المتاح)",voiceTest:"تجربة الصوت",voiceTestText:"Hello! This is how I read English words and sentences.",voiceNone:"لا توجد أصوات إنجليزية على جهازك",voiceHint:"لصوت أوضح: ثبّت صوتاً إنجليزياً أمريكياً من إعدادات الجوال (تحويل النص إلى كلام) ثم اخترْه من هنا.",
     rateSlow:"0.75× — بطيئة",rateNormal:"0.9× — عادية",rateNatural:"1.0× — طبيعية",rateFast:"1.15× — سريعة",
     installPrompt:"تثبيت التطبيق على جهازك",installBtn:"تثبيت",
     clearAllData:"حذف كل البيانات",
     clearAllAsk:"حذف كل المحادثات والكلمات المحفوظة والمُتقَنة وتقدّم القصص والقواعد؟ لا يمكن التراجع.",
     clearAllOk:"حذف الكل",clearAllDone:"تم حذف كل البيانات",
     storiesTitle:"القصص",storiesSub:"اختر مستواك من المستويات الأربعة، واقرأ مع ترجمة فورية ونطق صوتي.",
-    readingMode:"وضع القراءة",modePagesShort:"📖 صفحات",modeScrollShort:"📜 تمرير للأسفل",
+    readingMode:"وضع القراءة",modePagesShort:"📖 صفحات",modeScrollShort:"تمرير للأسفل",
     switchedScroll:"تم التبديل إلى التمرير للأسفل",switchedPages:"تم التبديل إلى وضع الصفحات",
     tapToOpen:"اضغط للفتح",viewStories:"عرض القصص",backToLevels:"رجوع للمستويات",
     levelHdr:"مستوى {0} — {1}",searchLevel:"ابحث داخل قصص \u2066{0}\u2069\u200F…",
@@ -1214,11 +1227,11 @@ const I18N={
     minFontReached:"وصلت إلى أصغر حجم خط",maxFontReached:"وصلت إلى أكبر حجم خط",
     storyEndTitle:"أحسنت! وصلت إلى نهاية القصة",
     storyDoneBadge:"✓ تم احتساب القصة كمكتملة",
-    markDoneBtn:"✓ تحديد كمكتملة",markedDoneToast:"🎉 أحسنت! تم إتمام القصة",
+    markDoneBtn:"✓ تحديد كمكتملة",markedDoneToast:"أحسنت! تم إتمام القصة",
     nextStoryBtn:"القصة التالية ←",backToStoriesBtn:"العودة للقصص",
     minsShort:"· ≈ \u200F\u2066{0}\u2069 د",
     completed:"✓ أنهيتها",markUnreadBtn:"↺ إعادة كغير مكتملة",storyResetToast:"تمت إعادة القصة إلى غير مكتملة",pctContinue:"\u2066{0}%\u2069 — متابعة",coverTurnHint:"اقلب الصفحة للقراءة ←",
-    loadingStory:"⏳ جاري تحميل القصة…",storyNotFound:"❌ تعذّر العثور على القصة",
+    loadingStory:"⏳ جاري تحميل القصة…",storyNotFound:"تعذّر العثور على القصة",
     prevPage:"الصفحة السابقة",nextPage:"الصفحة التالية",listenPage:"استماع للصفحة",translatePage:"ترجمة الصفحة",
     turnToTextAudio:"اقلب لصفحة النص للاستماع",turnToTextTr:"اقلب لصفحة النص للترجمة",
     listenBtn:"🔊 استماع",trVisibleBtn:"🌐 ترجمة الظاهر",noVisibleParas:"لا فقرات ظاهرة",
@@ -1238,7 +1251,7 @@ const I18N={
     wdLvDescB2:"ثروة لغوية متقدمة للمفاهيم الدقيقة والتعبير الدقيق والطلاقة.",
     selTrBtn:"🌐 ترجمة",selSpkBtn:"🔊 نطق",selTextTitle:"النص المحدد",
     expandPhraseBtn:"✂️ تحديد عبارة",expandPhraseHint:"المس الكلمة الأخيرة لتوسيع التحديد",
-    phraseCtxLbl:"🔗 تعبير مترابط في السياق",wordSoloLbl:"معنى الكلمة منفردة:",
+    phraseCtxLbl:"تعبير مترابط في السياق",wordSoloLbl:"معنى الكلمة منفردة:",
     savePhraseBtn:"★ حفظ التعبير",phraseSavedToast:"⭐ تم حفظ التعبير في كلماتك",
     offlineApproxNote:"أبرز الكلمات والعبارات المتاحة دون إنترنت:",
     offlineSentenceNeedNet:"وضع عدم الاتصال: ترجمة الجملة الكاملة تتطلب اتصالاً بالإنترنت.",
@@ -1263,7 +1276,7 @@ const I18N={
     delSessAsk:"حذف هذه المحادثة نهائياً؟",renameSessAsk:"اسم المحادثة:",sessEmptyToast:"المحادثة الحالية فارغة بالفعل",
     emptyFeedMsg:"ابدأ بلصق نص إنجليزي أو إضافة صورة أو ملف PDF",browseStories:"📚 تصفّح القصص",
     tools:"الأدوات",delItemAria:"حذف العنصر",
-    contTr:"▶️ متابعة الترجمة",reTr:"🔄 إعادة الترجمة",fullTr:"🌐 ترجمة كاملة",
+    contTr:"متابعة الترجمة",reTr:"🔄 إعادة الترجمة",fullTr:"🌐 ترجمة كاملة",
     copyText:"📋 نسخ النص",copyTr:"📋 نسخ الترجمة",clearTrBtn:"🗑️ مسح الترجمة",trCleared:"تم مسح الترجمة",
     segOrig:"الأصل",segAr:"الترجمة",segBoth:"الاثنان",segImgTr:"المترجمة",
     editBtn:"✂️ تعديل",detectWords:"🔍 تحديد الكلمات",saveTrImg:"⬇️ حفظ المترجمة",restoreOrigImg:"↩️ استعادة الأصلية",
@@ -1273,8 +1286,8 @@ const I18N={
     meaningPh:"المعنى",notePh:"ملاحظتك الشخصية…",
     wordSavedEdited:"⭐ حُفظت الكلمة بالمعنى المعدّل",wordAdded:"⭐ تمت إضافة الكلمة",
     removeWordAsk:"إزالة «{0}» ستحذف ملاحظتها وتقدّمها في المراجعة. متابعة؟",removeBtn:"إزالة",
-    hlNoteHeader:"🖍️ تمييز وملاحظة",hlNotePh:"ملاحظة قصيرة (اختياري)…",hlScopeS:"الجملة",hlScopeP:"الفقرة",
-    hlSave:"حفظ الملاحظة",hlRemove:"إزالة التمييز",hlSaved:"🖍️ تم الحفظ",hlParaTitle:"فقرة مميّزة",hlSenTitle:"جملة مميّزة",
+    hlNoteHeader:"تمييز وملاحظة",hlNotePh:"ملاحظة قصيرة (اختياري)…",hlScopeS:"الجملة",hlScopeP:"الفقرة",
+    hlSave:"حفظ الملاحظة",hlRemove:"إزالة التمييز",hlSaved:"تم الحفظ",hlParaTitle:"فقرة مميّزة",hlSenTitle:"جملة مميّزة",
     drawerHlTools:"أدوات التمييز والألوان",hlTapMode:"التمييز باللمس",hlTapOn:"مفعّل",hlTapOff:"متوقف",
     hlTapOnToast:"وضع التمييز مفعّل: المس أي جملة لتمييزها",hlTapOffToast:"تم إيقاف وضع التمييز",
     hlColorLabel:"لون التمييز",hlClearSess:"مسح تمييزات المحادثة ({0})",
@@ -1284,9 +1297,9 @@ const I18N={
     copiedToast:"📋 تم النسخ",extractedText:"📋 النص المستخرج",reExtract:"↻ إعادة",clearBtn:"✕ مسح",
     trModeNormal:"ترجمة عادية",trModePro:"ترجمة احترافية",
     trHintNormal:"عادية (الافتراضية): {0} فقط.",trHintPro:"احترافية: {0}{1} — أدق وأسلس.",
-    inStages:" على مراحل",trDonePro:"✅ تمت الترجمة الاحترافية",trDone:"✅ تمت الترجمة",trDoneImg:"✅ تمت ترجمة الصفحة على الصورة",
-    trTrunc:"⚠️ قد يكون آخر جزء مبتوراً لطول الفقرة",
-    studyGo:"🎓 مذاكرة الكلمات ({0})",studyFree:"🎓 مراجعة حرة",
+    inStages:" على مراحل",trDonePro:"تمت الترجمة الاحترافية",trDone:"تمت الترجمة",trDoneImg:"تمت ترجمة الصفحة على الصورة",
+    trTrunc:"قد يكون آخر جزء مبتوراً لطول الفقرة",
+    studyGo:"مذاكرة الكلمات ({0})",studyFree:"مراجعة حرة",
     vocabSum:"{0} · مستحقة اليوم: {1}",vocabEmpty:"اضغط ☆ في نافذة الكلمة لحفظها هنا.",dueBadge:"مستحقة",
     studyTitle:"مذاكرة الكلمات",freeReviewTitle:"مراجعة حرة",studyDoneTitle:"أنهيت المراجعة",
     studyStats:"صعب {0} · جيد {1} · سهل {2}",nextReviewDate:"المراجعة القادمة: {0}",
@@ -1295,22 +1308,22 @@ const I18N={
     delItemToast:"تم حذف العنصر",undo:"تراجع",restoredItem:"↩️ تمت استعادة العنصر",
     restoredIn:"↩️ استُعيد العنصر في «{0}»",openSession:"فتحها",
     chipPartTr:"ترجمة جزئية",chipTr:"مترجم",chipReadPct:"\u2066{0}%\u2069 مقروء",chipImgTr:"مترجمة",chipWordsDet:"كلمات محددة",chipOcr:"نص مستخرج",
-    typeImage:"صورة",pdfPagesWord:"{0} · PDF",pdfSelect:"☑️ تحديد",pdfCancelSel:"إلغاء التحديد",
+    typeImage:"صورة",pdfPagesWord:"{0} · PDF",pdfSelect:"تحديد",pdfCancelSel:"إلغاء التحديد",
     pdfSearchPh:"بحث في النصوص أو رقم صفحة…",pdfSelected:"محدّد: {0}",pdfSelVis:"تحديد الظاهر",
     pdfOcrBtn:"استخراج النص (OCR)",pdfTrSelBtn:"ترجمة المحدد",
     pdfBatchConfirm:"سيتم تنفيذ ≈ {0} من Gemini لـ {1}. متابعة؟",
     startBtn:"ابدأ",stopBtn:"إيقاف",stopping:"⏳ جارٍ الإيقاف…",
-    batchDone:"✅ اكتملت العملية",batchStopped:"تم الإيقاف — حُفظ ما أُنجز",
+    batchDone:"اكتملت العملية",batchStopped:"تم الإيقاف — حُفظ ما أُنجز",
     imgViewed:"✓ عُرضت",finished:"✓ أنهيت",resumedAt:"استأنفت القراءة من {0}%",fromStart:"من البداية",
     notesSum:"{0} · {1}",notesEmpty:"اضغط أي كلمة في نص ثم استخدم «تمييز وملاحظة» في النافذة السفلية.",
     noColorHl:"لا تمييزات بهذا اللون.",filterAll:"الكل",openBtn:"فتح",
-    glossCount:"{0} في هذه المحادثة",glossShow:"👁️ إظهار المعاني",glossQuiz:"🙈 اختبار ذاتي",
+    glossCount:"{0} في هذه المحادثة",glossShow:"إظهار المعاني",glossQuiz:"اختبار ذاتي",
     glossRecent:"الأحدث",glossAlpha:"أبجدي",glossTop:"الأكثر فتحاً",
     glossEmpty:"الكلمات التي تفتحها أو تحفظها في هذه المحادثة تظهر هنا تلقائياً.",
-    newAwayToast:"بدأت محادثة جديدة",saveErr:"⚠️ تعذّر الحفظ، المساحة ممتلئة",
+    newAwayToast:"بدأت محادثة جديدة",saveErr:"تعذّر الحفظ، المساحة ممتلئة",
     emptyModelReply:"رد فارغ من النموذج",noImgOpen:"تعذّر فتح الصورة",invalidImg:"الصورة غير صالحة",
     noTextInImg:"لا يوجد نص في الصورة",itemDeletedExtract:"حُذف العنصر أثناء الاستخراج",
-    imgPartialFail:"⚠️ فشل تحليل {0} من {1} أجزاء، أعد التحديد",imgFoundWords:"✅ تم تحديد {0}",imgNoWords:"⚠️ لم يتم العثور على كلمات إنجليزية",
+    imgPartialFail:"فشل تحليل {0} من {1} أجزاء، أعد التحديد",imgFoundWords:"تم تحديد {0}",imgNoWords:"لم يتم العثور على كلمات إنجليزية",
     trNotDone:"لم تكتمل ترجمة بعض الفقرات",trResumeErr:" — حُفظ ما تُرجم، اضغط «متابعة الترجمة» لإكمال الباقي",
     trRetryErr:"تعذّرت الترجمة، أعد المحاولة",trUnavailableErr:"تعذّرت الترجمة حالياً، يرجى المحاولة لاحقاً",noTrNotes:"لا توجد تمييزات",noTrGloss:"لا توجد مصطلحات",
     delBlockedGloss:"احذفها من «الكلمات المحفوظة» (لها ملاحظة/تقدّم)",
@@ -1321,11 +1334,11 @@ const I18N={
     pdfManyPages:"سيتم تفكيك {0} وقد يستغرق وقتاً. متابعة؟",pdfPageProgress:"⏳ صفحة \u2066{0}\u2069 من \u2066{1}\u2069",
     pdfPageLabel:"📄 {0} — ص{1}",pdfImgLabel:" — صورة {0}",pdfPagesErr:"تعذّرت معالجة الصفحات: {0}",
     pdfNoImgs:"لا توجد صور مضمّنة، جرّب «كل صفحة كصورة»",pdfNoText:"لا يوجد نص قابل للاستخراج (الملف ممسوح ضوئياً؟) جرّب «كل صفحة كصورة»",
-    pdfSkipped:"⚠️ تُخطّيت {0} لتعذّر معالجتها",
+    pdfSkipped:"تُخطّيت {0} لتعذّر معالجتها",
     batchBusy:"هناك عملية جارية",batchPickPages:"حدّد صفحات أولاً",batchNoOcrPages:"لا توجد صفحات صور تحتاج استخراج نص",
     batchNothingTr:"لا شيء يحتاج ترجمة في المحدد",batchStarting:"⏳ جارٍ البدء…",
     batchStepOcr:"استخراج \u2066{0}–{1}\u2069 من \u2066{2}\u2069",batchStepTr:"ترجمة \u2066{0}/{1}\u2069",
-    batchImgFail:"{0} من الصور تعذّرت ترجمتها",batchStoppedErr:"⚠️ توقفت العملية: {0}",
+    batchImgFail:"{0} من الصور تعذّرت ترجمتها",batchStoppedErr:"توقفت العملية: {0}",
     imgMissingTr:"لم أجد نصاً لترجمته في الصورة",imgChanged:"تغيّرت الصورة أو حُذفت أثناء الترجمة",
     textBlockLabel:"📝 نص",defaultChat:"محادثة",
     paraOpts:"خيارات الفقرة",noteAria:"ملاحظة",pageAlt:"صفحة",
@@ -1344,24 +1357,24 @@ const I18N={
     wordsMasteredSum:"مُتقَنة \u2066{0}\u2069 من \u2066{1}\u2069 · محفوظة \u2066{2}\u2069",
     viewWords:"استعراض الكلمات",searchWordsLevel:"ابحث بالإنجليزية أو العربية في \u2066{0}\u2069\u200F…",
     filterUnsaved:"غير المحفوظة",filterSaved:"المحفوظة ★",
-    wdFilterUnmastered:"غير المُتقَنة",wdFilterMastered:"المُتقَنة ✅",
+    wdFilterUnmastered:"غير المُتقَنة",wdFilterMastered:"المُتقَنة",
     loadingWordsLevel:"⏳ جاري تحميل كلمات مستوى {0}\u200F…",loadWordsErr:"تعذّر تحميل كلمات مستوى {0}",
     noWordsInLevel:"لا توجد كلمات في مستوى {0} بعد",
     addWordsHint:"يمكنك إضافة كلمات داخل ملف {0} وستظهر هنا مرتبة.",
     noMatchingWords:"لا توجد كلمات مطابقة للبحث.",noFilteredWords:"لا توجد كلمات ضمن هذا التصنيف.",
     speakWordAria:"نطق الكلمة",speakExampleAria:"نطق المثال",starWordAria:"حفظ الكلمة للمراجعة",
     masterWordAria:"تحديد الكلمة كمُتقَنة",unmasterWordAria:"إزالة علامة الإتقان",
-    wordMasteredToast:"✅ تمت إضافة الكلمة إلى المُتقَنة",wordUnmasteredToast:"تمت إزالة الكلمة من المُتقَنة",
+    wordMasteredToast:"تمت إضافة الكلمة إلى المُتقَنة",wordUnmasteredToast:"تمت إزالة الكلمة من المُتقَنة",
     wordRemoved:"تمت إزالة الكلمة من المحفوظات",
     showMoreWords:"عرض المزيد ({0})",showingOfWords:"عرض {0} من أصل {1}",
     drawerWordTools:"أدوات الكلمات",drawerWordLevels:"جميع مستويات الكلمات",drawerMastered:"الكلمات المُتقَنة",
     wordsLevelBadFmt:"ملف {0} لا يحتوي على قائمة كلمات صالحة.",
     wordsTotalSaved:"إجمالي التقدم والمحفوظات",reviewSavedBtn:"مراجعة المحفوظة",
     wordsOverviewSub:"مُتقَنة: {0} · للمراجعة: {1}",
-    masteredTitle:"الكلمات المُتقَنة",masteredSearch:"بحث في الكلمات المُتقَنة…",
-    masteredBtnCount:"✅ الكلمات المُتقَنة (\u2066{0}\u2069)",vocabBtnCount:"★ كلماتي المحفوظة (\u2066{0}\u2069)",
+    masteredTitle:"الكلمات المُتقَنة",wpTitle:"كلماتي",wpSearch:"بحث في كلماتي…",wpTabSaved:"المحفوظة",wpTabMastered:"المتقنة",wpSumMastered:"إجمالي الكلمات المتقنة: {0}",wpEditBtn:"تعديل المعنى والملاحظة",crRemoveAria:"إزالة من قائمة المتابعة",crRemovedToast:"أُزيلت القصة من قائمة المتابعة",masteredSearch:"بحث في الكلمات المُتقَنة…",
+    masteredBtnCount:"الكلمات المُتقَنة (\u2066{0}\u2069)",vocabBtnCount:"كلماتي المحفوظة (\u2066{0}\u2069)",
     masteredSummaryLine:"إجمالي الكلمات المُتقَنة: {0}",
-    masteredEmpty:"اضغط ✅ بجانب أي كلمة تَعرفها لتظهر هنا وتحتسب في تقدّم المستويات.",
+    masteredEmpty:"اضغط علامة الصح بجانب أي كلمة تعرفها لتظهر هنا وتحتسب في تقدّم المستويات.",
     masteredNoMatch:"لا توجد كلمات مُتقَنة مطابقة للبحث أو المستوى.",
     masteredOtherLevel:"أخرى",removeMasteredAria:"إزالة من الكلمات المُتقَنة",
     cardMasteredSum:"مُتقَنة \u2066{0}\u2069 / \u2066{1}\u2069",
@@ -1467,12 +1480,30 @@ function setS(k,v){
   }
   if(typeof syncService!=="undefined")syncService.schedulePush("settings");
 }
+function fillVoices(){
+  const sel=$("#s-voice");if(!sel)return;
+  const btn=$("#s-voice-test");
+  if(btn&&!btn.firstChild)btn.appendChild(icoNode("vol",16));
+  let list=[];try{list=rankedEnVoicesBase()}catch(e){}
+  sel.innerHTML="";
+  const a=document.createElement("option");a.value="";a.textContent=t("voiceAuto");sel.appendChild(a);
+  list.forEach(v=>{const o=document.createElement("option");o.value=voiceKey(v);o.textContent=(v.name||"").trim()+" ("+String(v.lang||"").replace("_","-")+")";sel.appendChild(o)});
+  sel.value=S.ttsVoice&&list.some(v=>voiceKey(v)===S.ttsVoice)?S.ttsVoice:"";
+  sel.disabled=!list.length;
+  if(btn)btn.disabled=!list.length;
+}
+function testVoice(){
+  if(!rankedEnVoicesBase().length){toast(t("voiceNone"));return}
+  speakText(t("voiceTestText"));
+}
+function setVoice(v){setS("ttsVoice",v||"");testVoice()}
 function fillS(){
   const st=$("#s-theme"),sm=$("#s-smode"),sf=$("#s-fs"),sr=$("#s-rate");
   if(st)st.value=S.theme||"auto";
   if(sm)sm.value=S.smode==="scroll"?"scroll":"pages";
   if(sf)sf.value=S.fs||19;
   if(sr)sr.value=String(S.ttsRate||0.9);
+  fillVoices();
   const slot=$("#set-notif-slot");
   if(slot&&typeof buildNotifCard==="function"){
     slot.innerHTML="";
@@ -1853,7 +1884,7 @@ async function translate(word,sen){
 /* ---------- النطق الصوتي (TTS) ---------- */
 let SPTOK=0,SPCB=null,SPEAK_KEEP=0,EN_VOICES=null;
 const EN_VOICE_BAD=new Set();
-function resetVoices(){EN_VOICES=null}
+function resetVoices(){EN_VOICES=null;try{if(typeof fillVoices==="function")fillVoices()}catch(e){}}
 try{
   if("speechSynthesis"in window){
     speechSynthesis.onvoiceschanged=resetVoices;
@@ -1888,7 +1919,15 @@ function voiceScore(v){
   if(v.default)s+=5;
   return s;
 }
+function voiceKey(v){return v.voiceURI||v.name}
 function rankedEnVoices(){
+  const base=rankedEnVoicesBase();
+  if(!S.ttsVoice)return base;
+  const i=base.findIndex(v=>voiceKey(v)===S.ttsVoice);
+  if(i<=0)return base;
+  return[base[i],...base.slice(0,i),...base.slice(i+1)];
+}
+function rankedEnVoicesBase(){
   try{
     const vs=speechSynthesis.getVoices()||[];
     if(!vs.length)return[];
@@ -2045,7 +2084,7 @@ function openHlSheet(b,pi,si){
   const sh=openSheetElement();
   const par=b.text.split(/\n+/)[pi]||"",sen=si<0?par:(sentsOf(par)[si]||par).trim(),h=getHl(b,pi,si),ttl=mk("div","sh-w ar",si<0?t("hlParaTitle"):t("hlSenTitle"));
   const ex=mk("div","ex",sen);ex.dir="ltr";ex.style.textAlign="left";sh.append(makeSheetTop(ttl),ex);
-  if(h&&h.n){const n=mk("div","ctx","🗒️ "+h.n);n.dir="auto";n.style.marginTop="6px";sh.append(n)}
+  if(h&&h.n){const n=mk("div","ctx",""+h.n);n.dir="auto";n.style.marginTop="6px";sh.append(n)}
   sh.append(hlBox(b,pi,si,sen));
 }
 function openTextParaSheet(b,pi,par){
@@ -2065,7 +2104,7 @@ function openTextParaSheet(b,pi,par){
       }catch(er){
         btn.disabled=false;btn.textContent=t("retryTrParaBtn");
         renderOfflineVocabBlock(fb,offlineExtractVocab(par),navigator.onLine===false);
-        toast("❌ "+er.message);
+        toast(""+er.message);
       }
     };
     sh.append(btn,fb);
@@ -2302,7 +2341,7 @@ async function selTranslate(){
     }
   }catch(e){
     stBtn.hidden=true;
-    outBox.innerHTML="";outBox.append(mk("div","ctx","❌ "+e.message));
+    outBox.innerHTML="";outBox.append(mk("div","ctx",""+e.message));
   }
 }
 function storySentenceAr(ctx,sen){
@@ -2345,7 +2384,7 @@ async function openWord(word,sen,node,ctx){
   document.querySelectorAll(".w.on,.box.on").forEach(e=>e.classList.remove("on"));if(node)node.classList.add("on");
   curW={word,sen};const me=++tick,sh=openSheetElement(),key=word.toLowerCase(),findV=()=>vocab.find(v=>v.word.toLowerCase()===key);
   const wd=mk("div","sh-w",word),sp=mk("button","","🔊"),st=mk("button","",findV()?"★":"☆");
-  const msOn=isWordMastered(word),ms=mk("button","sh-ms"+(msOn?" on":""),msOn?"✅":"✓");
+  const msOn=isWordMastered(word),ms=mk("button","sh-ms"+(msOn?" on":""),msOn?"":"✓");
   wd.dir="ltr";wd.style.textAlign="left";
   sp.setAttribute("aria-label",t("speakWordAria"));st.setAttribute("aria-label",t("starWordAria"));
   ms.setAttribute("aria-label",msOn?t("unmasterWordAria"):t("masterWordAria"));
@@ -2388,7 +2427,7 @@ async function openWord(word,sen,node,ctx){
         pb.disabled=false;pb.textContent=t("trParaBtn").replace(/^🌐\s*/,"");
         senTrBox.innerHTML="";senTrBox.hidden=false;
         renderOfflineVocabBlock(senTrBox,offlineExtractVocab(parText),navigator.onLine===false);
-        toast("❌ "+e.message);
+        toast(""+e.message);
       }
     };
     row.append(pb,ps);
@@ -2406,7 +2445,7 @@ async function openWord(word,sen,node,ctx){
         tr.disabled=false;tr.textContent=t("trSen");
         senTrBox.innerHTML="";senTrBox.hidden=false;
         renderOfflineVocabBlock(senTrBox,offlineExtractVocab(sen),navigator.onLine===false);
-        toast("❌ "+e.message);
+        toast(""+e.message);
       }
     }
   };
@@ -2422,7 +2461,7 @@ async function openWord(word,sen,node,ctx){
     }
   }catch(e){
     if(!r)r=localDictLookup(word,sen)||unlistedNameOrWordFallback(word,sen);
-    if(!r&&!phraseHit){if(me!==tick)return;body.innerHTML="";body.appendChild(mk("div","ctx","❌ "+e.message));return}
+    if(!r&&!phraseHit){if(me!==tick)return;body.innerHTML="";body.appendChild(mk("div","ctx",""+e.message));return}
   }
   if(me!==tick)return;
   body.innerHTML="";
@@ -2446,7 +2485,7 @@ async function openWord(word,sen,node,ctx){
       if(r.example_ar){const ea=mk("div","",r.example_ar);ea.dir="rtl";ea.style.textAlign="right";ea.style.marginTop="4px";ea.style.color="var(--tx)";e.append(ea)}
       wordSection.append(e);
     }
-    const noteEl=mk("div","ctx"),showNote=()=>{const v=findV();noteEl.textContent=v&&v.note?"🗒️ "+v.note:"";noteEl.dir="auto";noteEl.hidden=!(v&&v.note)};showNote();wordSection.append(noteEl);
+    const noteEl=mk("div","ctx"),showNote=()=>{const v=findV();noteEl.textContent=v&&v.note?""+v.note:"";noteEl.dir="auto";noteEl.hidden=!(v&&v.note)};showNote();wordSection.append(noteEl);
     const eb=mk("button","",t("editMeaningNote")),form=mk("div","ed2"),mi=mk("input"),ni=mk("textarea"),fr=mk("div","row"),ok=mk("button","pri",t("save")),no=mk("button","",t("cancel"));
     form.hidden=true;mi.type="text";mi.maxLength=200;mi.dir="auto";mi.placeholder=t("meaningPh");ni.rows=2;ni.maxLength=300;ni.dir="auto";ni.placeholder=t("notePh");
     eb.style.marginTop="8px";fr.append(ok,no);form.append(mi,ni,fr);wordSection.append(eb,form);
@@ -2468,7 +2507,7 @@ async function openWord(word,sen,node,ctx){
       const lvHint=(ctx&&ctx.story&&ctx.story.level)||"";
       const nowM=toggleMasteredWord({w:word,ar:meaning,ipa:r.ipa||"",pos:r.pos||"",ex:r.example||sen||"",exAr:r.example_ar||""},null,null,{levelHint:lvHint});
       ms.classList.toggle("on",nowM);
-      ms.textContent=nowM?"✅":"✓";
+      ms.textContent=nowM?"":"✓";
       ms.setAttribute("aria-pressed",nowM?"true":"false");
       ms.setAttribute("aria-label",nowM?t("unmasterWordAria"):t("masterWordAria"));
       ms.title=nowM?t("unmasterWordAria"):t("masterWordAria");
@@ -2480,7 +2519,7 @@ async function openWord(word,sen,node,ctx){
       const lvHint=(ctx&&ctx.story&&ctx.story.level)||"";
       const nowM=toggleMasteredWord({w:word,ar:"",ex:sen||""},null,null,{levelHint:lvHint});
       ms.classList.toggle("on",nowM);
-      ms.textContent=nowM?"✅":"✓";
+      ms.textContent=nowM?"":"✓";
       ms.setAttribute("aria-pressed",nowM?"true":"false");
       ms.setAttribute("aria-label",nowM?t("unmasterWordAria"):t("masterWordAria"));
       ms.title=nowM?t("unmasterWordAria"):t("masterWordAria");
@@ -2512,7 +2551,7 @@ async function addImage(f){
     toast(t("prepImgToast"));
     const b={id:"b"+Date.now(),type:"image",label:"📷 "+(f.name||t("typeImage")),dataUrl:await shrink(await fileUrl(f)),items:[]};
     b.th=await mkThumb(b.dataUrl);recordDailyText();addBlock(b);detect(b);
-  }catch(e){toast("❌ "+e.message)}
+  }catch(e){toast(""+e.message)}
 }
 const BUSY=new Set();
 async function detect(b){
@@ -2549,7 +2588,7 @@ async function detect(b){
     if(!findOwner(b)||b.dataUrl!==src)return;
     b.items=items;commit(b);
     toast(bad.length?t("imgPartialFail",bad.length,n):items.length?t("imgFoundWords",fmtWords(items.length)):t("imgNoWords"));
-  }catch(e){toast("❌ "+e.message)}
+  }catch(e){toast(""+e.message)}
   finally{BUSY.delete(b.id)}
 }
 addEventListener("paste",e=>{const f=[...(e.clipboardData||{items:[]}).items].find(i=>i.type.startsWith("image/"));if(f){e.preventDefault();addImage(f.getAsFile())}});
@@ -2558,7 +2597,7 @@ addEventListener("dragleave",()=>$("#comp").classList.remove("drop"));
 addEventListener("drop",e=>{e.preventDefault();$("#comp").classList.remove("drop");addImage(e.dataTransfer.files[0])});
 
 /* ---------- نسخ النص والترجمة الكاملة ---------- */
-async function run(btn,fn){const o=btn.textContent;btn.disabled=true;btn.textContent="⏳ …";try{await fn()}catch(e){toast("❌ "+e.message)}btn.disabled=false;btn.textContent=o}
+async function run(btn,fn){const o=btn.textContent;btn.disabled=true;btn.textContent="⏳ …";try{await fn()}catch(e){toast(""+e.message)}btn.disabled=false;btn.textContent=o}
 async function copy(txt){try{await navigator.clipboard.writeText(txt)}catch(e){const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}toast(t("copiedToast"))}
 async function ocr(b,force){
   if(!b.ocr||force){const txt=(await gemini([{text:"Extract all the text in this image exactly as written, keeping line breaks. Output the plain text only."},{inline_data:{mime_type:"image/jpeg",data:b.dataUrl.split(",")[1]}}])).trim();if(!txt)throw new Error(t("noTextInImg"));if(!findOwner(b))throw new Error(t("itemDeletedExtract"));b.ocr=txt;touch()}
@@ -2754,7 +2793,7 @@ async function runPdf(){
     try{doc.destroy()}catch(e){}
     touch();recordDailyText();renderFeed();tab("tr");closePn(true);carryOver(()=>openRoom(pb));
     if(bad)toast(t("pdfSkipped",fmtPages(bad)));
-  }catch(e){try{doc&&doc.destroy()}catch(_){}toast("❌ "+e.message)}
+  }catch(e){try{doc&&doc.destroy()}catch(_){}toast(""+e.message)}
   go.disabled=false;
 }
 let dip=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();dip=e;const i1=$("#inst");if(i1)i1.hidden=false});
@@ -2764,7 +2803,7 @@ function installApp(){if(dip){dip.prompt();dip=null;const i1=$("#inst");if(i1)i1
 /* ---------- محرر الصور ---------- */
 async function openEd(b){
   try{ED={b:100,c:100,g:false,r:0,blk:b,img:await loadImg(b.dataUrl)};
-    $("#e-b").value=100;$("#e-c").value=100;$("#e-g").checked=false;drawEd();openPn("ed")}catch(e){toast("❌ "+e.message)}
+    $("#e-b").value=100;$("#e-c").value=100;$("#e-g").checked=false;drawEd();openPn("ed")}catch(e){toast(""+e.message)}
 }
 function drawEd(){
   const i=ED.img,v=ED.r%2,w=v?i.height:i.width,h=v?i.width:i.height,cv=$("#cv"),x=cv.getContext("2d");
@@ -2778,12 +2817,12 @@ function applyEd(){
 
 /* ---------- اللوحات ---------- */
 function openPn(n){
+  if(n==="vocab"){openWordsPage("saved");return}
   closeSheet();hideSelBar();
   if(!$("#ov").classList.contains("open"))pushH("panel");
   document.querySelectorAll(".pn").forEach(p=>p.classList.toggle("open",p.id==="p-"+n));
   $("#ov").classList.add("open");
   if(n==="hist")renderHist();
-  if(n==="vocab"){showVocabMain();renderVocab()}
   if(n==="notes")renderNotes();
   if(n==="gloss")renderGloss();
   if(n==="books")renderBooks();
@@ -2812,31 +2851,9 @@ function srsNext(v,g){
 }
 function ivLabel(g,v){const n=srsNext(v,g).interval;if(!n)return"10 د";if(n<30)return arCount(n,"يوم","يومان","أيام","يوماً");if(n<365){const m=Math.round(n/30);return arCount(m,"شهر","شهران","أشهر","شهراً")}return"سنة"}
 let ST=null;
-function showVocabMain(){ST=null;$("#vmain").hidden=false;$("#study").hidden=true;$("#vtitle").textContent=t("vocabTitle")}
+function showVocabMain(){ST=null;$("#study").hidden=true}
 function vocabBack(){if(!$("#study").hidden)exitStudy();else closePn()}
-function renderVocab(){
-  const box=$("#vl"),sum=$("#vsum"),q=($("#vq").value||"").trim(),ql=q.toLowerCase();box.innerHTML="";sum.innerHTML="";
-  const n=dueCount(),go=mk("button","pri",n?t("studyGo",n):t("studyFree"));go.disabled=!vocab.length;go.onclick=()=>startStudy(!n);
-  sum.append(mk("span","",t("vocabSum",fmtWords(vocab.length),n)),go);
-  const hasEn=/[a-z]/.test(ql),hasAr=/[\u0600-\u06FF]/.test(q),qa=hasAr?normAr(q):"";
-  const list=vocab.filter(v=>{
-    if(!q)return true;
-    if(hasEn&&!hasAr)return enPrefixTitle(v.word,ql);
-    if(hasAr&&!hasEn)return normAr((v.meaning||"")+" "+(v.note||"")).includes(qa);
-    return (hasEn&&enPrefixTitle(v.word,ql))||(hasAr&&normAr((v.meaning||"")+" "+(v.note||"")).includes(qa))||(!hasEn&&!hasAr&&(v.word+" "+(v.meaning||"")+" "+(v.note||"")).toLowerCase().includes(ql));
-  });
-  if(!list.length){box.appendChild(mk("div","empty",vocab.length?t("noResults"):t("vocabEmpty")));return}
-  list.forEach(v=>{
-    const r=mk("div","it"),m=mk("div","m"),b=mk("b"),wb=mk("bdi","",v.word);
-    wb.dir="ltr";b.style.textAlign="left";b.dir="ltr";b.append(wb);
-    if(v.srs&&isDue(v))b.append(" ",mk("span","due",t("dueBadge")));
-    const mn=mk("small","",v.meaning);mn.dir="auto";m.append(b,mn);if(v.note){const nt=mk("small","","🗒️ "+v.note);nt.dir="auto";m.append(nt)}
-    const sp=mk("button","","🔊"),ed=mk("button","","✏️"),d=mk("button","dng","✕");
-    sp.onclick=()=>toggleSpeak(sp,v.word,{word:true});ed.onclick=()=>editVocab(v);
-    d.onclick=async()=>{if((v.note||v.srs)&&!await ask(t("removeWordAsk",v.word),{danger:1,ok:t("deleteBtn")}))return;vocab=vocab.filter(x=>x!==v);saveVocab();renderVocab();renderHome();if(typeof syncWordsView==="function")syncWordsView()};
-    r.append(m,sp,ed,d);box.appendChild(r);
-  });
-}
+function renderVocab(){renderWordsPage()}
 async function editVocab(v){
   const m=await ask(t("editWordTitle",v.word),{text:v.meaning||"",ok:t("nextStep")});if(m===null)return;
   const n=await ask(t("editNotePrompt"),{text:v.note||"",ok:t("save"),max:300});if(n===null)return;
@@ -2844,9 +2861,9 @@ async function editVocab(v){
   saveVocab();renderVocab();
 }
 
-/* ---------- الكلمات المُتقَنة (زر ✅ اليدوي) ---------- */
-let MASTERED={},MS_LEVEL="all";
-const MS_OPEN=new Set();
+/* ---------- الكلمات المُتقَنة (زر اليدوي) ---------- */
+let MASTERED={},MS_LEVEL="all",WP_TAB="saved";
+const MS_OPEN=new Set(),WP_OPEN=new Set();
 const masteredKey=w=>String(w||"").trim().toLowerCase();
 const isWordMastered=w=>{const k=masteredKey(w);return !!(k&&MASTERED[k])};
 const saveMastered=()=>{lsSet(K.mastered,MASTERED);WD_DIRTY=true;HOME_SIG="";if(typeof syncService!=="undefined")syncService.schedulePush("mastered")};
@@ -2895,19 +2912,21 @@ function masteredCountForLevel(lv){
   Object.values(MASTERED).forEach(e=>{if(e&&e.level===lv)n++});
   return n;
 }
-function openMasteredPage(lv){
+function openWordsPage(tab,lv){
   const el=$("#masteredpg");if(!el)return;
   closeSheet();hideSelBar();
-  if(lv&&STORY_LV.includes(lv))MS_LEVEL=masteredCountForLevel(lv)>0?lv:"all";
+  WP_TAB=tab==="mastered"?"mastered":"saved";
+  if(lv&&STORY_LV.includes(lv))MS_LEVEL=wpEntries(WP_TAB).some(e=>e.level===lv)?lv:"all";
   else MS_LEVEL="all";
   const was=el.classList.contains("open");
-  if(!was)pushH("mastered");
+  if(!was){pushH("mastered");const q=$("#msq");if(q)q.value=""}
   el.classList.add("open");
   el.setAttribute("aria-hidden","false");
   document.documentElement.classList.add("ms-lock");
-  renderMastered();
+  renderWordsPage();
   const sc=$("#ms-scroll");if(sc)sc.scrollTop=0;
 }
+function openMasteredPage(lv){openWordsPage("mastered",lv)}
 function closeMasteredPage(x){
   stopSpeak();
   const el=$("#masteredpg"),was=el&&el.classList.contains("open");
@@ -3004,51 +3023,152 @@ function refreshMasteredUI(key,nowMastered,btnEl,cardEl){
   if(typeof syncTopWordsView==="function"&&isStoriesView()&&ST_LEVEL)syncTopWordsView(ST_LEVEL);
   if($("#masteredpg")?.classList.contains("open"))renderMastered();
 }
-function renderMastered(){
-  const box=$("#mslist"),sum=$("#mssum"),flt=$("#msflt"),badge=$("#mscntbadge");
-  const qEl=$("#msq");
-  if(!box||!sum||!flt)return;
-  const all=Object.values(MASTERED).map(entry=>{
-    if(entry&&(!entry.level||!entry.ex||!entry.ar)){
-      const found=findWordInLoadedLevels(entry.word,entry.level);
-      if(found){
-        return{
-          ...entry,
-          level:entry.level||found.level,
-          ar:entry.ar||found.item.ar||"",
-          ipa:entry.ipa||found.item.ipa||"",
-          pos:entry.pos||found.item.pos||"",
-          ex:entry.ex||found.item.ex||"",
-          exAr:entry.exAr||found.item.exAr||""
-        };
+function renderMastered(){renderWordsPage()}
+function wpEntries(tab){
+  if(tab==="mastered"){
+    return Object.values(MASTERED).map(e=>{
+      let r={...e};
+      const vo=vocab.find(v=>masteredKey(v.word)===masteredKey(r.word));
+      if(vo&&vo.note)r.note=vo.note;
+      if(!r.level||!r.ex||!r.ar){
+        const f=findWordInLoadedLevels(r.word,r.level);
+        if(f)r={...r,level:r.level||f.level,ar:r.ar||f.item.ar||"",ipa:r.ipa||f.item.ipa||"",pos:r.pos||f.item.pos||"",ex:r.ex||f.item.ex||"",exAr:r.exAr||f.item.exAr||""};
       }
-    }
-    return entry;
-  }).sort((a,b)=>(b.ts||0)-(a.ts||0));
+      return r;
+    });
+  }
+  return vocab.map(v=>{
+    const f=findWordInLoadedLevels(v.word,v.level),it=f?f.item:{};
+    const own=v.sentence&&String(v.sentence).toLowerCase()!==String(v.word).toLowerCase()?v.sentence:"";
+    return{word:v.word,ar:v.meaning||it.ar||"",ipa:v.ipa||it.ipa||"",pos:it.pos||"",ex:own||it.ex||"",exAr:(!own||own===it.ex)?(it.exAr||""):"",level:v.level||(f?f.level:""),note:v.note||"",ts:v.ts||0,v};
+  });
+}
+function wpAfterChange(){renderWordsPage();renderHome();if(typeof syncWordsView==="function")syncWordsView()}
+function wpToggleSaved(e){
+  const key=masteredKey(e.word),i=vocab.findIndex(v=>masteredKey(v.word)===key);
+  if(i>=0){
+    const removed=vocab[i];
+    vocab.splice(i,1);saveVocab();
+    toast(t("wordRemoved"),t("undo"),()=>{
+      if(vocab.some(v=>masteredKey(v.word)===key))return;
+      vocab.splice(Math.min(i,vocab.length),0,removed);saveVocab();wpAfterChange();
+    });
+  }else{
+    const nv={word:e.word,meaning:e.ar||"",sentence:e.ex||e.word,ts:Date.now()};
+    if(e.ipa)nv.ipa=e.ipa;
+    if(e.level)nv.level=e.level;
+    vocab.unshift(nv);saveVocab();toast(t("wordAdded"));
+  }
+  wpAfterChange();
+}
+function openStudyPanel(free){
+  if(!vocab.length){toast(t("noVocabYet"));return}
+  closeSheet();hideSelBar();
+  if(!$("#ov").classList.contains("open"))pushH("panel");
+  document.querySelectorAll(".pn").forEach(p=>p.classList.toggle("open",p.id==="p-vocab"));
+  $("#ov").classList.add("open");
+  startStudy(free);
+}
+function wpRow(e,idx){
+  const key=masteredKey(e.word),isM=isWordMastered(e.word),vObj=vocab.find(v=>masteredKey(v.word)===key),isS=!!vObj;
+  const hasBody=!!(e.ex||e.note||isS),open=hasBody&&WP_OPEN.has(key);
+  const c=mk("div","wdr"+(isS?" saved":"")+(isM?" mastered":"")+(open?" open":"")),row=mk("div","wdr-row");
+  const num=mk("span","wdnum",String(idx+1)),info=mk("div","wdr-info"),top=mk("div","wdr-top"),w=mk("b","wdword",e.word);
+  w.dir="ltr";top.append(w);
+  if(e.ipa){const ip=mk("span","wdipa",e.ipa);ip.dir="ltr";top.append(ip)}
+  if(e.pos){const ps=mk("span","wdpos",e.pos);ps.dir="ltr";top.append(ps)}
+  if(e.level&&LEVEL_META[e.level]){
+    const lb=mk("span","ms-lv",e.level);
+    lb.style.background="linear-gradient(135deg,"+LEVEL_META[e.level].grad.join(",")+")";
+    top.append(lb);
+  }
+  if(vObj&&vObj.srs&&isDue(vObj))top.append(mk("span","wp-due",t("dueBadge")));
+  const ar=mk("div","wdar",e.ar||"");ar.dir="rtl";
+  info.append(top,ar);
+  const acts=mk("div","wdacts");
+  const spW=mk("button","wdbtn");spW.type="button";spW.appendChild(icoNode("vol",15));spW.setAttribute("aria-label",t("speakWordAria"));
+  spW.onclick=ev=>{ev.stopPropagation();toggleSpeak(spW,e.word,{word:true})};
+  const ms=mk("button","wdbtn master"+(isM?" on":""));ms.type="button";ms.appendChild(icoNode(isM?"checkBadge":"check",16));
+  ms.setAttribute("aria-label",isM?t("unmasterWordAria"):t("masterWordAria"));ms.setAttribute("aria-pressed",isM?"true":"false");
+  const item={w:e.word,ar:e.ar,ipa:e.ipa,pos:e.pos,ex:e.ex,exAr:e.exAr,level:e.level};
+  ms.onclick=ev=>{ev.stopPropagation();toggleMasteredWord(item,ms,c,{levelHint:e.level});renderWordsPage()};
+  const st=mk("button","wdbtn star"+(isS?" on":""));st.type="button";st.appendChild(icoNode(isS?"starF":"star",15));
+  st.setAttribute("aria-label",t("starWordAria"));st.setAttribute("aria-pressed",isS?"true":"false");
+  st.onclick=ev=>{ev.stopPropagation();wpToggleSaved(e)};
+  acts.append(spW,ms,st);
+  if(hasBody){
+    const exp=mk("button","wdbtn exp");exp.type="button";exp.appendChild(icoNode("chev",15));
+    exp.setAttribute("aria-expanded",open?"true":"false");exp.setAttribute("aria-label",e.word);
+    const ensureBody=()=>{
+      let b=c.querySelector(".wdr-ex");if(b)return b;
+      b=mk("div","wdr-ex");
+      if(e.ex){
+        const exr=mk("div","wdexrow"),main=mk("div","wdexmain"),ex=mk("div","wdex",e.ex);
+        ex.dir="ltr";main.append(ex);
+        if(e.exAr){const exa=mk("div","wdexar",e.exAr);exa.dir="rtl";main.append(exa)}
+        const spE=mk("button","wdbtn");spE.type="button";spE.appendChild(icoNode("vol",15));spE.setAttribute("aria-label",t("speakExampleAria"));
+        spE.onclick=ev=>{ev.stopPropagation();toggleSpeak(spE,e.ex)};
+        exr.append(main,spE);exr.onclick=ev=>ev.stopPropagation();b.append(exr);
+      }
+      if(e.note){const nt=mk("div","wp-note",e.note);nt.dir="auto";b.append(nt)}
+      if(vObj){
+        const ed=mk("button","wp-edit");ed.type="button";ed.append(icoNode("pen",14),mk("span","",t("wpEditBtn")));
+        ed.onclick=ev=>{ev.stopPropagation();editVocab(vObj)};
+        b.append(ed);
+      }
+      c.append(b);return b;
+    };
+    const toggle=()=>{
+      const op=!c.classList.contains("open");
+      c.classList.toggle("open",op);exp.setAttribute("aria-expanded",op?"true":"false");
+      if(op){WP_OPEN.add(key);ensureBody().hidden=false}
+      else{WP_OPEN.delete(key);const b=c.querySelector(".wdr-ex");if(b)b.hidden=true}
+    };
+    row.onclick=toggle;exp.onclick=ev=>{ev.stopPropagation();toggle()};
+    acts.append(exp);
+    if(open)ensureBody();
+  }
+  row.append(num,info,acts);c.append(row);
+  return c;
+}
+function renderWordsPage(){
+  const pg=$("#masteredpg");if(!pg||!pg.classList.contains("open"))return;
+  const box=$("#mslist"),sum=$("#mssum"),flt=$("#msflt"),tabs=$("#wptabs"),badge=$("#mscntbadge"),qEl=$("#msq");
+  if(!box||!sum||!flt||!tabs)return;
+  tabs.innerHTML="";
+  [["saved",t("wpTabSaved"),vocab.length],["mastered",t("wpTabMastered"),Object.keys(MASTERED).length]].forEach(([k,l,n])=>{
+    const b=mk("button",WP_TAB===k?"on":"");b.type="button";b.setAttribute("aria-pressed",WP_TAB===k?"true":"false");
+    b.append(mk("span","",l),mk("span","n",String(n)));
+    b.onclick=()=>{
+      if(WP_TAB===k)return;
+      WP_TAB=k;MS_LEVEL="all";if(qEl)qEl.value="";
+      renderWordsPage();const sc=$("#ms-scroll");if(sc)sc.scrollTop=0;
+    };
+    tabs.append(b);
+  });
+  const all=wpEntries(WP_TAB).sort((a,b)=>(b.ts||0)-(a.ts||0));
   if(badge)badge.textContent=fmtWords(all.length);
   sum.innerHTML="";
-  sum.append(mk("b","",t("masteredSummaryLine",fmtWords(all.length))));
-  const goVocab=mk("button","",t("vocabBtnCount",vocab.length));
-  goVocab.type="button";goVocab.onclick=()=>openPn("vocab");
-  sum.append(goVocab);
-
+  if(WP_TAB==="saved")sum.append(mk("b","",t("vocabSum",fmtWords(all.length),dueCount())));
+  else sum.append(mk("b","",t("wpSumMastered",fmtWords(all.length))));
+  if(WP_TAB==="saved"){
+    const acts=mk("div","wp-sum-acts"),n=dueCount();
+    const go=mk("button","pri",n?t("studyGo",n):t("studyFree"));go.type="button";go.disabled=!vocab.length;go.onclick=()=>openStudyPanel(!n);
+    const exb=mk("button","",t("exportCsv"));exb.type="button";exb.disabled=!vocab.length;exb.onclick=()=>exportCsv();
+    acts.append(go,exb);sum.append(acts);
+  }
   const counts={all:all.length,A1:0,A2:0,B1:0,B2:0,other:0};
-  all.forEach(e=>{
-    if(e.level&&counts[e.level]!=null)counts[e.level]++;
-    else counts.other++;
-  });
+  all.forEach(e=>{if(e.level&&counts[e.level]!=null)counts[e.level]++;else counts.other++});
   if(MS_LEVEL!=="all"&&MS_LEVEL!=="other"&&!STORY_LV.includes(MS_LEVEL))MS_LEVEL="all";
   if(MS_LEVEL==="other"&&!counts.other)MS_LEVEL="all";
-
   flt.innerHTML="";
-  const pills=[["all",t("filterAll")+" ("+counts.all+")"],...STORY_LV.map(lv=>[lv,lv+" ("+counts[lv]+")"])];
+  const pills=[["all",t("filterAll")+" ("+counts.all+")"],...STORY_LV.filter(lv=>counts[lv]>0||MS_LEVEL===lv).map(lv=>[lv,lv+" ("+counts[lv]+")"])];
   if(counts.other>0)pills.push(["other",t("masteredOtherLevel")+" ("+counts.other+")"]);
   pills.forEach(([k,l])=>{
     const b=mk("button",MS_LEVEL===k?"on":"",l);b.type="button";
-    b.onclick=()=>{MS_LEVEL=k;renderMastered()};
+    b.onclick=()=>{MS_LEVEL=k;renderWordsPage()};
     flt.append(b);
   });
-
   box.innerHTML="";
   const q=(qEl&&qEl.value||"").trim(),ql=q.toLowerCase();
   const hasEn=/[a-z]/.test(ql),hasAr=/[\u0600-\u06FF]/.test(q),qa=hasAr?normAr(q):"";
@@ -3056,86 +3176,22 @@ function renderMastered(){
     if(MS_LEVEL==="other"){if(STORY_LV.includes(e.level))return false}
     else if(MS_LEVEL!=="all"&&e.level!==MS_LEVEL)return false;
     if(!q)return true;
-    if(hasEn&&!hasAr)return enPrefixTitle(e.word,ql)||e.word.toLowerCase().includes(ql);
-    if(hasAr&&!hasEn)return normAr(e.ar||"").includes(qa);
-    return (hasEn&&(enPrefixTitle(e.word,ql)||e.word.toLowerCase().includes(ql)))||(hasAr&&normAr(e.ar||"").includes(qa));
+    const en=String(e.word||"").toLowerCase(),arT=normAr((e.ar||"")+" "+(e.note||""));
+    if(hasEn&&!hasAr)return enPrefixTitle(e.word,ql)||en.includes(ql);
+    if(hasAr&&!hasEn)return arT.includes(qa);
+    return (hasEn&&(enPrefixTitle(e.word,ql)||en.includes(ql)))||(hasAr&&arT.includes(qa))||(!hasEn&&!hasAr&&(en+" "+arT).includes(ql));
   });
   if(!list.length){
-    box.appendChild(mk("div","empty",all.length?t("masteredNoMatch"):t("masteredEmpty")));
+    box.style.border="0";box.style.background="transparent";
+    box.appendChild(mk("div","empty",all.length?t("masteredNoMatch"):t(WP_TAB==="saved"?"vocabEmpty":"masteredEmpty")));
     return;
   }
+  box.style.border="";box.style.background="";
   const frag=document.createDocumentFragment();
-  list.forEach(entry=>{
-    const key=masteredKey(entry.word),hasEx=!!entry.ex,isOpen=hasEx&&MS_OPEN.has(key);
-    const card=mk("div","ms-card"+(hasEx?" has-ex":"")+(isOpen?" open":""));
-    const head=mk("div","ms-head"),meta=mk("div","ms-meta"),acts=mk("div","wdacts");
-    if(entry.level&&LEVEL_META[entry.level]){
-      const lvB=mk("span","ms-lv",entry.level);
-      lvB.style.background="linear-gradient(135deg,"+LEVEL_META[entry.level].grad.join(",")+")";
-      meta.append(lvB);
-    }
-    if(entry.pos){
-      const ps=mk("span","ms-pos",entry.pos);ps.dir="ltr";
-      meta.append(ps);
-    }
-    const sp=mk("button","wdbtn");sp.type="button";sp.appendChild(icoNode("vol",15));
-    sp.setAttribute("aria-label",t("speakWordAria"));
-    sp.onclick=ev=>{ev.stopPropagation();toggleSpeak(sp,entry.word,{word:true})};
-    const rm=mk("button","wdbtn master on");rm.type="button";rm.appendChild(icoNode("checkBadge",16));
-    rm.setAttribute("aria-label",t("removeMasteredAria"));
-    rm.title=t("removeMasteredAria");
-    rm.onclick=ev=>{ev.stopPropagation();toggleMasteredWord(entry.word,null,null)};
-    acts.append(sp,rm);
-    let exp=null;
-    if(hasEx){
-      exp=mk("button","wdbtn exp");exp.type="button";exp.appendChild(icoNode("chev",15));
-      exp.setAttribute("aria-expanded",isOpen?"true":"false");exp.setAttribute("aria-label",entry.word);
-      acts.append(exp);
-    }
-    head.append(meta,acts);
-    card.append(head);
-
-    const enRow=mk("div","ms-en");enRow.dir="ltr";
-    enRow.append(mk("bdi","ms-word",entry.word));
-    if(entry.ipa){const ip=mk("span","ms-ipa",entry.ipa);ip.dir="ltr";enRow.append(ip)}
-    card.append(enRow);
-
-    if(entry.ar){
-      const ar=mk("div","ms-ar",entry.ar);ar.dir="rtl";
-      card.append(ar);
-    }
-    if(hasEx){
-      const ensureEx=()=>{
-        let wrap=card.querySelector(".ms-ex-wrap");
-        if(wrap)return wrap;
-        wrap=mk("div","ms-ex-wrap");
-        const exr=mk("div","wdexrow"),main=mk("div","wdexmain"),ex=mk("div","wdex",entry.ex);
-        ex.dir="ltr";main.append(ex);
-        if(entry.exAr){const exa=mk("div","wdexar",entry.exAr);exa.dir="rtl";main.append(exa)}
-        const spE=mk("button","wdbtn");spE.type="button";spE.appendChild(icoNode("vol",15));
-        spE.setAttribute("aria-label",t("speakExampleAria"));
-        spE.onclick=ev=>{ev.stopPropagation();toggleSpeak(spE,entry.ex)};
-        exr.append(main,spE);
-        exr.onclick=ev=>ev.stopPropagation();
-        wrap.append(exr);
-        card.append(wrap);
-        return wrap;
-      };
-      const toggleEx=()=>{
-        const op=!card.classList.contains("open");
-        card.classList.toggle("open",op);
-        if(exp)exp.setAttribute("aria-expanded",op?"true":"false");
-        if(op){MS_OPEN.add(key);ensureEx().hidden=false}
-        else{MS_OPEN.delete(key);const wb=card.querySelector(".ms-ex-wrap");if(wb)wb.hidden=true}
-      };
-      card.onclick=toggleEx;
-      if(exp)exp.onclick=ev=>{ev.stopPropagation();toggleEx()};
-      if(isOpen)ensureEx();
-    }
-    frag.appendChild(card);
-  });
+  list.forEach((e,i)=>frag.appendChild(wpRow(e,i)));
   box.appendChild(frag);
 }
+
 function startStudy(free){
   let q=vocab.filter(isDue).sort((a,b)=>(a.srs?a.srs.due:0)-(b.srs?b.srs.due:0));
   if(free||!q.length){free=true;q=[...vocab].sort(()=>Math.random()-.5).slice(0,15)}else q=q.slice(0,40);
@@ -3143,7 +3199,7 @@ function startStudy(free){
   ST={q,i:0,free,shown:false,n:[0,0,0],again:new Map()};
   $("#vmain").hidden=true;$("#study").hidden=false;$("#vtitle").textContent=free?t("freeReviewTitle"):t("studyTitle");drawStudy();
 }
-function exitStudy(){showVocabMain();renderVocab();renderHome()}
+function exitStudy(){ST=null;renderWordsPage();closePn()}
 function sentNode(v){
   const d=mk("div","ex"),tx=v.sentence||"",i=tx.toLowerCase().indexOf(v.word.toLowerCase());
   if(i<0||!tx){d.textContent=tx||"";return d}
@@ -3153,7 +3209,7 @@ function drawStudy(){
   const box=$("#study");box.innerHTML="";if(!ST)return;
   if(ST.i>=ST.q.length){
     const c=mk("div","sc2"),rest=ST.free?0:dueCount();
-    c.append(mk("div","sw","🎉"),mk("div","sm",t("studyDoneTitle")),mk("div","ctx",t("studyStats",ST.n[0],ST.n[1],ST.n[2])));
+    c.append(mk("div","sw",""),mk("div","sm",t("studyDoneTitle")),mk("div","ctx",t("studyStats",ST.n[0],ST.n[1],ST.n[2])));
     const nx=vocab.filter(v=>v.srs&&v.srs.due>endToday()).map(v=>v.srs.due).sort((a,b)=>a-b)[0];
     if(!ST.free&&nx&&!rest)c.append(mk("div","ctx",t("nextReviewDate",new Date(nx).toLocaleDateString(dateLoc()))));
     const r=mk("div","row"),b1=mk("button","pri",t("backToList")),b2=mk("button","",rest?t("continueN",rest):t("freeReviewTitle"));
@@ -3168,7 +3224,7 @@ function drawStudy(){
   if(!ST.shown){
     const b=mk("button","pri",t("showAnswer"));b.style.cssText="width:100%;margin-top:12px";b.onclick=()=>{ST.shown=true;drawStudy()};box.append(b);return;
   }
-  const sm=mk("div","sm",v.meaning||"—");sm.dir="auto";c.append(sm);if(v.note){const nt=mk("div","ctx","🗒️ "+v.note);nt.dir="auto";c.append(nt)}
+  const sm=mk("div","sm",v.meaning||"—");sm.dir="auto";c.append(sm);if(v.note){const nt=mk("div","ctx",""+v.note);nt.dir="auto";c.append(nt)}
   const g=mk("div","gr");
   [[t("hard"),0,"dng"],[t("good"),1,""],[t("easy"),2,"pri"]].forEach(([l,k,cl])=>{const b=mk("button",cl);b.append(l);if(!ST.free)b.append(mk("small","",ivLabel(k,v)));b.onclick=()=>gradeCard(k);g.append(b)});
   box.append(g);
@@ -3486,7 +3542,7 @@ async function doTr(){
     if(ex){const sv=mk("button","","⭐ "+t("save"));sv.onclick=()=>{if(!vocab.some(v=>v.word.toLowerCase()===inp.toLowerCase())){vocab.unshift({word:inp,meaning:txt,sentence:inp,ts:Date.now()});saveVocab();if(typeof syncWordsView==="function")syncWordsView()}toast(t("wordAdded"))};r.append(sv)}
     card.append(r);box.appendChild(card);
     const k=TH.findIndex(x=>x.s===inp);if(k>=0)TH.splice(k,1);TH.unshift({s:inp,t:txt.replace(/\s+/g," ").slice(0,80)});TH.length=Math.min(TH.length,12);lsSet("reader_trh",TH);histTr();
-  }catch(e){box.innerHTML="";box.append(mk("div","ctx","❌ "+e.message))}
+  }catch(e){box.innerHTML="";box.append(mk("div","ctx",""+e.message))}
 }
 
 /* ================= القصص: التحميل المنفصل + المستويات + القارئ ================= */
@@ -3611,6 +3667,8 @@ function loadStoryLevel(level,force){
 
 const allLoadedStories=()=>STORY_LV.flatMap(lv=>Array.isArray(window.AFAQ_STORIES[lv])?window.AFAQ_STORIES[lv]:[]);
 const COMMON_DICT=[
+"I|/aɪ/|pron.|أنا|",
+"should|/ʃʊd/|modal|ينبغي / يجب أن|للنصيحة أو التوصية",
 "a|/ə/|art.|أداة تنكير: (واحد / أحد)|تأتي قبل الاسم المفرد غير المعيّن",
 "an|/æn/|art.|أداة تنكير (قبل الصوت المتحرك)|",
 "the|/ðə/|art.|أداة تعريف (الـ)|",
@@ -6335,7 +6393,7 @@ let SP=lsGet(SPKEY,{}),SY=null,spT=0,stQ="",ST_LEVEL=null,ST_FILTER="all",ST_DIR
 const isStoryDone=id=>{const o=SP[id];return!!(o&&o.done&&o.confirmed)};
 const storyContinuePct=o=>!o?0:clamp(Math.round(Math.max(Number(o.pct)||0,Number(o.pos)||0)*100),0,100);
 const isStoryInContinue=(id,o)=>{
-  if(!o||isStoryDone(id)||o.done)return false;
+  if(!o||o.dismissed||isStoryDone(id)||o.done)return false;
   const pct=storyContinuePct(o);
   return pct>0&&pct<100;
 };
@@ -8122,7 +8180,7 @@ function saveProg(now){
     else{pos=mx>0?e.scrollTop/mx:1;pct=mx>0?(e.scrollTop+e.clientHeight)/e.scrollHeight:1}
   }
   if(SY.pos!=null&&SY.mode==="pages")return;
-  o.pos=clamp(pos,0,1);o.pct=Math.max(o.pct||0,clamp(pct,0,1));o.last=Date.now();
+  o.pos=clamp(pos,0,1);o.pct=Math.max(o.pct||0,clamp(pct,0,1));o.last=Date.now();delete o.dismissed;
   if((SY.mode==="pages"&&SY.page>0)||(SY.mode==="scroll"&&pos>.05))recordDailyStory(st.id);
   clearTimeout(spT);
   const saveSt=()=>{lsSet(SPKEY,SP);if(typeof syncService!=="undefined")syncService.schedulePush("stories")};
@@ -8158,7 +8216,7 @@ function openParaSheet(st,idxs){
         }catch(er){
           b.disabled=false;b.textContent=t("retryTrParaBtn");
           renderOfflineVocabBlock(fb,offlineExtractVocab(st.paras[i]),navigator.onLine===false);
-          toast("❌ "+er.message);
+          toast(""+er.message);
         }
       };
       sh.append(b,fb);
@@ -8200,6 +8258,12 @@ function renderContinueFallbackCard(h){
   }
   h.appendChild(c);
 }
+function saveSPNow(){lsSet(SPKEY,SP);if(typeof syncService!=="undefined")syncService.schedulePush("stories")}
+function dismissContinue(id){
+  const o=SP[id];if(!o)return;
+  o.dismissed=true;saveSPNow();HOME_SIG="";renderHome(true);
+  toast(t("crRemovedToast"),t("undo"),()=>{const p=SP[id];if(!p)return;delete p.dismissed;saveSPNow();HOME_SIG="";renderHome(true)});
+}
 function continueSection(h){
   const entries=Object.entries(SP).filter(([id,o])=>isStoryInContinue(id,o)).sort((a,b)=>(b[1].last||0)-(a[1].last||0));
   h.appendChild(homeHead(t("continueReading"),()=>tab("stories")));
@@ -8224,7 +8288,10 @@ function continueSection(h){
     const bar=mk("div","pbar2"),i=mk("i");i.style.width=pctVal+"%";bar.append(i);
     c.append(mk("span","pl",lv),ttl,mk("small","",t("resumeFrom",pctVal,Math.max(1,Math.round(words*(1-pctVal/100)/(S.wpm||160))))),bar);
     c.onclick=()=>openStory(id,true,lv);
-    row.appendChild(c);
+    const wrap=mk("div","crw"),rx=mk("button","cr-x");rx.type="button";rx.appendChild(icoNode("x",15));
+    rx.setAttribute("aria-label",t("crRemoveAria"));rx.title=t("crRemoveAria");
+    rx.onclick=ev=>{ev.stopPropagation();dismissContinue(id)};
+    wrap.append(c,rx);row.appendChild(wrap);
   });
   if(row.children.length){
     row.classList.toggle("hs-one",row.children.length===1);
@@ -8531,7 +8598,7 @@ function renderNotes(){
     if(e.lab!==last){box.appendChild(mk("div","lh",e.lab));last=e.lab}
     const r=mk("div","it"),m=mk("div","m"),tx=mk("small","",e.h.t);tx.dir="ltr";tx.style.textAlign="left";
     const top=mk("div");top.append(mk("span","hd hd"+e.h.c)," ",mk("small","",e.h.s<0?t("paragraphWord"):t("sentenceWord")));m.append(top,tx);
-    if(e.h.n){const n=mk("b","","🗒️ "+e.h.n);n.dir="auto";m.append(n)}
+    if(e.h.n){const n=mk("b","",""+e.h.n);n.dir="auto";m.append(n)}
     const o=mk("button","",t("openBtn")),d=mk("button","dng","✕");o.onclick=()=>jumpHl(e.b,e.h);
     d.onclick=()=>{e.b.hl=e.b.hl.filter(x=>x!==e.h);if(!e.b.hl.length)delete e.b.hl;touch();if(RS[RS.length-1]===e.b)showRoom();renderNotes()};
     r.append(m,o,d);box.appendChild(r);
@@ -9176,7 +9243,7 @@ function renderHome(force){
   const tk=todayKey();
   const tp=typeof getDayPlan==="function"?getDayPlan(tk):null;
   const tpSig=tp?[tp.stories.map(s=>s.id).join(","),tp.words.join(",")].join(";"):"";
-  const spSig=Object.keys(SP).sort().map(k=>k+":"+(SP[k].last||0)+":"+(isStoryDone(k)?1:0)+":"+(SP[k].done?1:0)+":"+storyContinuePct(SP[k])).join(",");
+  const spSig=Object.keys(SP).sort().map(k=>k+":"+(SP[k].last||0)+":"+(isStoryDone(k)?1:0)+":"+(SP[k].done?1:0)+(SP[k].dismissed?"d":"")+":"+storyContinuePct(SP[k])).join(",");
   const curLvCnt=(window.AFAQ_STORIES&&Array.isArray(window.AFAQ_STORIES[PROFILE.level]))?window.AFAQ_STORIES[PROFILE.level].length:0;
   const dSig=[dl.date,dl.reviews,dl.stories.length,dl.texts,(dl.wordLevels||[]).join(",")].join(",");
   const planSig=[STUDY_PLAN.presetId,STUDY_PLAN.updatedAt,PROFILE.level,curLvCnt,JSON.stringify(STUDY_PLAN.completions[tk]||{})].join(",");
@@ -11298,7 +11365,7 @@ function exportUserBackup(){
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),1000);
     toast(t("youBackupDone"));
-  }catch(e){toast("❌ "+e.message)}
+  }catch(e){toast(""+e.message)}
 }
 function compressAvatarImage(file){
   return new Promise((ok,no)=>{
@@ -11960,7 +12027,7 @@ function buildShell(){
   buildNav();buildDrawer();buildAm();
   const raw=$("#raw");raw.oninput=()=>{raw.style.height="auto";raw.style.height=Math.min(raw.scrollHeight,140)+"px"};
   raw.addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey))addText()});
-  smartDir($("#q"));smartDir($("#vq"));smartDir($("#msq"));smartDir($("#gq"));
+  smartDir($("#q"));smartDir($("#msq"));smartDir($("#gq"));
   document.addEventListener("click",e=>{
     if(!e.target.closest("#am,#atb"))$("#am").hidden=true;
     if(APP_SEL.active&&Date.now()-APP_SEL.lastClickSuppress>450&&!e.target.closest("#selbar,.w,#sheet"))hideSelBar();
