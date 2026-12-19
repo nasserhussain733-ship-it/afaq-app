@@ -56,7 +56,15 @@
       "pump|/pʌmp/|v.|يضخّ|",
       "invention|/ɪnˈvenʃn/|n.|اختراع|",
       "scholarship|/ˈskɑːlərʃɪp/|n.|منحة دراسية|",
-      "determination|/dɪˌtɜːrmɪˈneɪʃn/|n.|إصرار / عزيمة|"
+      "determination|/dɪˌtɜːrmɪˈneɪʃn/|n.|إصرار / عزيمة|",
+      "malawi|/məˈlɑːwi/|n.|ملاوي (دولة في أفريقيا)|اسم مكان ورد في القصة",
+      "william|/ˈwɪljəm/|n.|ويليام (اسم شخص)|اسم علم ورد في القصة",
+      "heavily|/ˈhevɪli/|adv.|بغزارة / بشدة|",
+      "miles|/maɪlz/|n.|أميال|",
+      "exciting|/ɪkˈsaɪtɪŋ/|adj.|مثير / مشوّق|",
+      "formed|/fɔːrmd/|v.|تشكّل / كوّن|",
+      "tractor|/ˈtræktər/|n.|جرّار زراعي|",
+      "pounding|/ˈpaʊndɪŋ/|v.|يدقّ بقوة / يخفق بشدة|"
     ],
     "arParas": [
       "في قرية زراعية هادئة في مالاوي، أحبّ فتى في الرابعة عشرة من عمره يُدعى ويليام تعلّم كيفية عمل الآلات. كان يقضي أمسياته في تفكيك أجهزة الراديو القديمة مع أصدقائه لفحص الأسلاك الملونة والقطع الدقيقة بداخلها. كانت عائلته تزرع الذرة في قطعة أرض صغيرة، وكانت الحياة اليومية في القرية تعتمد بشدة على الأمطار الموسمية.",
@@ -120,7 +128,18 @@
       "fare|/fer/|n.|أجرة رحلة|",
       "delay|/dɪˈleɪ/|n./v.|تأخير / يؤخر|",
       "pavement|/ˈpeɪvmənt/|n.|رصيف / سطح الطريق|",
-      "checklist|/ˈtʃeklɪst/|n.|قائمة مراجعة|"
+      "checklist|/ˈtʃeklɪst/|n.|قائمة مراجعة|",
+      "rayyan|/rɑːˈjɑːn/|n.|ريّان (اسم شخص)|اسم علم ورد في القصة",
+      "forehead|/ˈfɔːrhed/|n.|جبهة|",
+      "roadside|/ˈroʊdsaɪd/|n.|جانب الطريق|",
+      "panicking|/ˈpænɪkɪŋ/|v.|يُصاب بالذعر|",
+      "farther|/ˈfɑːrðər/|adv.|أبعد|",
+      "stonebridge|/ˈstoʊnbrɪdʒ/|n.|ستونبريدج (اسم مكان)|اسم مكان ورد في القصة",
+      "najjar|/nɑːˈdʒɑːr/|n.|نجّار (اسم عائلة)|اسم علم ورد في القصة",
+      "southbound|/ˈsaʊθbaʊnd/|adj.|متجه جنوباً|",
+      "unsafe|/ʌnˈseɪf/|adj.|غير آمن|",
+      "sedan|/sɪˈdæn/|n.|سيارة سيدان|",
+      "wipers|/ˈwaɪpərz/|n.|مساحات الزجاج الأمامي|"
     ]
   },
   {
@@ -174,7 +193,17 @@
       "mural|/ˈmjʊrəl/|n.|لوحة جدارية|",
       "auditorium|/ˌɔːdɪˈtɔːriəm/|n.|قاعة المسرح / الاحتفالات|",
       "profit|/ˈprɑːfɪt/|n.|ربح|",
-      "wireless|/ˈwaɪərləs/|adj.|لاسلكي|"
+      "wireless|/ˈwaɪərləs/|adj.|لاسلكي|",
+      "historical|/hɪˈstɔːrɪkl/|adj.|تاريخي|",
+      "lamar|/ləˈmɑːr/|n.|لمار (اسم شخص)|اسم علم ورد في القصة",
+      "safa|/ˈsɑːfɑː/|n.|صفا (اسم شخص)|اسم علم ورد في القصة",
+      "lanterns|/ˈlæntərnz/|n.|فوانيس|",
+      "scarves|/skɑːrvz/|n.|أوشحة|",
+      "tempera|/ˈtempərə/|n.|ألوان التمبرا (طلاء)|",
+      "semester|/səˈmestər/|n.|فصل دراسي|",
+      "helpers|/ˈhelpərz/|n.|مساعدون|",
+      "broad|/brɔːd/|adj.|عريض / واسع|",
+      "bow|/baʊ/|n.|انحناءة تحية (في هذه القصة)|"
     ]
   },
   {
@@ -227,7 +256,14 @@
       "textile|/ˈtekstaɪl/|n./adj.|منسوجات / نسيج|",
       "souvenir|/ˌsuːvəˈnɪr/|n.|تذكار|",
       "emblem|/ˈembləm/|n.|شعار / رمز|",
-      "observation|/ˌɑːbzərˈveɪʃn/|n.|ملاحظة / دقة نظر|"
+      "observation|/ˌɑːbzərˈveɪʃn/|n.|ملاحظة / دقة نظر|",
+      "saeed|/sɑːˈiːd/|n.|سعيد (اسم شخص)|اسم علم ورد في القصة",
+      "harith|/ˈhɑːrɪθ/|n.|حارث (اسم شخص)|اسم علم ورد في القصة",
+      "ancient|/ˈeɪnʃənt/|adj.|قديم / أثري|",
+      "correct|/kəˈrekt/|adj.|صحيح|",
+      "kids|/kɪdz/|n.|أطفال|",
+      "eighteenth|/ˌeɪˈtiːnθ/|adj.|الثامن عشر|",
+      "silk|/sɪlk/|n.|حرير|"
     ]
   },
   {
@@ -279,7 +315,15 @@
       "cardamom|/ˈkɑːrdəməm/|n.|هيل|",
       "scenic|/ˈsiːnɪk/|adj.|ذو منظر جميل|",
       "boast|/boʊst/|v.|يتفاخر بمزاح أو فخر|",
-      "conquer|/ˈkɑːŋkər/|v.|يتغلب على|"
+      "conquer|/ˈkɑːŋkər/|v.|يتغلب على|",
+      "idris|/ˈɪdrɪs/|n.|إدريس (اسم شخص)|اسم علم ورد في القصة",
+      "driven|/ˈdrɪvn/|v.|مقود / مدفوع|",
+      "electronic|/ɪˌlekˈtrɑːnɪk/|adj.|إلكتروني|",
+      "barber|/ˈbɑːrbər/|n.|حلّاق|",
+      "rawan|/ˈrɑːwɑːn/|n.|روان (اسم شخص)|اسم علم ورد في القصة",
+      "essential|/ɪˈsenʃl/|adj.|أساسي / ضروري|",
+      "upcoming|/ˈʌpkʌmɪŋ/|adj.|قادم / وشيك|",
+      "vacation|/veɪˈkeɪʃn/|n.|إجازة|"
     ]
   },
   {
@@ -332,7 +376,21 @@
       "shiver|/ˈʃɪvər/|v.|يرتجف من البرد|",
       "thermos|/ˈθɜːrməs/|n.|حافظة سوائل ساخنة (ترمس)|",
       "marmalade|/ˈmɑːrməleɪd/|n.|مربى الحمضيات / البرتقال|",
-      "puddle|/ˈpʌdl/|n.|بركة ماء صغيرة|"
+      "puddle|/ˈpʌdl/|n.|بركة ماء صغيرة|",
+      "zainab|/ˈzaɪnæb/|n.|زينب (اسم شخص)|اسم علم ورد في القصة",
+      "khadija|/xɑːˈdiːdʒɑː/|n.|خديجة (اسم شخص)|اسم علم ورد في القصة",
+      "cubes|/kjuːbz/|n.|مكعبات|",
+      "canvas|/ˈkænvəs/|n.|قماش قنب / لوحة رسم|",
+      "fat|/fæt/|adj.|سميك / ثقيل (هنا: قطرات كبيرة)|",
+      "raindrops|/ˈreɪndrɑːps/|n.|قطرات مطر|",
+      "splashing|/ˈsplæʃɪŋ/|v.|يتناثر / يتطاير الماء|",
+      "cobblestones|/ˈkɑːblstoʊnz/|n.|حجارة الرصف|",
+      "pillars|/ˈpɪlərz/|n.|أعمدة|",
+      "walkers|/ˈwɔːkərz/|n.|مشاة|",
+      "brewing|/ˈbruːɪŋ/|v.|يحضّر (الشاي) بالتخمير|",
+      "crackers|/ˈkrækərz/|n.|بسكويت مالح|",
+      "arches|/ˈɑːrtʃɪz/|n.|أقواس معمارية|",
+      "awning|/ˈɔːnɪŋ/|n.|مظلة خارجية|"
     ]
   },
   {
@@ -383,7 +441,15 @@
       "sheepishly|/ˈʃiːpɪʃli/|adv.|بخجل أو ارتباك خفيف|",
       "relief|/rɪˈliːf/|n.|ارتياح|",
       "luggage|/ˈlʌɡɪdʒ/|n.|أمتعة السفر|",
-      "waterproof|/ˈwɔːtərpruːf/|adj.|مقاوم للماء|"
+      "waterproof|/ˈwɔːtərpruːf/|adj.|مقاوم للماء|",
+      "younis|/ˈjuːnɪs/|n.|يونس (اسم شخص)|اسم علم ورد في القصة",
+      "duffel|/ˈdʌfl/|n.|حقيبة رياضية كبيرة|",
+      "sank|/sæŋk/|v.|غرق / غاص|",
+      "murad|/muˈrɑːd/|n.|مراد (اسم شخص)|اسم علم ورد في القصة",
+      "arranged|/əˈreɪndʒd/|v.|رتّب / نظّم|",
+      "unzipped|/ʌnˈzɪpt/|v.|فتح السحّاب|",
+      "easily|/ˈiːzəli/|adv.|بسهولة|",
+      "gear|/ɡɪr/|n.|معدّات|"
     ]
   },
   {
@@ -436,7 +502,18 @@
       "restore|/rɪˈstɔːr/|v.|يستعيد / يُرجع|",
       "foil|/fɔɪl/|n.|ورق قصدير / ألمنيوم|",
       "drain|/dreɪn/|v.|يستنزف / يستهلك|",
-      "chapter|/ˈtʃæptər/|n.|فصل من كتاب|"
+      "chapter|/ˈtʃæptər/|n.|فصل من كتاب|",
+      "sawsan|/ˈsɔːsɑːn/|n.|سوسن (اسم شخص)|اسم علم ورد في القصة",
+      "lantern|/ˈlæntərn/|n.|فانوس|",
+      "rooftop|/ˈruːftɑːp/|n.|سطح المبنى|",
+      "jawad|/dʒɑːˈwɑːd/|n.|جواد (اسم شخص)|اسم علم ورد في القصة",
+      "kit|/kɪt/|n.|طقم أدوات / عدّة|",
+      "workbench|/ˈwɜːrkbentʃ/|n.|طاولة عمل|",
+      "trace|/treɪs/|v.|يتتبّع|",
+      "minus|/ˈmaɪnəs/|n.|علامة الطرح / الناقص|",
+      "brightness|/ˈbraɪtnəs/|n.|سطوع / إضاءة|",
+      "indigo|/ˈɪndɪɡoʊ/|n.|نيلي|",
+      "cushions|/ˈkʊʃnz/|n.|وسائد|"
     ]
   },
   {
@@ -487,7 +564,18 @@
       "simmer|/ˈsɪmər/|v.|يغلي على نار هادئة|",
       "aroma|/əˈroʊmə/|n.|رائحة طيبة (للطعام)|",
       "acidity|/əˈsɪdəti/|n.|حموضة|",
-      "keepsake|/ˈkiːpseɪk/|n.|تذكار عزيز|"
+      "keepsake|/ˈkiːpseɪk/|n.|تذكار عزيز|",
+      "luqman|/lʊkˈmɑːn/|n.|لقمان (اسم شخص)|اسم علم ورد في القصة",
+      "cookbook|/ˈkʊkbʊk/|n.|كتاب طبخ|",
+      "najat|/ˈnædʒɑːt/|n.|نجاة (اسم شخص)|اسم علم ورد في القصة",
+      "handwriting|/ˈhændraɪtɪŋ/|n.|خط اليد|",
+      "chopped|/tʃɑːpt/|v.|قطّع / فرم|",
+      "impossible|/ɪmˈpɑːsəbl/|adj.|مستحيل|",
+      "speakerphone|/ˈspiːkərfoʊn/|n.|مكبّر صوت الهاتف|",
+      "cloves|/kloʊvz/|n.|قرنفل / فصوص ثوم|",
+      "teaspoon|/ˈtiːspuːn/|n.|ملعقة صغيرة|",
+      "earthy|/ˈɜːrθi/|adj.|ترابي (نكهة / رائحة)|",
+      "spoonful|/ˈspuːnfʊl/|n.|ملء ملعقة|"
     ]
   },
   {
@@ -538,7 +626,21 @@
       "twig|/twɪɡ/|n.|غصن صغير|",
       "insulated|/ˈɪnsəleɪtɪd/|adj.|معزول حرارياً|",
       "reed|/riːd/|n.|قصب الماء|",
-      "odometer|/oʊˈdɑːmɪtər/|n.|عداد المسافة|"
+      "odometer|/oʊˈdɑːmɪtər/|n.|عداد المسافة|",
+      "montaser|/mʊnˈtɑːsər/|n.|منتصر (اسم شخص)|اسم علم ورد في القصة",
+      "mazhar|/ˈmæzhɑːr/|n.|مظهر (اسم شخص)|اسم علم ورد في القصة",
+      "tire|/ˈtaɪər/|n.|إطار عجلة|",
+      "kiosk|/ˈkiːɑːsk/|n.|كشك|",
+      "cyclists|/ˈsaɪklɪsts/|n.|راكبو الدراجات|",
+      "grip|/ɡrɪp/|n.|قبضة / تماسك|",
+      "pebbles|/ˈpeblz/|n.|حصى صغيرة|",
+      "downward|/ˈdaʊnwərd/|adv.|نحو الأسفل|",
+      "easily|/ˈiːzəli/|adv.|بسهولة|",
+      "grassy|/ˈɡræsi/|adj.|معشوشب|",
+      "cycling|/ˈsaɪklɪŋ/|n.|ركوب الدراجات|",
+      "paddled|/ˈpædld/|v.|جدّف|",
+      "riverbank|/ˈrɪvərbæŋk/|n.|ضفة النهر|",
+      "foggy|/ˈfɔːɡi/|adj.|ضبابي|"
     ]
   },
   {
@@ -590,7 +692,26 @@
       "flawed|/flɔːd/|adj.|به عيب|",
       "bargain|/ˈbɑːrɡən/|n.|صفقة رابحة بسعر مخفض|",
       "pouch|/paʊtʃ/|n.|جراب / حقيبة صغيرة|",
-      "sparrow|/ˈsperoʊ/|n.|عصفور دوري|"
+      "sparrow|/ˈsperoʊ/|n.|عصفور دوري|",
+      "shahd|/ʃɑːhd/|n.|شهد (اسم شخص)|اسم علم ورد في القصة",
+      "basic|/ˈbeɪsɪk/|adj.|أساسي|",
+      "kit|/kɪt/|n.|طقم أدوات / عدّة|",
+      "lens|/lenz/|n.|عدسة|",
+      "noman|/ˈnoʊmɑːn/|n.|نعمان (اسم شخص)|اسم علم ورد في القصة",
+      "lenses|/ˈlenzɪz/|n.|عدسات|",
+      "film|/fɪlm/|n.|فيلم تصوير|",
+      "millimeter|/ˈmɪlɪmiːtər/|n.|مليمتر|",
+      "laid|/leɪd/|v.|وضع / ألقى|",
+      "mat|/mæt/|n.|حصيرة / وسادة مسطحة|",
+      "advisor|/ədˈvaɪzər/|n.|مستشار / مرشد|",
+      "faint|/feɪnt/|adj.|خافت / باهت|",
+      "filming|/ˈfɪlmɪŋ/|v.|يصوّر فيديو|",
+      "approvingly|/əˈpruːvɪŋli/|adv.|بإعجاب / باستحسان|",
+      "canvas|/ˈkænvəs/|n.|قماش قنب / لوحة رسم|",
+      "inner|/ˈɪnər/|adj.|داخلي|",
+      "crystal|/ˈkrɪstl/|n.|بلّور|",
+      "silky|/ˈsɪlki/|adj.|حريري ناعم|",
+      "protective|/prəˈtektɪv/|adj.|واقٍ / حامٍ|"
     ]
   },
   {
@@ -642,7 +763,27 @@
       "dandelion|/ˈdændɪlaɪən/|n.|زهرة الهندباء البرية|",
       "companion|/kəmˈpænjən/|n.|رفيق|",
       "bittersweet|/ˌbɪtərˈswiːt/|adj.|يمزج الحزن بالفرح|",
-      "rewarding|/rɪˈwɔːrdɪŋ/|adj.|مجزٍ / مُرضٍ نفسياً|"
+      "rewarding|/rɪˈwɔːrdɪŋ/|adj.|مجزٍ / مُرضٍ نفسياً|",
+      "ilyas|/ɪlˈjɑːs/|n.|إلياس (اسم شخص)|اسم علم ورد في القصة",
+      "activity|/ækˈtɪvəti/|n.|نشاط|",
+      "samah|/ˈsɑːmɑːh/|n.|سماح (اسم شخص)|اسم علم ورد في القصة",
+      "refilled|/ˌriːˈfɪld/|v.|أعاد ملء|",
+      "straw|/strɔː/|n.|قشّ / ماصّة|",
+      "bounded|/ˈbaʊndɪd/|v.|قفز بخفة|",
+      "farthest|/ˈfɑːrðɪst/|adj.|الأبعد|",
+      "curled|/kɜːrld/|v.|التفّ / تكوّر|",
+      "flattened|/ˈflætnd/|v.|سُوّي / انبسط|",
+      "cement|/sɪˈment/|n.|إسمنت|",
+      "helpers|/ˈhelpərz/|n.|مساعدون|",
+      "paperback|/ˈpeɪpərbæk/|n.|كتاب ورقي بغلاف عادي|",
+      "tilted|/ˈtɪltɪd/|v.|أمال / مال|",
+      "crept|/krept/|v.|تسلّل / زحف|",
+      "sniff|/snɪf/|v.|يشمّ|",
+      "nylon|/ˈnaɪlɑːn/|n.|نايلون|",
+      "wagging|/ˈwæɡɪŋ/|v.|يهزّ (ذيله)|",
+      "sniffed|/snɪft/|v.|شمّ|",
+      "couple|/ˈkʌpl/|n.|اثنان / زوجان|",
+      "newcomer|/ˈnuːkʌmər/|n.|قادم جديد|"
     ]
   },
   {
@@ -694,7 +835,19 @@
       "vowel|/ˈvaʊəl/|n.|حرف علة / صوت متحرك|",
       "receipt|/rɪˈsiːt/|n.|إيصال / فاتورة|",
       "doodle|/ˈduːdl/|n./v.|رسم عفوي / يخربش رسوماً|",
-      "hesitation|/ˌhezɪˈteɪʃn/|n.|تردد|"
+      "hesitation|/ˌhezɪˈteɪʃn/|n.|تردد|",
+      "maha|/ˈmɑːhɑː/|n.|مها (اسم شخص)|اسم علم ورد في القصة",
+      "program|/ˈproʊɡræm/|n.|برنامج|",
+      "emi|/ˈemi/|n.|إيمي (اسم شخص)|اسم علم ورد في القصة",
+      "osaka|/oʊˈsɑːkə/|n.|أوساكا (مدينة يابانية)|اسم مكان ورد في القصة",
+      "slapping|/ˈslæpɪŋ/|v.|يصفع / يضرب بالكف|",
+      "mischievously|/ˈmɪstʃɪvəsli/|adv.|بشقاوة|",
+      "comic|/ˈkɑːmɪk/|adj.|هزلي / كوميدي|",
+      "pronunciation|/prəˌnʌnsiˈeɪʃn/|n.|نطق|",
+      "mini|/ˈmɪni/|adj.|صغير / مصغّر|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "presentation|/ˌpriːznˈteɪʃn/|n.|عرض تقديمي|",
+      "funniest|/ˈfʌniɪst/|adj.|الأكثر إضحاكاً|"
     ]
   },
   {
@@ -745,7 +898,22 @@
       "rhythm|/ˈrɪðəm/|n.|إيقاع منتظم|",
       "chime|/tʃaɪm/|n.|صوت رنين لطيف|",
       "sincere|/sɪnˈsɪr/|adj.|صادق / مخلص|",
-      "composed|/kəmˈpoʊzd/|adj.|هادئ ومتماسك الأعصاب|"
+      "composed|/kəmˈpoʊzd/|adj.|هادئ ومتماسك الأعصاب|",
+      "hatim|/ˈhɑːtɪm/|n.|حاتم (اسم شخص)|اسم علم ورد في القصة",
+      "dawood|/dɑːˈwuːd/|n.|داوود (اسم شخص)|اسم علم ورد في القصة",
+      "motionless|/ˈmoʊʃnləs/|adj.|ساكن بلا حركة|",
+      "gripped|/ɡrɪpt/|v.|أمسك بقوة|",
+      "vents|/vents/|n.|فتحات تهوية|",
+      "shaft|/ʃæft/|n.|عمود / بئر المصعد|",
+      "continuously|/kənˈtɪnjuəsli/|adv.|باستمرار|",
+      "hiba|/ˈhɪbɑː/|n.|هبة (اسم شخص)|اسم علم ورد في القصة",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "steadier|/ˈstediər/|adj.|أكثر ثباتاً|",
+      "brightened|/ˈbraɪtnd/|v.|أشرق / أضاء|",
+      "mechanic|/məˈkænɪk/|n.|ميكانيكي|",
+      "restarting|/ˌriːˈstɑːrtɪŋ/|v.|يعيد التشغيل|",
+      "motor|/ˈmoʊtər/|n.|محرّك|",
+      "panicking|/ˈpænɪkɪŋ/|v.|يُصاب بالذعر|"
     ]
   },
   {
@@ -798,7 +966,20 @@
       "stake|/steɪk/|n.|وتد خشبي داعم|",
       "bark|/bɑːrk/|n.|لحاء الشجرة|",
       "laminated|/ˈlæmɪneɪtɪd/|adj.|مغلف بالبلاستيك لحفظ الورق|",
-      "stroller|/ˈstroʊlər/|n.|عربة أطفال|"
+      "stroller|/ˈstroʊlər/|n.|عربة أطفال|",
+      "tala|/ˈtɑːlɑː/|n.|تالا (اسم شخص)|اسم علم ورد في القصة",
+      "program|/ˈproʊɡræm/|n.|برنامج|",
+      "othman|/ɒθˈmɑːn/|n.|عثمان (اسم شخص)|اسم علم ورد في القصة",
+      "acacia|/əˈkeɪʃə/|n.|شجر السنط|",
+      "carob|/ˈkærəb/|n.|شجر الخرنوب|",
+      "flatbed|/ˈflætbed/|n.|شاحنة مسطّحة|",
+      "dug|/dʌɡ/|v.|حفر|",
+      "crowns|/kraʊnz/|n.|أعلى الأشجار (تيجان)|",
+      "casting|/ˈkæstɪŋ/|v.|يلقي (ظلالاً)|",
+      "songbirds|/ˈsɔːŋbɜːrdz/|n.|طيور مغرّدة|",
+      "perched|/pɜːrtʃt/|v.|جثم / حطّ|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "friendlier|/ˈfrendliər/|adj.|أكثر ودّاً|"
     ]
   },
   {
@@ -848,7 +1029,16 @@
       "intact|/ɪnˈtækt/|adj.|سليم / لم يُمس بسوء|",
       "matte|/mæt/|adj.|غير لامع (مطفي)|",
       "neon|/ˈniːɑːn/|adj.|لون ساطع / فسفوري|",
-      "chuckle|/ˈtʃʌkl/|v.|يضحك بخفة وهدوء|"
+      "chuckle|/ˈtʃʌkl/|v.|يضحك بخفة وهدوء|",
+      "ayman|/ˈaɪmɑːn/|n.|أيمن (اسم شخص)|اسم علم ورد في القصة",
+      "shell|/ʃel/|n.|قشرة / هيكل صلب|",
+      "unzipped|/ʌnˈzɪpt/|v.|فتح السحّاب|",
+      "bisher|/ˈbɪʃər/|n.|بشير (اسم شخص)|اسم علم ورد في القصة",
+      "barakat|/ˈbærəkɑːt/|n.|بركات (اسم شخص)|اسم علم ورد في القصة",
+      "graduation|/ˌɡrædʒuˈeɪʃn/|n.|تخرّج|",
+      "wissam|/wɪˈsɑːm/|n.|وسام (اسم شخص)|اسم علم ورد في القصة",
+      "contacted|/ˈkɑːntæktɪd/|v.|تواصل مع|",
+      "terminal|/ˈtɜːrmɪnl/|n.|صالة مطار|"
     ]
   },
   {
@@ -899,7 +1089,19 @@
       "rust-proof|/rʌst pruːf/|adj.|مقاوم للصدأ|",
       "magnetic|/mæɡˈnetɪk/|adj.|مغناطيسي|",
       "latch|/lætʃ/|n.|مزلاج / قفل باب|",
-      "bookmark|/ˈbʊkmɑːrk/|n.|فاصل كتاب|"
+      "bookmark|/ˈbʊkmɑːrk/|n.|فاصل كتاب|",
+      "sidra|/ˈsɪdrɑː/|n.|سدرة (اسم شخص)|اسم علم ورد في القصة",
+      "stormy|/ˈstɔːrmi/|adj.|عاصف|",
+      "paperbacks|/ˈpeɪpərbæks/|n.|كتب بغلاف ورقي|",
+      "marwan|/ˈmɑːrwɑːn/|n.|مروان (اسم شخص)|اسم علم ورد في القصة",
+      "toolbox|/ˈtuːlbɑːks/|n.|صندوق أدوات|",
+      "signboard|/ˈsaɪnbɔːrd/|n.|لوحة إعلانية|",
+      "banging|/ˈbæŋɪŋ/|v.|يطرق بقوة|",
+      "peek|/piːk/|v.|يختلس النظر|",
+      "arranged|/əˈreɪndʒd/|v.|رتّب / نظّم|",
+      "reachable|/ˈriːtʃəbl/|adj.|يمكن الوصول إليه|",
+      "cookbooks|/ˈkʊkbʊks/|n.|كتب طبخ|",
+      "lantern|/ˈlæntərn/|n.|فانوس|"
     ]
   },
   {
@@ -951,7 +1153,29 @@
       "crust|/krʌst/|n.|قشرة الخبز|",
       "tongs|/tɑːŋz/|n.|ملقط مطبخ|",
       "blister|/ˈblɪstər/|n.|فقاعة تحميص على الخبز|",
-      "thyme|/taɪm/|n.|زعتر|"
+      "thyme|/taɪm/|n.|زعتر|",
+      "faintly|/ˈfeɪntli/|adv.|بخفوت|",
+      "zakaria|/zəˈkɑːriːɑː/|n.|زكريا (اسم شخص)|اسم علم ورد في القصة",
+      "woken|/ˈwoʊkən/|v.|أُيقظ / استيقظ|",
+      "pole|/poʊl/|n.|عمود|",
+      "risen|/ˈrɪzn/|v.|ارتفع / طلع|",
+      "chickpeas|/ˈtʃɪkpiːz/|n.|حمّص (حبوب)|",
+      "incomplete|/ˌɪnkəmˈpliːt/|adj.|ناقص / غير مكتمل|",
+      "latifa|/læˈtiːfɑː/|n.|لطيفة (اسم شخص)|اسم علم ورد في القصة",
+      "grin|/ɡrɪn/|n.|ابتسامة عريضة|",
+      "incredible|/ɪnˈkredəbl/|adj.|لا يُصدَّق / مذهل|",
+      "flatbreads|/ˈflætbredz/|n.|أرغفة مسطّحة|",
+      "cast|/kæst/|adj.|مسبوك (حديد) / مصبوب|",
+      "range|/reɪndʒ/|n.|موقد الطبخ (في هذه القصة)|",
+      "gas|/ɡæs/|n.|غاز|",
+      "slender|/ˈslendər/|adj.|نحيل / رفيع|",
+      "flattened|/ˈflætnd/|v.|سُوّي / انبسط|",
+      "pinch|/pɪntʃ/|n.|رشّة / قرصة صغيرة|",
+      "puffing|/ˈpʌfɪŋ/|v.|ينفخ / ينتفخ|",
+      "magically|/ˈmædʒɪkli/|adv.|بشكل سحري|",
+      "airy|/ˈeri/|adj.|خفيف / مهوّى|",
+      "tore|/tɔːr/|v.|مزّق|",
+      "smoky|/ˈsmoʊki/|adj.|مدخّن / برائحة الدخان|"
     ]
   },
   {
@@ -1002,7 +1226,29 @@
       "parallel|/ˈpærəlel/|adj.|موازٍ|",
       "gleam|/ɡliːm/|n./v.|بريق خفيف / يلمع|",
       "driftwood|/ˈdrɪftwʊd/|n.|خشب طافٍ على الشاطئ|",
-      "frantic|/ˈfræntɪk/|adj.|محموم / مضطرب|"
+      "frantic|/ˈfræntɪk/|adj.|محموم / مضطرب|",
+      "yasmine|/jæzˈmiːn/|n.|ياسمين (اسم شخص)|اسم علم ورد في القصة",
+      "rippled|/ˈrɪpld/|v.|تموّج|",
+      "chilled|/tʃɪld/|adj.|مبرّد|",
+      "noura|/ˈnuːrɑː/|n.|نورة (اسم شخص)|اسم علم ورد في القصة",
+      "graduation|/ˌɡrædʒuˈeɪʃn/|n.|تخرّج|",
+      "unloaded|/ʌnˈloʊdɪd/|v.|أفرغ الحمولة|",
+      "footprints|/ˈfʊtprɪnts/|n.|آثار أقدام|",
+      "random|/ˈrændəm/|adj.|عشوائي|",
+      "digging|/ˈdɪɡɪŋ/|v.|يحفر|",
+      "rectangle|/ˈrektæŋɡl/|n.|مستطيل|",
+      "checkerboard|/ˈtʃekərbɔːrd/|n.|لوح مربعات (شطرنج)|",
+      "stakes|/steɪks/|n.|أوتاد|",
+      "kite|/kaɪt/|n.|طائرة ورقية|",
+      "knelt|/nelt/|v.|جثا على ركبتيه|",
+      "centimeters|/ˈsentɪmiːtərz/|n.|سنتيمترات|",
+      "lavender|/ˈlævəndər/|n.|خزامى|",
+      "shell|/ʃel/|n.|صدفة بحرية|",
+      "metallic|/məˈtælɪk/|adj.|معدني|",
+      "easier|/ˈiːziər/|adj.|أسهل|",
+      "sparkle|/ˈspɑːrkl/|n.|بريق / لمعان|",
+      "inhaled|/ɪnˈheɪld/|v.|استنشق|",
+      "fastened|/ˈfæsnd/|v.|ثبّت / أغلق بإحكام|"
     ]
   },
   {
@@ -1050,7 +1296,14 @@
       "curveball|/ˈkɜːrvbɔːl/|n.|سؤال أو موقف مفاجئ غير متوقع|",
       "alphabetical|/ˌælfəˈbetɪkl/|adj.|أبجدي (حسب الحروف)|",
       "acknowledge|/əkˈnɑːlɪdʒ/|v.|يبدي انتباهاً / يعترف بوجود شخص|",
-      "genuinely|/ˈdʒenjuɪnli/|adv.|بصدق وإخلاص|"
+      "genuinely|/ˈdʒenjuɪnli/|adv.|بصدق وإخلاص|",
+      "suhail|/suˈheɪl/|n.|سهيل (اسم شخص)|اسم علم ورد في القصة",
+      "bushra|/ˈbʊʃrɑː/|n.|بشرى (اسم شخص)|اسم علم ورد في القصة",
+      "fancy|/ˈfænsi/|adj.|فاخر / أنيق|",
+      "unhurried|/ʌnˈhɜːrid/|adj.|غير متعجّل|",
+      "contact|/ˈkɑːntækt/|n.|تواصل / اتصال|",
+      "sunlit|/ˈsʌnlɪt/|adj.|مشمس / مضاء بالشمس|",
+      "beforehand|/bɪˈfɔːrhænd/|adv.|مسبقاً|"
     ]
   },
   {
@@ -1101,7 +1354,22 @@
       "competitive|/kəmˈpetətɪv/|adj.|تنافسي|",
       "nickname|/ˈnɪkneɪm/|n.|لقب طريف|",
       "charades|/ʃəˈreɪdz/|n.|لعبة التمثيل الصامت للكلمات|",
-      "device|/dɪˈvaɪs/|n.|جهاز إلكتروني|"
+      "device|/dɪˈvaɪs/|n.|جهاز إلكتروني|",
+      "safiya|/səˈfiːjɑː/|n.|صفية (اسم شخص)|اسم علم ورد في القصة",
+      "haroun|/hɑːˈruːn/|n.|هارون (اسم شخص)|اسم علم ورد في القصة",
+      "social|/ˈsoʊʃl/|adj.|اجتماعي|",
+      "doubtful|/ˈdaʊtfl/|adj.|متشكّك / غير متأكد|",
+      "hesitation|/ˌhezɪˈteɪʃn/|n.|تردّد|",
+      "grinning|/ˈɡrɪnɪŋ/|v.|يبتسم ابتسامة عريضة|",
+      "sheepishly|/ˈʃiːpɪʃli/|adv.|بخجل وإحراج|",
+      "jigsaw|/ˈdʒɪɡsɔː/|n.|أحجية تركيب|",
+      "brewed|/bruːd/|v.|حضّر (الشاي أو القهوة)|",
+      "cardamom|/ˈkɑːrdəməm/|n.|هيل|",
+      "notification|/ˌnoʊtɪfɪˈkeɪʃn/|n.|إشعار|",
+      "livelier|/ˈlaɪvliər/|adj.|أكثر حيوية|",
+      "unhurried|/ʌnˈhɜːrid/|adj.|غير متعجّل|",
+      "giraffe|/dʒəˈræf/|n.|زرافة|",
+      "rectangles|/ˈrektæŋɡlz/|n.|مستطيلات|"
     ]
   },
   {
@@ -1151,7 +1419,19 @@
       "solder|/ˈsɑːdər/|v.|يلحم سلكاً بالقصدير|",
       "mute|/mjuːt/|v.|يكتم الصوت|",
       "handheld|/ˈhændheld/|adj.|محمول باليد|",
-      "broth|/brɔːθ/|n.|مرق الطبخ|"
+      "broth|/brɔːθ/|n.|مرق الطبخ|",
+      "kinaan|/kɪˈnɑːn/|n.|كنعان (اسم شخص)|اسم علم ورد في القصة",
+      "taysir|/ˈteɪsɪr/|n.|تيسير (اسم شخص)|اسم علم ورد في القصة",
+      "beforehand|/bɪˈfɔːrhænd/|adv.|مسبقاً|",
+      "notepad|/ˈnoʊtpæd/|n.|دفتر ملاحظات|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "raghad|/ˈrɑːɡɑːd/|n.|رغد (اسم شخص)|اسم علم ورد في القصة",
+      "headphones|/ˈhedfoʊnz/|n.|سماعات رأس|",
+      "connector|/kəˈnektər/|n.|وصلة / موصّل|",
+      "impossible|/ɪmˈpɑːsəbl/|adj.|مستحيل|",
+      "livelier|/ˈlaɪvliər/|adj.|أكثر حيوية|",
+      "homeroom|/ˈhoʊmruːm/|n.|الفصل الأساسي (حصة الإرشاد)|",
+      "gear|/ɡɪr/|n.|معدّات|"
     ]
   },
   {
@@ -1201,7 +1481,21 @@
       "smudge|/smʌdʒ/|v./n.|يلطخ الحبر / لطخة|",
       "gel|/dʒel/|n.|حبر جل / مادة هلامية|",
       "transparent|/trænsˈperənt/|adj.|شفاف|",
-      "dramatic|/drəˈmætɪk/|adj.|درامي / مثير|"
+      "dramatic|/drəˈmætɪk/|adj.|درامي / مثير|",
+      "bayan|/bəˈjɑːn/|n.|بيان (اسم شخص)|اسم علم ورد في القصة",
+      "geography|/dʒiˈɑːɡrəfi/|n.|جغرافيا|",
+      "rafiq|/ræˈfiːk/|n.|رفيق (اسم شخص)|اسم علم ورد في القصة",
+      "zipper|/ˈzɪpər/|n.|سحّاب|",
+      "cloudburst|/ˈklaʊdbɜːrst/|n.|هطول مطر مفاجئ غزير|",
+      "slung|/slʌŋ/|v.|علّق على الكتف / ألقى|",
+      "sank|/sæŋk/|v.|غرق / غاص|",
+      "blurry|/ˈblɜːri/|adj.|ضبابي / غير واضح|",
+      "laid|/leɪd/|v.|وضع / ألقى|",
+      "hairdryer|/ˈherdraɪər/|n.|مجفف شعر|",
+      "curls|/kɜːrlz/|n.|تجعيدات|",
+      "readable|/ˈriːdəbl/|adj.|مقروء|",
+      "rewrote|/ˌriːˈroʊt/|v.|أعاد كتابة|",
+      "flap|/flæp/|n.|لسان / غطاء طيّ|"
     ]
   },
   {
@@ -1252,7 +1546,13 @@
       "shutter|/ˈʃʌtər/|n.|مصراع خشبي للنافذة|",
       "glare|/ɡler/|n.|وهج شديد للشمس|",
       "landlord|/ˈlændlɔːrd/|n.|مالك العقار|",
-      "lease|/liːs/|n.|عقد إيجار|"
+      "lease|/liːs/|n.|عقد إيجار|",
+      "obaida|/oʊˈbaɪdɑː/|n.|عبيدة (اسم شخص)|اسم علم ورد في القصة",
+      "naji|/ˈnɑːdʒi/|n.|ناجي (اسم شخص)|اسم علم ورد في القصة",
+      "fiber|/ˈfaɪbər/|n.|ألياف (هنا: إنترنت الألياف الضوئية)|",
+      "easily|/ˈiːzəli/|adv.|بسهولة|",
+      "inward|/ˈɪnwərd/|adv.|إلى الداخل|",
+      "doves|/dʌvz/|n.|حمام / يمام|"
     ]
   },
   {
@@ -1304,7 +1604,19 @@
       "hasty|/ˈheɪsti/|adj.|متعجل / متسرع|",
       "rook|/rʊk/|n.|قطعة القلعة / الرخ في الشطرنج|",
       "draw|/drɔː/|n.|تعادل في المباراة|",
-      "discipline|/ˈdɪsəplɪn/|n.|انضباط / التزام|"
+      "discipline|/ˈdɪsəplɪn/|n.|انضباط / التزام|",
+      "chess|/tʃes/|n.|شطرنج|",
+      "rakan|/ˈrɑːkɑːn/|n.|راكان (اسم شخص)|اسم علم ورد في القصة",
+      "reset|/ˌriːˈset/|v.|أعاد ترتيب / ضبط من جديد|",
+      "knights|/naɪts/|n.|أحصنة الشطرنج (فرسان)|",
+      "nizam|/nɪˈzɑːm/|n.|نظام (اسم شخص)|اسم علم ورد في القصة",
+      "physics|/ˈfɪzɪks/|n.|فيزياء|",
+      "knight|/naɪt/|n.|حصان الشطرنج (فارس)|",
+      "purely|/ˈpjʊrli/|adv.|بحتاً / فقط|",
+      "pawn|/pɔːn/|n.|بيدق|",
+      "shield|/ʃiːld/|n.|درع|",
+      "pawns|/pɔːnz/|n.|بيادق|",
+      "lone|/loʊn/|adj.|وحيد / منفرد|"
     ]
   },
   {
@@ -1356,7 +1668,25 @@
       "streak|/striːk/|n./v.|خط ضوئي سريع / يمر كالبرق|",
       "Milky Way|/ˈmɪlki weɪ/|n.|مجرة درب التبانة|",
       "Saturn|/ˈsætərn/|n.|كوكب زحل|",
-      "tally|/ˈtæli/|n.|سجل العدّ / الإحصاء|"
+      "tally|/ˈtæli/|n.|سجل العدّ / الإحصاء|",
+      "arwa|/ˈɑːrwɑː/|n.|أروى (اسم شخص)|اسم علم ورد في القصة",
+      "sinan|/sɪˈnɑːn/|n.|سنان (اسم شخص)|اسم علم ورد في القصة",
+      "tripod|/ˈtraɪpɑːd/|n.|حامل ثلاثي القوائم|",
+      "vast|/væst/|adj.|شاسع / واسع جداً|",
+      "mats|/mæts/|n.|حصائر|",
+      "meteor|/ˈmiːtiər/|n.|شهاب|",
+      "sparkled|/ˈspɑːrkld/|v.|تلألأ|",
+      "scattered|/ˈskætərd/|v.|تناثر / مبعثر|",
+      "silvery|/ˈsɪlvəri/|adj.|فضّي|",
+      "disappointment|/ˌdɪsəˈpɔɪntmənt/|n.|خيبة أمل|",
+      "tales|/teɪlz/|n.|حكايات|",
+      "tore|/tɔːr/|v.|مزّق|",
+      "milky|/ˈmɪlki/|adj.|حليبي / كالحليب|",
+      "lying|/ˈlaɪɪŋ/|v.|مستلقٍ|",
+      "meteors|/ˈmiːtiərz/|n.|شهب|",
+      "sleepily|/ˈsliːpɪli/|adv.|بنعاس|",
+      "dashboard|/ˈdæʃbɔːrd/|n.|لوحة قيادة السيارة|",
+      "beauty|/ˈbjuːti/|n.|جمال|"
     ]
   },
   {
@@ -1407,7 +1737,29 @@
       "socket|/ˈsɑːkɪt/|n.|مقبس / قاعدة مصباح|",
       "landfill|/ˈlændfɪl/|n.|مكب النفايات|",
       "mend|/mend/|n./v.|إصلاح / يرتق|",
-      "shears|/ʃɪrz/|n.|مقص تقليم الحدائق|"
+      "shears|/ʃɪrz/|n.|مقص تقليم الحدائق|",
+      "saif|/seɪf/|n.|سيف (اسم شخص)|اسم علم ورد في القصة",
+      "akram|/ˈækrɑːm/|n.|أكرم (اسم شخص)|اسم علم ورد في القصة",
+      "arrange|/əˈreɪndʒ/|v.|يرتّب|",
+      "toolboxes|/ˈtuːlbɑːksɪz/|n.|صناديق أدوات|",
+      "extension|/ɪkˈstenʃn/|n.|تمديد (كابل تمديد)|",
+      "headphones|/ˈhedfoʊnz/|n.|سماعات رأس|",
+      "burnt|/bɜːrnt/|adj.|محترق|",
+      "safer|/ˈseɪfər/|adj.|أكثر أماناً|",
+      "electricians|/ɪˌlekˈtrɪʃnz/|n.|كهربائيون|",
+      "woodworkers|/ˈwʊdwɜːrkərz/|n.|نجّارون|",
+      "crumb|/krʌm/|n.|فتات|",
+      "contacts|/ˈkɑːntækts/|n.|نقاط توصيل / جهات اتصال|",
+      "intake|/ˈɪnteɪk/|n.|استقبال / تسجيل دخول|",
+      "escorted|/ˈeskɔːrtɪd/|v.|رافق|",
+      "none|/nʌn/|pron.|لا أحد / ولا واحد|",
+      "replaceable|/rɪˈpleɪsəbl/|adj.|قابل للاستبدال|",
+      "darkened|/ˈdɑːrkənd/|v.|أظلم|",
+      "donation|/doʊˈneɪʃn/|n.|تبرّع|",
+      "fuses|/ˈfjuːzɪz/|n.|فيوزات|",
+      "adjustment|/əˈdʒʌstmənt/|n.|تعديل / ضبط|",
+      "unnecessary|/ʌnˈnesəseri/|adj.|غير ضروري|",
+      "tallied|/ˈtælid/|v.|أحصى / عدّ|"
     ]
   },
   {
@@ -1458,7 +1810,24 @@
       "pitch|/pɪtʃ/|n.|طبقة الصوت أو النغمة|",
       "startle|/ˈstɑːrtl/|v.|يفاجئ / يفزع|",
       "breakthrough|/ˈbreɪkθruː/|n.|تقدم كبير مفاجئ|",
-      "acoustic|/əˈkuːstɪk/|adj.|موسيقى صوتية هادئة دون مكبرات إلكترونية|"
+      "acoustic|/əˈkuːstɪk/|adj.|موسيقى صوتية هادئة دون مكبرات إلكترونية|",
+      "nirmeen|/nɪrˈmiːn/|n.|نرمين (اسم شخص)|اسم علم ورد في القصة",
+      "haytham|/ˈhaɪθæm/|n.|هيثم (اسم شخص)|اسم علم ورد في القصة",
+      "abroad|/əˈbrɔːd/|adv.|في الخارج|",
+      "kiwi|/ˈkiːwi/|n.|طائر الكيوي|",
+      "sunlit|/ˈsʌnlɪt/|adj.|مشمس / مضاء بالشمس|",
+      "closer|/ˈkloʊsər/|adv.|أقرب|",
+      "refill|/ˌriːˈfɪl/|v.|يعيد الملء|",
+      "shuffled|/ˈʃʌfld/|v.|مشى بخطوات جرّ / تحرّك ببطء|",
+      "gripped|/ɡrɪpt/|v.|أمسك بقوة|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "scratchy|/ˈskrætʃi/|adj.|خشن / مخدوش|",
+      "tilted|/ˈtɪltɪd/|v.|أمال / مال|",
+      "beat|/biːt/|n.|إيقاع / نبضة|",
+      "onward|/ˈɑːnwərd/|adv.|إلى الأمام|",
+      "bobbed|/bɑːbd/|v.|تمايل صعوداً ونزولاً|",
+      "bookshelves|/ˈbʊkʃelvz/|n.|رفوف كتب|",
+      "puffed|/pʌft/|v.|نفخ / أخرج نفساً|"
     ]
   },
   {
@@ -1509,7 +1878,21 @@
       "wheelhouse|/ˈwiːlhaʊs/|n.|غرفة قيادة القارب|",
       "spray|/spreɪ/|n.|رذاذ الماء|",
       "wake|/weɪk/|n.|أثر القارب على سطح الماء|",
-      "lighthouse|/ˈlaɪthaʊs/|n.|منارة بحرية|"
+      "lighthouse|/ˈlaɪthaʊs/|n.|منارة بحرية|",
+      "thamer|/ˈθɑːmər/|n.|ثامر (اسم شخص)|اسم علم ورد في القصة",
+      "seventieth|/ˈsevntiəθ/|adj.|السبعون|",
+      "churn|/tʃɜːrn/|v.|يمخر / يضطرب (الماء)|",
+      "canvas|/ˈkænvəs/|n.|قماش قنب / لوحة رسم|",
+      "cabin|/ˈkæbɪn/|n.|مقصورة / كوخ|",
+      "zuhair|/zuˈhaɪr/|n.|زهير (اسم شخص)|اسم علم ورد في القصة",
+      "chuckled|/ˈtʃʌkld/|v.|ضحك ضحكة خافتة|",
+      "gatherings|/ˈɡæðərɪŋz/|n.|تجمّعات|",
+      "unloading|/ʌnˈloʊdɪŋ/|v.|يُفرغ الحمولة|",
+      "vest|/vest/|n.|سترة (صدرية)|",
+      "sparkled|/ˈspɑːrkld/|v.|تلألأ|",
+      "bow|/baʊ/|n.|مقدّمة السفينة|",
+      "seagulls|/ˈsiːɡʌlz/|n.|نوارس|",
+      "uphill|/ˌʌpˈhɪl/|adv.|صعوداً نحو أعلى التل|"
     ]
   },
   {
@@ -1560,7 +1943,25 @@
       "spotless|/ˈspɑːtləs/|adj.|نظيف تماماً بلا بقعة|",
       "archive|/ˈɑːrkaɪv/|v./n.|يؤرشف / أرشيف|",
       "waive|/weɪv/|v.|يعفي من / يتنازل عن رسوم|",
-      "edition|/ɪˈdɪʃn/|n.|طبعة كتاب|"
+      "edition|/ɪˈdɪʃn/|n.|طبعة كتاب|",
+      "attic|/ˈætɪk/|n.|علّية|",
+      "miral|/ˈmɪrɑːl/|n.|ميرال (اسم شخص)|اسم علم ورد في القصة",
+      "bound|/baʊnd/|adj.|مجلّد (بغلاف)|",
+      "flap|/flæp/|n.|لسان / غطاء طيّ|",
+      "hardcover|/ˈhɑːrdkʌvər/|n.|كتاب بغلاف صلب|",
+      "forehead|/ˈfɔːrhed/|n.|جبهة|",
+      "astronomy|/əˈstrɑːnəmi/|n.|علم الفلك|",
+      "handwriting|/ˈhændraɪtɪŋ/|n.|خط اليد|",
+      "sunlit|/ˈsʌnlɪt/|adj.|مشمس / مضاء بالشمس|",
+      "scanners|/ˈskænərz/|n.|ماسحات ضوئية|",
+      "scanner|/ˈskænər/|n.|ماسح ضوئي|",
+      "awatif|/ɑːˈwɑːtɪf/|n.|عواطف (اسم شخص)|اسم علم ورد في القصة",
+      "ancient|/ˈeɪnʃənt/|adj.|قديم / أثري|",
+      "atlases|/ˈætləsɪz/|n.|أطالس|",
+      "donations|/doʊˈneɪʃnz/|n.|تبرّعات|",
+      "vintage|/ˈvɪntɪdʒ/|adj.|قديم أصيل (طراز عتيق)|",
+      "mounted|/ˈmaʊntɪd/|v.|ثبّت / علّق|",
+      "uncovered|/ʌnˈkʌvərd/|v.|كشف / اكتشف|"
     ]
   },
   {
@@ -1610,7 +2011,24 @@
       "footbridge|/ˈfʊtbrɪdʒ/|n.|جسر للمشاة|",
       "liner|/ˈlaɪnər/|n.|بطانة داخلية|",
       "bonus|/ˈboʊnəs/|n.|مكافأة إضافية|",
-      "carnation|/kɑːrˈneɪʃn/|n.|زهرة القرنفل|"
+      "carnation|/kɑːrˈneɪʃn/|n.|زهرة القرنفل|",
+      "sunburst|/ˈsʌnbɜːrst/|n.|اسم محل (انبثاق الشمس)|اسم علم ورد في القصة",
+      "iyad|/iːˈjɑːd/|n.|إياد (اسم شخص)|اسم علم ورد في القصة",
+      "najla|/ˈnædʒlɑː/|n.|نجلاء (اسم شخص)|اسم علم ورد في القصة",
+      "cones|/koʊnz/|n.|مخاريط ورقية (لفّ الزهور)|",
+      "graduation|/ˌɡrædʒuˈeɪʃn/|n.|تخرّج|",
+      "oakwood|/ˈoʊkwʊd/|n.|أوك وود (اسم مكان)|اسم مكان ورد في القصة",
+      "pedaling|/ˈpedlɪŋ/|v.|يدوس على الدوّاسة|",
+      "avenues|/ˈævənuːz/|n.|شوارع واسعة|",
+      "propped|/prɑːpt/|v.|أسند|",
+      "cone|/koʊn/|n.|مخروط|",
+      "wrapper|/ˈræpər/|n.|غلاف / ورق تغليف|",
+      "congratulations|/kənˌɡrætʃuˈleɪʃnz/|n.|تهانينا|",
+      "bore|/bɔːr/|v.|حمل (اسماً أو علامة)|",
+      "forms|/fɔːrmz/|n.|نماذج / استمارات|",
+      "unwrapped|/ʌnˈræpt/|v.|فتح التغليف|",
+      "recipient|/rɪˈsɪpiənt/|n.|مُستلِم|",
+      "sneak|/sniːk/|v.|يتسلل بحذر|"
     ]
   },
   {
@@ -1661,7 +2079,25 @@
       "highlighter|/ˈhaɪlaɪtər/|n.|قلم تحديد ملون|",
       "felt|/felt/|n.|قماش لبّاد ناعم|",
       "scrape|/skreɪp/|v.|يحتك بصوت خشن|",
-      "nagging|/ˈnæɡɪŋ/|n.|إلحاح أو تذمر متكرر|"
+      "nagging|/ˈnæɡɪŋ/|n.|إلحاح أو تذمر متكرر|",
+      "rasha|/ˈrɑːʃɑː/|n.|رشا (اسم شخص)|اسم علم ورد في القصة",
+      "waad|/ˈwɑːɑːd/|n.|وعد (اسم شخص)|اسم علم ورد في القصة",
+      "biology|/baɪˈɑːlədʒi/|n.|علم الأحياء|",
+      "quizzes|/ˈkwɪzɪz/|n.|اختبارات قصيرة|",
+      "glared|/ɡlerd/|v.|حدّق بغضب|",
+      "active|/ˈæktɪv/|adj.|نشِط|",
+      "glare|/ɡler/|n.|وهج / ضوء ساطع مزعج|",
+      "rectangular|/rekˈtæŋɡjələr/|adj.|مستطيل الشكل|",
+      "outward|/ˈaʊtwərd/|adv.|نحو الخارج|",
+      "blazing|/ˈbleɪzɪŋ/|adj.|متوهّج / محرق|",
+      "inexpensive|/ˌɪnɪkˈspensɪv/|adj.|رخيص / غير مكلف|",
+      "downward|/ˈdaʊnwərd/|adv.|نحو الأسفل|",
+      "console|/ˈkɑːnsoʊl/|n.|طاولة جانبية (كونسول)|",
+      "slippers|/ˈslɪpərz/|n.|خفّ / شبشب منزلي|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "furniture|/ˈfɜːrnɪtʃər/|n.|أثاث|",
+      "pistachio|/pɪˈstæʃioʊ/|n.|فستق حلبي|",
+      "arranging|/əˈreɪndʒɪŋ/|v.|يرتّب|"
     ]
   },
   {
@@ -1715,7 +2151,32 @@
       "burlap|/ˈbɜːrlæp/|n.|خيش نسيجي خشن|",
       "washer|/ˈwɔːʃər/|n.|حلقة مطاطية مانعة للتسرب في الصنبور|",
       "eggplant|/ˈeɡplænt/|n.|باذنجان|",
-      "thrive|/θraɪv/|v.|ينمو ويزدهر بقوة|"
+      "thrive|/θraɪv/|v.|ينمو ويزدهر بقوة|",
+      "diyaa|/ˈdiːjɑː/|n.|ضياء (اسم شخص)|اسم علم ورد في القصة",
+      "downpours|/ˈdaʊnpɔːrz/|n.|أمطار غزيرة مفاجئة|",
+      "drains|/dreɪnz/|n.|مصارف مياه|",
+      "rooftop|/ˈruːftɑːp/|n.|سطح المبنى|",
+      "salem|/ˈsɑːləm/|n.|سالم (اسم شخص)|اسم علم ورد في القصة",
+      "builders|/ˈbɪldərz/|n.|بنّاؤون|",
+      "tub|/tʌb/|n.|حوض / وعاء كبير|",
+      "pipe|/paɪp/|n.|أنبوب|",
+      "cinder|/ˈsɪndər/|n.|خبث / فحم متحجّر (طوب الأسمنت)|",
+      "centimeters|/ˈsentɪmiːtərz/|n.|سنتيمترات|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "circular|/ˈsɜːrkjələr/|adj.|دائري|",
+      "rim|/rɪm/|n.|حافة|",
+      "layers|/ˈleɪərz/|n.|طبقات|",
+      "mesh|/meʃ/|n.|شبك / سلك شبكي|",
+      "twigs|/twɪɡz/|n.|أغصان صغيرة|",
+      "jasmine|/ˈdʒæzmɪn/|n.|ياسمين|",
+      "rainstorm|/ˈreɪnstɔːrm/|n.|عاصفة مطرية|",
+      "crystal|/ˈkrɪstl/|n.|بلّور|",
+      "splashing|/ˈsplæʃɪŋ/|v.|يتناثر / يتطاير الماء|",
+      "liters|/ˈliːtərz/|n.|لترات|",
+      "mineral|/ˈmɪnərəl/|adj.|معدني|",
+      "grinned|/ɡrɪnd/|v.|ابتسم ابتسامة عريضة|",
+      "purely|/ˈpjʊrli/|adv.|بحتاً / فقط|",
+      "pipes|/paɪps/|n.|أنابيب|"
     ]
   },
   {
@@ -1768,7 +2229,34 @@
       "flamingo|/fləˈmɪŋɡoʊ/|n.|طائر النحام (الفلامنغو)|",
       "rhythmically|/ˈrɪðmɪkli/|adv.|بإيقاع متناغم|",
       "slender|/ˈslendər/|adj.|نحيل وممشوق|",
-      "brine|/braɪn/|n.|ماء شديد الملوحة|"
+      "brine|/braɪn/|n.|ماء شديد الملوحة|",
+      "ghaith|/ɡaɪθ/|n.|غيث (اسم شخص)|اسم علم ورد في القصة",
+      "shaker|/ˈʃeɪkər/|n.|شاكر (اسم شخص)|اسم علم ورد في القصة",
+      "pelican|/ˈpelɪkən/|n.|بجع|",
+      "reliably|/rɪˈlaɪəbli/|adv.|بشكل موثوق|",
+      "ledges|/ˈledʒɪz/|n.|حواف صخرية|",
+      "repaving|/ˌriːˈpeɪvɪŋ/|n.|إعادة رصف|",
+      "recent|/ˈriːsnt/|adj.|حديث / أخير|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "gear|/ɡɪr/|n.|معدّات|",
+      "wagon|/ˈwæɡən/|n.|سيارة ستيشن / عربة|",
+      "tamarisk|/ˈtæmərɪsk/|n.|شجر الأثل|",
+      "grassy|/ˈɡræsi/|adj.|معشوشب|",
+      "reeds|/riːdz/|n.|قصب|",
+      "timber|/ˈtɪmbər/|n.|أخشاب|",
+      "slamming|/ˈslæmɪŋ/|v.|يُغلق بعنف|",
+      "windless|/ˈwɪndləs/|adj.|بلا رياح|",
+      "underwater|/ˌʌndərˈwɔːtər/|adv.|تحت الماء|",
+      "stilts|/stɪlts/|n.|دعامات خشبية عالية|",
+      "chatter|/ˈtʃætər/|n.|ثرثرة / ضجيج كلام|",
+      "shorebirds|/ˈʃɔːrbɜːrdz/|n.|طيور الشواطئ|",
+      "avocets|/ˈævəsets/|n.|طيور طويلة المنقار (الأفوسيت)|",
+      "upturned|/ʌpˈtɜːrnd/|adj.|مقلوب إلى أعلى|",
+      "shrimp|/ʃrɪmp/|n.|روبيان / جمبري|",
+      "ripples|/ˈrɪplz/|n.|تموّجات|",
+      "geography|/dʒiˈɑːɡrəfi/|n.|جغرافيا|",
+      "broad|/brɔːd/|adj.|عريض / واسع|",
+      "telephoto|/ˌtelɪˈfoʊtoʊ/|adj.|تقريبي (عدسة تصوير بعيد)|"
     ]
   },
   {
@@ -1819,7 +2307,23 @@
       "bumper|/ˈbʌmpər/|n.|نقطة سيليكون بارزة واقية|",
       "cinnamon|/ˈsɪnəmən/|n.|قرفة|",
       "shortcut|/ˈʃɔːrtkʌt/|n.|اختصار سريع|",
-      "scale|/skeɪl/|n.|سُلّم موسيقي / مقياس|"
+      "scale|/skeɪl/|n.|سُلّم موسيقي / مقياس|",
+      "tawfiq|/ˈtɑːwfiːk/|n.|توفيق (اسم شخص)|اسم علم ورد في القصة",
+      "aseel|/əˈsiːl/|n.|أصيل (اسم شخص)|اسم علم ورد في القصة",
+      "helpers|/ˈhelpərz/|n.|مساعدون|",
+      "binders|/ˈbaɪndərz/|n.|ملفات حافظة|",
+      "watchful|/ˈwɑːtʃfl/|adj.|يقظ|",
+      "fingertips|/ˈfɪŋɡərtɪps/|n.|أطراف الأصابع|",
+      "alike|/əˈlaɪk/|adj.|متشابه|",
+      "helplessly|/ˈhelpləsli/|adv.|بلا حيلة|",
+      "markers|/ˈmɑːrkərz/|n.|علامات / أقلام تلوين عريضة|",
+      "easier|/ˈiːziər/|adj.|أسهل|",
+      "briefcase|/ˈbriːfkeɪs/|n.|حقيبة أوراق|",
+      "cells|/selz/|n.|خلايا (هنا: خانات)|",
+      "adhesive|/ədˈhiːsɪv/|adj.|لاصق|",
+      "silicone|/ˈsɪlɪkoʊn/|n.|سيليكون|",
+      "cardamom|/ˈkɑːrdəməm/|n.|هيل|",
+      "sesame|/ˈsesəmi/|n.|سمسم|"
     ]
   },
   {
@@ -1871,7 +2375,46 @@
       "pliers|/ˈplaɪərz/|n.|كماشة / زرادية|",
       "seam|/siːm/|n.|درز أو خط خياطة|",
       "dense|/dens/|adj.|كثيف متشابك|",
-      "relieved|/rɪˈliːvd/|adj.|مرتاح البال|"
+      "relieved|/rɪˈliːvd/|adj.|مرتاح البال|",
+      "poplar|/ˈpɑːplər/|n.|شجر الحور|",
+      "basil|/ˈbæzl/|n.|باسل (اسم شخص)|اسم علم ورد في القصة",
+      "lunchtime|/ˈlʌntʃtaɪm/|n.|وقت الغداء|",
+      "pouch|/paʊtʃ/|n.|كيس صغير|",
+      "foil|/fɔɪl/|n.|رقائق الألومنيوم|",
+      "crispy|/ˈkrɪspi/|adj.|مقرمش|",
+      "oat|/oʊt/|n.|شوفان|",
+      "mesh|/meʃ/|n.|شبك / سلك شبكي|",
+      "sneaking|/ˈsniːkɪŋ/|v.|يتسلل|",
+      "unguarded|/ʌnˈɡɑːrdɪd/|adj.|غير محروس|",
+      "karam|/ˈkɑːrəm/|n.|كرم (اسم شخص)|اسم علم ورد في القصة",
+      "hasty|/ˈheɪsti/|adj.|متسرّع|",
+      "relay|/ˈriːleɪ/|n.|سباق تتابع|",
+      "muscle|/ˈmʌsl/|n.|عضلة|",
+      "lap|/læp/|n.|لفّة (في سباق الجري)|",
+      "unattended|/ˌʌnəˈtendɪd/|adj.|بلا مراقبة / متروك|",
+      "rustled|/ˈrʌsld/|v.|حفّ (صوت أوراق)|",
+      "sleek|/sliːk/|adj.|ناعم لامع / أنيق|",
+      "teal|/tiːl/|adj.|أخضر مزرق (تركوازي داكن)|",
+      "limb|/lɪm/|n.|غصن كبير|",
+      "tilt|/tɪlt/|v.|يميل برأسه|",
+      "pure|/pjʊr/|adj.|خالص / صافٍ|",
+      "amazement|/əˈmeɪzmənt/|n.|دهشة|",
+      "pinched|/pɪntʃt/|v.|قرص|",
+      "dangling|/ˈdæŋɡlɪŋ/|v.|يتدلّى|",
+      "zipper|/ˈzɪpər/|n.|سحّاب|",
+      "tugged|/tʌɡd/|v.|شدّ بقوة|",
+      "fluttered|/ˈflʌtərd/|v.|رفرف|",
+      "noiselessly|/ˈnɔɪzləsli/|adv.|بلا ضجيج|",
+      "crackers|/ˈkrækərz/|n.|بسكويت مالح|",
+      "canvas|/ˈkænvəs/|n.|قماش قنب / لوحة رسم|",
+      "soaring|/ˈsɔːrɪŋ/|v.|يحلّق عالياً|",
+      "leafy|/ˈliːfi/|adj.|كثيف الأوراق|",
+      "zoom|/zuːm/|adj.|مقرّب (تكبير)|",
+      "gripping|/ˈɡrɪpɪŋ/|v.|يُمسك بقوة|",
+      "wrapper|/ˈræpər/|n.|غلاف / ورق تغليف|",
+      "onward|/ˈɑːnwərd/|adv.|إلى الأمام|",
+      "lightweight|/ˈlaɪtweɪt/|adj.|خفيف الوزن|",
+      "latches|/ˈlætʃɪz/|n.|مزاليج / مغاليق|"
     ]
   },
   {
@@ -1923,7 +2466,31 @@
       "wheat|/wiːt/|n.|قمح|",
       "unforced|/ʌnˈfɔːrst/|adj.|عفوي غير متكلف|",
       "lyric|/ˈlɪrɪk/|n.|كلمات الأغنية|",
-      "sepia|/ˈsiːpiə/|adj.|لون بني عتيق للصور القديمة|"
+      "sepia|/ˈsiːpiə/|adj.|لون بني عتيق للصور القديمة|",
+      "duha|/ˈduːhɑː/|n.|ضحى (اسم شخص)|اسم علم ورد في القصة",
+      "zakiyah|/zəˈkiːjɑː/|n.|زكية (اسم شخص)|اسم علم ورد في القصة",
+      "hum|/hʌm/|v.|يدندن|",
+      "bittersweet|/ˈbɪtərswiːt/|adj.|حلو ومرّ في آن واحد|",
+      "humming|/ˈhʌmɪŋ/|v.|يدندن / يطنّ|",
+      "anymore|/ˌeniˈmɔːr/|adv.|بعد الآن|",
+      "folk|/foʊk/|adj.|شعبي / تراثي|",
+      "melodies|/ˈmelədiz/|n.|ألحان|",
+      "mini|/ˈmɪni/|adj.|صغير / مصغّر|",
+      "horns|/hɔːrnz/|n.|أبواق السيارات|",
+      "cushions|/ˈkʊʃnz/|n.|وسائد|",
+      "aggressively|/əˈɡresɪvli/|adv.|بعدوانية / بقوة|",
+      "foam|/foʊm/|n.|إسفنج / رغوة|",
+      "uphill|/ˌʌpˈhɪl/|adv.|صعوداً نحو أعلى التل|",
+      "unhurried|/ʌnˈhɜːrid/|adj.|غير متعجّل|",
+      "introductions|/ˌɪntrəˈdʌkʃnz/|n.|مقدّمات / تعارف|",
+      "melody|/ˈmelədi/|n.|لحن|",
+      "sung|/sʌŋ/|v.|غُنّي|",
+      "recordings|/rɪˈkɔːrdɪŋz/|n.|تسجيلات|",
+      "album|/ˈælbəm/|n.|ألبوم|",
+      "eldest|/ˈeldɪst/|adj.|الأكبر سناً|",
+      "abroad|/əˈbrɔːd/|adv.|في الخارج|",
+      "crystal|/ˈkrɪstl/|n.|بلّور|",
+      "cushion|/ˈkʊʃn/|n.|وسادة|"
     ]
   },
   {
@@ -1979,7 +2546,36 @@
       "bulletin|/ˈbʊlətɪn/|n.|نشرة أخبار أو طقس رسمية|",
       "seawall|/ˈsiːwɔːl/|n.|جدار ساحلي واقٍ من البحر|",
       "wind vane|/wɪnd veɪn/|n.|دوّارة تحديد اتجاه الرياح|",
-      "forecast|/ˈfɔːrkæst/|n.|توقع حالة الطقس|"
+      "forecast|/ˈfɔːrkæst/|n.|توقع حالة الطقس|",
+      "manal|/məˈnɑːl/|n.|منال (اسم شخص)|اسم علم ورد في القصة",
+      "eighth|/eɪtθ/|adj.|الثامن|",
+      "muthanna|/mʊˈθænɑː/|n.|مثنى (اسم شخص)|اسم علم ورد في القصة",
+      "zeina|/ˈzeɪnɑː/|n.|زينة (اسم شخص)|اسم علم ورد في القصة",
+      "rooftop|/ˈruːftɑːp/|n.|سطح المبنى|",
+      "nadim|/nɑːˈdiːm/|n.|نديم (اسم شخص)|اسم علم ورد في القصة",
+      "trawlers|/ˈtrɔːlərz/|n.|سفن صيد بالشباك|",
+      "buoys|/ˈbuːiz/|n.|عوّامات بحرية|",
+      "sunbeams|/ˈsʌnbiːmz/|n.|أشعة الشمس|",
+      "pure|/pjʊr/|adj.|خالص / صافٍ|",
+      "northwest|/ˌnɔːrθˈwest/|n.|الشمال الغربي|",
+      "mast|/mæst/|n.|سارية|",
+      "fluttered|/ˈflʌtərd/|v.|رفرف|",
+      "noisily|/ˈnɔɪzɪli/|adv.|بضجيج|",
+      "atop|/əˈtɑːp/|prep.|فوق / على قمة|",
+      "frozen|/ˈfroʊzn/|adj.|متجمّد|",
+      "rungs|/rʌŋz/|n.|درجات السلّم|",
+      "spray|/spreɪ/|n.|رذاذ|",
+      "choppy|/ˈtʃɑːpi/|adj.|مضطرب (بحر متقلب الأمواج)|",
+      "crusted|/ˈkrʌstɪd/|adj.|مغطّى بقشرة|",
+      "crust|/krʌst/|n.|قشرة متراكمة|",
+      "greased|/ɡriːst/|v.|دهن بالشحم / زيّت|",
+      "tracing|/ˈtreɪsɪŋ/|v.|يتتبّع / يرسم الخطوط|",
+      "graph|/ɡræf/|n.|رسم بياني|",
+      "millimeter|/ˈmɪlɪmiːtər/|n.|مليمتر|",
+      "swell|/swel/|n.|موج بحري ممتد|",
+      "visibility|/ˌvɪzəˈbɪləti/|n.|مدى الرؤية|",
+      "clutching|/ˈklʌtʃɪŋ/|v.|يتشبّث بقوة|",
+      "vane|/veɪn/|n.|دوّارة الرياح|"
     ]
   },
   {
@@ -2029,7 +2625,11 @@
       "relief|/rɪˈliːf/|n.|ارتياح|",
       "thermos|/ˈθɜːrməs/|n.|حافظة مشروبات ساخنة|",
       "orchard|/ˈɔːrtʃərd/|n.|بستان فاكهة|",
-      "ordinary|/ˈɔːrdəneri/|adj.|عادي / مألوف|"
+      "ordinary|/ˈɔːrdəneri/|adj.|عادي / مألوف|",
+      "suleiman|/ˈsuːleɪmɑːn/|n.|سليمان (اسم شخص)|اسم علم ورد في القصة",
+      "riyad|/riːˈjɑːd/|n.|رياض (اسم شخص)|اسم علم ورد في القصة",
+      "anyway|/ˈeniweɪ/|adv.|على أي حال|",
+      "disappointment|/ˌdɪsəˈpɔɪntmənt/|n.|خيبة أمل|"
     ]
   },
   {
@@ -2079,7 +2679,17 @@
       "reserve|/rɪˈzɜːrv/|adj./n.|احتياطي|",
       "cooler|/ˈkuːlər/|n.|صندوق تبريد|",
       "compost|/ˈkɑːmpoʊst/|n.|سماد عضوي من البقايا|",
-      "profit|/ˈprɑːfɪt/|n.|ربح|"
+      "profit|/ˈprɑːfɪt/|n.|ربح|",
+      "buthayna|/buˈθeɪnɑː/|n.|بثينة (اسم شخص)|اسم علم ورد في القصة",
+      "fawzi|/ˈfɑːwzi/|n.|فوزي (اسم شخص)|اسم علم ورد في القصة",
+      "bundles|/ˈbʌndlz/|n.|حزم|",
+      "bunch|/bʌntʃ/|n.|حزمة / باقة|",
+      "exciting|/ɪkˈsaɪtɪŋ/|adj.|مثير / مشوّق|",
+      "cubes|/kjuːbz/|n.|مكعبات|",
+      "juicer|/ˈdʒuːsər/|n.|عصّارة|",
+      "continuously|/kənˈtɪnjuəsli/|adv.|باستمرار|",
+      "fallen|/ˈfɔːlən/|adj.|ساقط / متساقط|",
+      "juicers|/ˈdʒuːsərz/|n.|عصّارات|"
     ]
   },
   {
@@ -2129,7 +2739,13 @@
       "stationery|/ˈsteɪʃəneri/|n.|أدوات مكتبية وقرطاسية|",
       "tile|/taɪl/|n.|بلاطة أرضية|",
       "referral|/rɪˈfɜːrəl/|n.|ورقة تحويل طبي|",
-      "receptionist|/rɪˈsepʃənɪst/|n.|موظف الاستقبال|"
+      "receptionist|/rɪˈsepʃənɪst/|n.|موظف الاستقبال|",
+      "ghada|/ˈɡɑːdɑː/|n.|غادة (اسم شخص)|اسم علم ورد في القصة",
+      "hisham|/hɪˈʃɑːm/|n.|هشام (اسم شخص)|اسم علم ورد في القصة",
+      "friendlier|/ˈfrendliər/|adj.|أكثر ودّاً|",
+      "bigger|/ˈbɪɡər/|adj.|أكبر|",
+      "checkup|/ˈtʃekʌp/|n.|فحص طبي|",
+      "unclear|/ʌnˈklɪr/|adj.|غير واضح|"
     ]
   },
   {
@@ -2179,7 +2795,17 @@
       "parallel|/ˈpærəlel/|adj.|متوازٍ|",
       "curb|/kɜːrb/|n.|حافة الرصيف|",
       "headlight|/ˈhedlaɪt/|n.|مصباح السيارة الأمامي|",
-      "pace|/peɪs/|n.|خطوة / وتيرة سير|"
+      "pace|/peɪs/|n.|خطوة / وتيرة سير|",
+      "ninth|/naɪnθ/|adj.|التاسع|",
+      "maen|/ˈmɑːɪn/|n.|معن (اسم شخص)|اسم علم ورد في القصة",
+      "misty|/ˈmɪsti/|adj.|ضبابي رقيق|",
+      "wahid|/ˈwɑːhɪd/|n.|واحد (اسم شخص)|اسم علم ورد في القصة",
+      "cones|/koʊnz/|n.|مخاريط ورقية (لفّ الزهور)|",
+      "chosen|/ˈtʃoʊzn/|v.|اختير|",
+      "horn|/hɔːrn/|n.|بوق سيارة|",
+      "rollers|/ˈroʊlərz/|n.|بكرات / أسطوانات دوّارة|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "safer|/ˈseɪfər/|adj.|أكثر أماناً|"
     ]
   },
   {
@@ -2229,7 +2855,18 @@
       "toothpick|/ˈtuːθpɪk/|n.|عود أسنان|",
       "accuracy|/ˈækjərəsi/|n.|دقة|",
       "leather|/ˈleðər/|n.|جلد|",
-      "ridge|/rɪdʒ/|n.|حافة تل أو مرتفع|"
+      "ridge|/rɪdʒ/|n.|حافة تل أو مرتفع|",
+      "shukri|/ˈʃʊkri/|n.|شكري (اسم شخص)|اسم علم ورد في القصة",
+      "workbench|/ˈwɜːrkbentʃ/|n.|طاولة عمل|",
+      "stools|/stuːlz/|n.|مقاعد بلا ظهر|",
+      "inas|/ˈiːnɑːs/|n.|إيناس (اسم شخص)|اسم علم ورد في القصة",
+      "tangled|/ˈtæŋɡld/|adj.|متشابك|",
+      "unscrewed|/ʌnˈskruːd/|v.|فكّ البرغي|",
+      "paintbrush|/ˈpeɪntbrʌʃ/|n.|فرشاة رسم|",
+      "patio|/ˈpætioʊ/|n.|فناء المنزل|",
+      "broomstick|/ˈbruːmstɪk/|n.|عصا المكنسة|",
+      "flowerpot|/ˈflaʊərpɑːt/|n.|أصيص زهور|",
+      "pouch|/paʊtʃ/|n.|كيس صغير|"
     ]
   },
   {
@@ -2279,7 +2916,16 @@
       "register|/ˈredʒɪstər/|n.|صندوق المحاسبة|",
       "puzzled|/ˈpʌzld/|adj.|حائر / متعجب|",
       "uphill|/ˌʌpˈhɪl/|adv./adj.|صعوداً نحو الأعلى|",
-      "part-time|/ˌpɑːrt ˈtaɪm/|adj.|بدوام جزئي|"
+      "part-time|/ˌpɑːrt ˈtaɪm/|adj.|بدوام جزئي|",
+      "nawaf|/ˈnɑːwɑːf/|n.|نواف (اسم شخص)|اسم علم ورد في القصة",
+      "throat|/θroʊt/|n.|حلق|",
+      "hashim|/ˈhɑːʃɪm/|n.|هاشم (اسم شخص)|اسم علم ورد في القصة",
+      "pharmacist|/ˈfɑːrməsɪst/|n.|صيدلي|",
+      "speakerphone|/ˈspiːkərfoʊn/|n.|مكبّر صوت الهاتف|",
+      "eyebrows|/ˈaɪbraʊz/|n.|حواجب|",
+      "steadier|/ˈstediər/|adj.|أكثر ثباتاً|",
+      "streetlights|/ˈstriːtlaɪts/|n.|أضواء الشارع|",
+      "splashing|/ˈsplæʃɪŋ/|v.|يتناثر / يتطاير الماء|"
     ]
   },
   {
@@ -2329,7 +2975,13 @@
       "obstacle|/ˈɑːbstəkl/|n.|عائق|",
       "helmet|/ˈhelmɪt/|n.|خوذة حماية|",
       "glide|/ɡlaɪd/|v.|ينزلق بسلاسة|",
-      "rhythm|/ˈrɪðəm/|n.|إيقاع منتظم|"
+      "rhythm|/ˈrɪðəm/|n.|إيقاع منتظم|",
+      "qusai|/ˈkuːsaɪ/|n.|قصي (اسم شخص)|اسم علم ورد في القصة",
+      "baraa|/ˈbɑːrɑːɑː/|n.|براء (اسم شخص)|اسم علم ورد في القصة",
+      "seaside|/ˈsiːsaɪd/|n.|شاطئ البحر|",
+      "unsteady|/ʌnˈstedi/|adj.|غير ثابت / مترنّح|",
+      "muscles|/ˈmʌslz/|n.|عضلات|",
+      "uphill|/ˌʌpˈhɪl/|adv.|صعوداً نحو أعلى التل|"
     ]
   },
   {
@@ -2379,7 +3031,11 @@
       "jam|/dʒæm/|n./v.|انحشار / يعلق|",
       "tick|/tɪk/|n./v.|صوت تكة الساعة|",
       "chime|/tʃaɪm/|n./v.|رنين الجرس أو الساعة|",
-      "heartbeat|/ˈhɑːrtbiːt/|n.|نبض القلب|"
+      "heartbeat|/ˈhɑːrtbiːt/|n.|نبض القلب|",
+      "siham|/ˈsiːhɑːm/|n.|سهام (اسم شخص)|اسم علم ورد في القصة",
+      "faris|/ˈfɑːrɪs/|n.|فارس (اسم شخص)|اسم علم ورد في القصة",
+      "slit|/slɪt/|n.|شقّ ضيق|",
+      "wristwatch|/ˈrɪstwɑːtʃ/|n.|ساعة يد|"
     ]
   },
   {
@@ -2429,7 +3085,15 @@
       "clove|/kloʊv/|n.|فص ثوم|",
       "simmer|/ˈsɪmər/|v./n.|يغلي على نار هادئة|",
       "fluffy|/ˈflʌfi/|adj.|هش وخفيف|",
-      "toss|/tɔːs/|v.|يقلّب السلطة برفق|"
+      "toss|/tɔːs/|v.|يقلّب السلطة برفق|",
+      "wedad|/wɪˈdɑːd/|n.|وداد (اسم شخص)|اسم علم ورد في القصة",
+      "sumaya|/suˈmaɪjɑː/|n.|سمية (اسم شخص)|اسم علم ورد في القصة",
+      "chopping|/ˈtʃɑːpɪŋ/|v.|يقطّع / يفرم|",
+      "gas|/ɡæs/|n.|غاز|",
+      "armchair|/ˈɑːrmtʃer/|n.|كرسي بمساند ذراع|",
+      "beeped|/biːpt/|v.|أصدر صفيراً إلكترونياً|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "cushion|/ˈkʊʃn/|n.|وسادة|"
     ]
   },
   {
@@ -2479,7 +3143,22 @@
       "wrist|/rɪst/|n.|معصم اليد|",
       "rim|/rɪm/|n.|حافة الوعاء|",
       "kiln|/kɪln/|n.|فرن حرق الفخار|",
-      "glaze|/ɡleɪz/|n./v.|طلاء زجاجي لامع للفخار|"
+      "glaze|/ɡleɪz/|n./v.|طلاء زجاجي لامع للفخار|",
+      "nizar|/ˈnɪzɑːr/|n.|نزار (اسم شخص)|اسم علم ورد في القصة",
+      "areej|/ˈɑːriːdʒ/|n.|أريج (اسم شخص)|اسم علم ورد في القصة",
+      "sunlit|/ˈsʌnlɪt/|adj.|مشمس / مضاء بالشمس|",
+      "tubs|/tʌbz/|n.|أحواض / علب كبيرة|",
+      "canvas|/ˈkænvəs/|n.|قماش قنب / لوحة رسم|",
+      "cone|/koʊn/|n.|مخروط|",
+      "pedal|/ˈpedl/|n.|دوّاسة|",
+      "crookedly|/ˈkrʊkɪdli/|adv.|بشكل أعوج|",
+      "kit|/kɪt/|n.|طقم أدوات / عدّة|",
+      "crooked|/ˈkrʊkɪd/|adj.|أعوج|",
+      "ribs|/rɪbz/|n.|أضلاع|",
+      "wobbling|/ˈwɑːblɪŋ/|v.|يتمايل / يهتز|",
+      "inward|/ˈɪnwərd/|adv.|إلى الداخل|",
+      "specks|/speks/|n.|بقع صغيرة / ذرات|",
+      "movement|/ˈmuːvmənt/|n.|حركة|"
     ]
   },
   {
@@ -2529,7 +3208,16 @@
       "breathless|/ˈbreθləs/|adj.|لاهث من التعب أو الركض|",
       "verify|/ˈverɪfaɪ/|v.|يتحقق من صحة شيء|",
       "signature|/ˈsɪɡnətʃər/|n.|توقيع|",
-      "worthwhile|/ˌwɜːrθˈwaɪl/|adj.|يستحق الجهد والوقت|"
+      "worthwhile|/ˌwɜːrθˈwaɪl/|adj.|يستحق الجهد والوقت|",
+      "wadha|/ˈwɑːdhɑː/|n.|وضحى (اسم شخص)|اسم علم ورد في القصة",
+      "drawings|/ˈdrɔːɪŋz/|n.|رسومات|",
+      "officer|/ˈɔːfɪsər/|n.|ضابط / موظف رسمي|",
+      "talib|/ˈtɑːlɪb/|n.|طالب (اسم شخص)|اسم علم ورد في القصة",
+      "approvingly|/əˈpruːvɪŋli/|adv.|بإعجاب / باستحسان|",
+      "contact|/ˈkɑːntækt/|n.|تواصل / اتصال|",
+      "weekday|/ˈwiːkdeɪ/|n.|يوم عمل (من الأسبوع)|",
+      "identification|/aɪˌdentɪfɪˈkeɪʃn/|n.|إثبات هوية|",
+      "fellow|/ˈfeloʊ/|adj.|زميل / رفيق في نفس الحال|"
     ]
   },
   {
@@ -2579,7 +3267,23 @@
       "maintenance|/ˈmeɪntənəns/|n.|صيانة|",
       "attendant|/əˈtendənt/|n.|موظف خدمة أو إرشاد|",
       "jot down|/dʒɑːt daʊn/|phr.v.|يدوّن ملاحظة سريعاً|",
-      "leaflet|/ˈliːflət/|n.|كتيّب أو نشرة مطوية|"
+      "leaflet|/ˈliːflət/|n.|كتيّب أو نشرة مطوية|",
+      "jafar|/ˈdʒɑːfər/|n.|جعفر (اسم شخص)|اسم علم ورد في القصة",
+      "bookshops|/ˈbʊkʃɑːps/|n.|مكتبات لبيع الكتب|",
+      "hilltop|/ˈhɪltɑːp/|n.|قمة التل|",
+      "badriya|/bædˈriːjɑː/|n.|بدرية (اسم شخص)|اسم علم ورد في القصة",
+      "uphill|/ˌʌpˈhɪl/|adv.|صعوداً نحو أعلى التل|",
+      "arched|/ɑːrtʃt/|adj.|مقوّس|",
+      "electronic|/ɪˌlekˈtrɑːnɪk/|adj.|إلكتروني|",
+      "underground|/ˌʌndərˈɡraʊnd/|adj.|تحت الأرض|",
+      "beat|/biːt/|n.|إيقاع / نبضة|",
+      "unsure|/ʌnˈʃʊr/|adj.|غير متأكد|",
+      "vest|/vest/|n.|سترة (صدرية)|",
+      "jotted|/ˈdʒɑːtɪd/|v.|دوّن بسرعة|",
+      "checklist|/ˈtʃeklɪst/|n.|قائمة تحقق|",
+      "cinnamon|/ˈsɪnəmən/|n.|قرفة|",
+      "bun|/bʌn/|n.|كعكة صغيرة / خبز محلّى|",
+      "bigger|/ˈbɪɡər/|adj.|أكبر|"
     ]
   }
 ];

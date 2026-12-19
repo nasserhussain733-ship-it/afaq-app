@@ -740,7 +740,10 @@ window.registerStories("A1", [
       "splash|/splæʃ/|n.|طرطشة ماء|",
       "bubble|/ˈbʌbl/|n.|فقاعة|",
       "tiled|/taɪld/|adj.|مبلّط|",
-      "practice|/ˈpræktɪs/|n.|تدريب / ممارسة|"
+      "practice|/ˈpræktɪs/|n.|تدريب / ممارسة|",
+      "samir|/səˈmɪr/|n.|سمير (اسم شخص)|اسم علم ورد في القصة",
+      "tareq|/ˈtɑːrek/|n.|طارق (اسم شخص)|اسم علم ورد في القصة",
+      "easier|/ˈiːziər/|adj.|أسهل|"
     ]
   },
   {
@@ -838,7 +841,10 @@ window.registerStories("A1", [
       "stove|/stoʊv/|n.|موقد / فرن|",
       "pour|/pɔːr/|v.|يصبّ / يسكب|",
       "tray|/treɪ/|n.|صينية|",
-      "glass|/ɡlæs/|n.|كوب زجاجي / زجاج|"
+      "glass|/ɡlæs/|n.|كوب زجاجي / زجاج|",
+      "yara|/ˈjɑːrə/|n.|يارا (اسم شخص)|اسم علم ورد في القصة",
+      "balcony|/ˈbælkəni/|n.|شرفة المنزل|",
+      "grandma|/ˈɡrænmɑː/|n.|جدّة|"
     ]
   },
   {
@@ -883,7 +889,13 @@ window.registerStories("A1", [
       "field|/fiːld/|n.|ملعب / حقل|",
       "hose|/hoʊz/|n.|خرطوم ماء|",
       "search|/sɜːrtʃ/|v.|يبحث|",
-      "bookmark|/ˈbʊkmɑːrk/|n.|فاصل كتاب|"
+      "bookmark|/ˈbʊkmɑːrk/|n.|فاصل كتاب|",
+      "noor|/nʊr/|n.|نور (اسم شخص)|اسم علم ورد في القصة",
+      "ziad|/ziˈɑːd/|n.|زياد (اسم شخص)|اسم علم ورد في القصة",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "adel|/ɑːˈdel/|n.|عادل (اسم شخص)|اسم علم ورد في القصة",
+      "helper|/ˈhelpər/|n.|مساعد|",
+      "lying|/ˈlaɪɪŋ/|v.|مستلقٍ|"
     ]
   },
   {
@@ -931,7 +943,9 @@ window.registerStories("A1", [
       "brush|/brʌʃ/|n.|فرشاة|",
       "mix|/mɪks/|v.|يخلط / يمزج|",
       "artist|/ˈɑːrtɪst/|n.|فنان|",
-      "corner|/ˈkɔːrnər/|n.|زاوية|"
+      "corner|/ˈkɔːrnər/|n.|زاوية|",
+      "farah|/ˈfærə/|n.|فرح (اسم شخص)|اسم علم ورد في القصة",
+      "rami|/ˈrɑːmi/|n.|رامي (اسم شخص)|اسم علم ورد في القصة"
     ]
   },
   {
@@ -980,7 +994,9 @@ window.registerStories("A1", [
       "jar|/dʒɑːr/|n.|برطمان / مرطبان|",
       "taste|/teɪst/|v.|يتذوق|",
       "spoon|/spuːn/|n.|ملعقة|",
-      "drop|/drɑːp/|n.|قطرة|"
+      "drop|/drɑːp/|n.|قطرة|",
+      "adam|/ˈædəm/|n.|آدم (اسم شخص)|اسم علم ورد في القصة",
+      "yasser|/ˈjɑːsər/|n.|ياسر (اسم شخص)|اسم علم ورد في القصة"
     ]
   },
   {
@@ -1028,7 +1044,10 @@ window.registerStories("A1", [
       "envelope|/ˈenvəloʊp/|n.|ظرف رسالة|",
       "sticker|/ˈstɪkər/|n.|ملصق|",
       "seal|/siːl/|v.|يغلق / يختم|",
-      "postbox|/ˈpoʊstbɑːks/|n.|صندوق إرسال البريد|"
+      "postbox|/ˈpoʊstbɑːks/|n.|صندوق إرسال البريد|",
+      "salma|/ˈsælmə/|n.|سلمى (اسم شخص)|اسم علم ورد في القصة",
+      "lina|/ˈliːnə/|n.|لينا (اسم شخص)|اسم علم ورد في القصة",
+      "alexandria|/ˌælɪɡˈzændriə/|n.|الإسكندرية (مدينة في مصر)|اسم مكان ورد في القصة"
     ]
   },
   {
@@ -1128,7 +1147,8 @@ window.registerStories("A1", [
       "coin|/kɔɪn/|n.|عملة معدنية|",
       "polite|/pəˈlaɪt/|adj.|مؤدب|",
       "corn|/kɔːrn/|n.|ذرة|",
-      "cart|/kɑːrt/|n.|عربة يدوية|"
+      "cart|/kɑːrt/|n.|عربة يدوية|",
+      "kareema|/kəˈriːmə/|n.|كريمة (اسم شخص)|اسم علم ورد في القصة"
     ]
   },
   {
@@ -1176,7 +1196,9 @@ window.registerStories("A1", [
       "string|/strɪŋ/|n.|خيط سميك / رباط|",
       "match|/mætʃ/|n.|مباراة|",
       "square|/skwer/|n.|مربع|",
-      "row|/roʊ/|n.|صف|"
+      "row|/roʊ/|n.|صف|",
+      "bader|/ˈbɑːdər/|n.|بدر (اسم شخص)|اسم علم ورد في القصة",
+      "battery|/ˈbætəri/|n.|بطارية|"
     ]
   },
   {
@@ -1225,7 +1247,11 @@ window.registerStories("A1", [
       "fan|/fæn/|n.|مروحة|",
       "clap|/klæp/|v.|يصفق|",
       "project|/ˈprɑːdʒekt/|n.|مشروع|",
-      "solar|/ˈsoʊlər/|adj.|شمسي (متعلق بالشمس)|"
+      "solar|/ˈsoʊlər/|adj.|شمسي (متعلق بالشمس)|",
+      "dalia|/ˈdɑːliə/|n.|داليا (اسم شخص)|اسم علم ورد في القصة",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "mona|/ˈmoʊnə/|n.|منى (اسم شخص)|اسم علم ورد في القصة",
+      "faster|/ˈfæstər/|adj.|أسرع|"
     ]
   },
   {
@@ -1271,7 +1297,11 @@ window.registerStories("A1", [
       "valley|/ˈvæli/|n.|وادي|",
       "rack|/ræk/|n.|رف للأمتعة|",
       "sheep|/ʃiːp/|n.|خروف / أغنام|",
-      "ahead|/əˈhed/|adv.|في الأمام|"
+      "ahead|/əˈhed/|adv.|في الأمام|",
+      "taha|/ˈtɑːhɑː/|n.|طه (اسم شخص)|اسم علم ورد في القصة",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "basem|/ˈbɑːsem/|n.|باسم (اسم شخص)|اسم علم ورد في القصة",
+      "ibrahim|/ˈɪbrəhiːm/|n.|إبراهيم (اسم شخص)|اسم علم ورد في القصة"
     ]
   },
   {
@@ -1316,7 +1346,12 @@ window.registerStories("A1", [
       "walkway|/ˈwɔːkweɪ/|n.|رصيف المشاة|",
       "angry|/ˈæŋɡri/|adj.|غاضب|",
       "holiday|/ˈhɑːlədeɪ/|n.|عطلة / إجازة|",
-      "message|/ˈmesɪdʒ/|n.|رسالة قصيرة|"
+      "message|/ˈmesɪdʒ/|n.|رسالة قصيرة|",
+      "amina|/ɑːˈmiːnə/|n.|أمينة (اسم شخص)|اسم علم ورد في القصة",
+      "maple|/ˈmeɪpl/|n.|شجر القيقب|",
+      "saleh|/ˈsɑːleh/|n.|صالح (اسم شخص)|اسم علم ورد في القصة",
+      "backpack|/ˈbækpæk/|n.|حقيبة ظهر|",
+      "surprise|/sərˈpraɪz/|n.|مفاجأة|"
     ]
   },
   {
@@ -1360,7 +1395,13 @@ window.registerStories("A1", [
       "butterfly|/ˈbʌtərflaɪ/|n.|فراشة|",
       "trash|/træʃ/|n.|نفايات / قمامة|",
       "magnifying|/ˈmæɡnɪfaɪɪŋ/|adj.|مكبّر|",
-      "spotless|/ˈspɑːtləs/|adj.|نظيف تماماً|"
+      "spotless|/ˈspɑːtləs/|adj.|نظيف تماماً|",
+      "walid|/wɑːˈliːd/|n.|وليد (اسم شخص)|اسم علم ورد في القصة",
+      "tariq|/ˈtɑːriːk/|n.|طارق (اسم شخص)|اسم علم ورد في القصة",
+      "younger|/ˈjʌŋɡər/|adj.|أصغر سناً|",
+      "peaceful|/ˈpiːsfl/|adj.|سلمي / هادئ|",
+      "outdoor|/ˈaʊtdɔːr/|adj.|خارجي (في الهواء الطلق)|",
+      "decide|/dɪˈsaɪd/|v.|يقرر|"
     ]
   },
   {
@@ -1408,7 +1449,12 @@ window.registerStories("A1", [
       "loop|/luːp/|n.|حلقة / عروة|",
       "bow|/boʊ/|n.|عقدة / فيونكة|",
       "cheer|/tʃɪr/|v.|يشجع|",
-      "x|/eks/|n.|حرف إكس (شكل تقاطع)|"
+      "x|/eks/|n.|حرف إكس (شكل تقاطع)|",
+      "anas|/ˈænəs/|n.|أنس (اسم شخص)|اسم علم ورد في القصة",
+      "tying|/ˈtaɪɪŋ/|v.|يربط|",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "talal|/təˈlɑːl/|n.|طلال (اسم شخص)|اسم علم ورد في القصة",
+      "bigger|/ˈbɪɡər/|adj.|أكبر|"
     ]
   },
   {
@@ -1454,7 +1500,11 @@ window.registerStories("A1", [
       "tail|/teɪl/|n.|ذيل|",
       "beak|/biːk/|n.|منقار|",
       "breeze|/briːz/|n.|نسيم لطيف|",
-      "sweep|/swiːp/|v.|يكنس|"
+      "sweep|/swiːp/|v.|يكنس|",
+      "hamza|/ˈhɑːmzə/|n.|حمزة (اسم شخص)|اسم علم ورد في القصة",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "downstairs|/ˌdaʊnˈsterz/|adv.|في الطابق السفلي / إلى الأسفل|",
+      "favorite|/ˈfeɪvərɪt/|adj.|مفضّل|"
     ]
   },
   {
@@ -1500,7 +1550,11 @@ window.registerStories("A1", [
       "toast|/toʊst/|v.|يحمص الخبز|",
       "cozy|/ˈkoʊzi/|adj.|دافئ ومريح|",
       "homework|/ˈhoʊmwɜːrk/|n.|واجب منزلي|",
-      "visit|/ˈvɪzɪt/|n.|زيارة|"
+      "visit|/ˈvɪzɪt/|n.|زيارة|",
+      "marwa|/ˈmɑːrwə/|n.|مروة (اسم شخص)|اسم علم ورد في القصة",
+      "nadia|/ˈnɑːdiə/|n.|نادية (اسم شخص)|اسم علم ورد في القصة",
+      "stronger|/ˈstrɔːŋɡər/|adj.|أقوى|",
+      "blanket|/ˈblæŋkɪt/|n.|بطانية|"
     ]
   },
   {
@@ -1546,7 +1600,11 @@ window.registerStories("A1", [
       "thumb|/θʌm/|n.|إصبع الإبهام|",
       "rabbit|/ˈræbɪt/|n.|أرنب|",
       "shoulder|/ˈʃoʊldər/|n.|كتف|",
-      "silent|/ˈsaɪlənt/|adj.|صامت|"
+      "silent|/ˈsaɪlənt/|adj.|صامت|",
+      "tamer|/ˈtɑːmər/|n.|تامر (اسم شخص)|اسم علم ورد في القصة",
+      "younger|/ˈjʌŋɡər/|adj.|أصغر سناً|",
+      "layla|/ˈleɪlə/|n.|ليلى (اسم شخص)|اسم علم ورد في القصة",
+      "longer|/ˈlɔːŋɡər/|adj.|أطول|"
     ]
   },
   {
@@ -1590,7 +1648,13 @@ window.registerStories("A1", [
       "oil|/ɔɪl/|n.|زيت|",
       "rusty|/ˈrʌsti/|adj.|صدئ|",
       "handle|/ˈhændl/|n.|مقبض|",
-      "breeze|/briːz/|n.|نسيم|"
+      "breeze|/briːz/|n.|نسيم|",
+      "hanan|/həˈnɑːn/|n.|حنان (اسم شخص)|اسم علم ورد في القصة",
+      "fouad|/fuˈɑːd/|n.|فؤاد (اسم شخص)|اسم علم ورد في القصة",
+      "younger|/ˈjʌŋɡər/|adj.|أصغر سناً|",
+      "helper|/ˈhelpər/|n.|مساعد|",
+      "lubna|/ˈlʊbnɑː/|n.|لبنى (اسم شخص)|اسم علم ورد في القصة",
+      "carpenter|/ˈkɑːrpəntər/|n.|نجّار|"
     ]
   },
   {
@@ -1633,7 +1697,14 @@ window.registerStories("A1", [
       "crab|/kræb/|n.|سلطعون / سرطان البحر|",
       "shy|/ʃaɪ/|adj.|خجول|",
       "float|/floʊt/|v.|يطفو|",
-      "living|/ˈlɪvɪŋ/|adj.|حي / على قيد الحياة|"
+      "living|/ˈlɪvɪŋ/|adj.|حي / على قيد الحياة|",
+      "quietest|/ˈkwaɪətɪst/|adj.|الأهدأ|",
+      "prettiest|/ˈprɪtiɪst/|adj.|الأجمل|",
+      "jana|/ˈdʒɑːnə/|n.|جنى (اسم شخص)|اسم علم ورد في القصة",
+      "lying|/ˈlaɪɪŋ/|v.|مستلقٍ|",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "smallest|/ˈsmɔːlɪst/|adj.|الأصغر|",
+      "overnight|/ˌoʊvərˈnaɪt/|adv.|بين عشية وضحاها / طوال الليل|"
     ]
   },
   {
@@ -1677,7 +1748,13 @@ window.registerStories("A1", [
       "steam|/stiːm/|n.|بخار|",
       "fork|/fɔːrk/|n.|شوكة طعام|",
       "timer|/ˈtaɪmər/|n.|مؤقت زمني|",
-      "dish|/dɪʃ/|n.|طبق طعام|"
+      "dish|/dɪʃ/|n.|طبق طعام|",
+      "munir|/muˈniːr/|n.|منير (اسم شخص)|اسم علم ورد في القصة",
+      "suad|/suˈɑːd/|n.|سعاد (اسم شخص)|اسم علم ورد في القصة",
+      "younger|/ˈjʌŋɡər/|adj.|أصغر سناً|",
+      "delicious|/dɪˈlɪʃəs/|adj.|لذيذ|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي|",
+      "napkin|/ˈnæpkɪn/|n.|منديل طاولة|"
     ]
   },
   {
@@ -1719,7 +1796,15 @@ window.registerStories("A1", [
       "problem|/ˈprɑːbləm/|n.|مسألة / مشكلة|",
       "lunchbox|/ˈlʌntʃbɑːks/|n.|علبة الغداء|",
       "bite|/baɪt/|n.|لقمة|",
-      "seat|/siːt/|n.|مقعد|"
+      "seat|/siːt/|n.|مقعد|",
+      "kenji|/ˈkendʒi/|n.|كينجي (اسم شخص ياباني)|اسم علم ورد في القصة",
+      "wafa|/ˈwɑːfɑː/|n.|وفاء (اسم شخص)|اسم علم ورد في القصة",
+      "rashed|/ˈrɑːʃɪd/|n.|راشد (اسم شخص)|اسم علم ورد في القصة",
+      "longer|/ˈlɔːŋɡər/|adj.|أطول|",
+      "understand|/ˌʌndərˈstænd/|v.|يفهم|",
+      "classmate|/ˈklæsmeɪt/|n.|زميل الصف|",
+      "sunlight|/ˈsʌnlaɪt/|n.|ضوء الشمس|",
+      "sentence|/ˈsentəns/|n.|جملة|"
     ]
   },
   {
@@ -1762,7 +1847,14 @@ window.registerStories("A1", [
       "tooth|/tuːθ/|n.|سنّ|",
       "mouth|/maʊθ/|n.|فم|",
       "scary|/ˈskeri/|adj.|مخيف|",
-      "reward|/rɪˈwɔːrd/|n.|مكافأة / جائزة|"
+      "reward|/rɪˈwɔːrd/|n.|مكافأة / جائزة|",
+      "laith|/leɪθ/|n.|ليث (اسم شخص)|اسم علم ورد في القصة",
+      "samira|/səˈmɪrə/|n.|سميرة (اسم شخص)|اسم علم ورد في القصة",
+      "comfortable|/ˈkʌmftəbl/|adj.|مريح|",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن / زاهي الألوان|",
+      "cheerful|/ˈtʃɪrfl/|adj.|مبتهج / بشوش|",
+      "happen|/ˈhæpən/|v.|يحدث|",
+      "mirror|/ˈmɪrər/|n.|مرآة|"
     ]
   },
   {
@@ -1806,7 +1898,13 @@ window.registerStories("A1", [
       "board|/bɔːrd/|n.|لوح خشب|",
       "roof|/ruːf/|n.|سقف|",
       "doorway|/ˈdɔːrweɪ/|n.|مدخل / فتحة باب|",
-      "oats|/oʊts/|n.|شوفان|"
+      "oats|/oʊts/|n.|شوفان|",
+      "dina|/ˈdiːnə/|n.|دينا (اسم شخص)|اسم علم ورد في القصة",
+      "kamal|/kəˈmɑːl/|n.|كمال (اسم شخص)|اسم علم ورد في القصة",
+      "measure|/ˈmeʒər/|v.|يقيس|",
+      "choose|/tʃuːz/|v.|يختار|",
+      "nearby|/ˌnɪrˈbaɪ/|adj.|قريب / مجاور|",
+      "lively|/ˈlaɪvli/|adj.|حيوي / نشيط|"
     ]
   },
   {
@@ -1850,7 +1948,13 @@ window.registerStories("A1", [
       "machine|/məˈʃiːn/|n.|آلة / ماكينة|",
       "steel|/stiːl/|n.|فولاذ|",
       "waste|/weɪst/|n.|إهدار / ضياع|",
-      "zzz-zzz-zzz|/zzz/|n.|صوت طنين ماكينة الخياطة|"
+      "zzz-zzz-zzz|/zzz/|n.|صوت طنين ماكينة الخياطة|",
+      "ghassan|/ɡɑːˈsɑːn/|n.|غسان (اسم شخص)|اسم علم ورد في القصة",
+      "comfortably|/ˈkʌmftərbli/|adv.|بارتياح|",
+      "qasim|/ˈkɑːsɪm/|n.|قاسم (اسم شخص)|اسم علم ورد في القصة",
+      "stronger|/ˈstrɔːŋɡər/|adj.|أقوى|",
+      "backpack|/ˈbækpæk/|n.|حقيبة ظهر|",
+      "shoulder|/ˈʃoʊldər/|n.|كتف|"
     ]
   },
   {
@@ -1893,7 +1997,14 @@ window.registerStories("A1", [
       "leather|/ˈleðər/|n.|جلد|",
       "block|/blɑːk/|n.|مربع سكني|",
       "sweater|/ˈswetər/|n.|كنزة صوفية|",
-      "excuse|/ɪkˈskjuːz/|v.|يعذر / يستأذن|"
+      "excuse|/ɪkˈskjuːz/|v.|يعذر / يستأذن|",
+      "hani|/ˈhɑːni/|n.|هاني (اسم شخص)|اسم علم ورد في القصة",
+      "lying|/ˈlaɪɪŋ/|v.|مستلقٍ|",
+      "fakhri|/ˈfɑːkri/|n.|فخري (اسم شخص)|اسم علم ورد في القصة",
+      "jasmine|/ˈdʒæzmɪn/|n.|ياسمين|",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "neighborhood|/ˈneɪbərhʊd/|n.|حي سكني|",
+      "cheerful|/ˈtʃɪrfl/|adj.|مبتهج / بشوش|"
     ]
   },
   {
@@ -1934,7 +2045,16 @@ window.registerStories("A1", [
       "tent|/tent/|n.|خيمة|",
       "watermelon|/ˈwɔːtərmelən/|n.|بطيخ أحمر|",
       "insect|/ˈɪnsekt/|n.|حشرة|",
-      "stretch|/stretʃ/|v.|يمدّد جسمه / يتمدّد|"
+      "stretch|/stretʃ/|v.|يمدّد جسمه / يتمدّد|",
+      "fadi|/ˈfɑːdi/|n.|فادي (اسم شخص)|اسم علم ورد في القصة",
+      "nader|/ˈneɪdər/|n.|نادر (اسم شخص)|اسم علم ورد في القصة",
+      "overnight|/ˌoʊvərˈnaɪt/|adv.|بين عشية وضحاها / طوال الليل|",
+      "sandwich|/ˈsænwɪtʃ/|n.|شطيرة / ساندويتش|",
+      "peaceful|/ˈpiːsfl/|adj.|سلمي / هادئ|",
+      "battery|/ˈbætəri/|n.|بطارية|",
+      "glasses|/ˈɡlæsɪz/|n.|نظارات|",
+      "cousin|/ˈkʌzn/|n.|ابن أو بنت العم / الخال|",
+      "center|/ˈsentər/|n.|مركز / وسط|"
     ]
   },
   {
@@ -1976,7 +2096,15 @@ window.registerStories("A1", [
       "clay|/kleɪ/|n.|طين فخار|",
       "sleeve|/sliːv/|n.|كُمّ الثوب|",
       "dot|/dɑːt/|n.|نقطة|",
-      "cream|/kriːm/|adj.|بلون كريمي / أبيض مائل للأصفر|"
+      "cream|/kriːm/|adj.|بلون كريمي / أبيض مائل للأصفر|",
+      "ruba|/ˈruːbə/|n.|ربى (اسم شخص)|اسم علم ورد في القصة",
+      "beginner|/bɪˈɡɪnər/|n.|مبتدئ|",
+      "najwa|/ˈnædʒwɑː/|n.|نجوى (اسم شخص)|اسم علم ورد في القصة",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن / زاهي الألوان|",
+      "surprise|/sərˈpraɪz/|n.|مفاجأة|",
+      "excited|/ɪkˈsaɪtɪd/|adj.|متحمس|",
+      "patient|/ˈpeɪʃnt/|n.|مريض|",
+      "steady|/ˈstedi/|adj.|ثابت / منتظم|"
     ]
   },
   {
@@ -2018,7 +2146,15 @@ window.registerStories("A1", [
       "space|/speɪs/|n.|الفضاء|",
       "camel|/ˈkæml/|n.|جمل|",
       "trade|/treɪd/|v.|يتبادل|",
-      "pay|/peɪ/|v.|يدفع مالاً|"
+      "pay|/peɪ/|v.|يدفع مالاً|",
+      "suhaib|/suˈhaɪb/|n.|صهيب (اسم شخص)|اسم علم ورد في القصة",
+      "yazan|/ˈjɑːzɑːn/|n.|يزن (اسم شخص)|اسم علم ورد في القصة",
+      "masa|/ˈmɑːsə/|n.|ماسة (اسم شخص)|اسم علم ورد في القصة",
+      "cardboard|/ˈkɑːrdbɔːrd/|n.|ورق مقوى / كرتون|",
+      "wonderful|/ˈwʌndərfəl/|adj.|رائع|",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن / زاهي الألوان|",
+      "favorite|/ˈfeɪvərɪt/|adj.|مفضّل|",
+      "instead|/ɪnˈsted/|adv.|بدلاً من ذلك|"
     ]
   },
   {
@@ -2059,7 +2195,16 @@ window.registerStories("A1", [
       "dip|/dɪp/|v.|يغمس|",
       "wipe|/waɪp/|v.|يمسح|",
       "rough|/rʌf/|adj.|خشن|",
-      "step|/step/|n.|درجة / خطوة|"
+      "step|/step/|n.|درجة / خطوة|",
+      "dalal|/dəˈlɑːl/|n.|دلال (اسم شخص)|اسم علم ورد في القصة",
+      "maysa|/ˈmaɪsɑː/|n.|ميساء (اسم شخص)|اسم علم ورد في القصة",
+      "smaller|/ˈsmɔːlər/|adj.|أصغر|",
+      "easily|/ˈiːzəli/|adv.|بسهولة|",
+      "brighter|/ˈbraɪtər/|adj.|أكثر سطوعاً|",
+      "teamwork|/ˈtiːmwɜːrk/|n.|عمل جماعي|",
+      "cheerful|/ˈtʃɪrfl/|adj.|مبتهج / بشوش|",
+      "plastic|/ˈplæstɪk/|n.|بلاستيك / بلاستيكي|",
+      "steady|/ˈstedi/|adj.|ثابت / منتظم|"
     ]
   },
   {
@@ -2101,7 +2246,15 @@ window.registerStories("A1", [
       "feed|/fiːd/|v.|يُطعم|",
       "rule|/ruːl/|n.|قاعدة / نظام|",
       "pinch|/pɪntʃ/|n.|رشة صغيرة جداً بالأصابع|",
-      "healthy|/ˈhelθi/|adj.|بصحة جيدة|"
+      "healthy|/ˈhelθi/|adj.|بصحة جيدة|",
+      "goldie|/ˈɡoʊldi/|n.|غولدي (اسم السمكة الذهبية)|اسم علم ورد في القصة",
+      "alia|/ˈɑːliə/|n.|عالية (اسم شخص)|اسم علم ورد في القصة",
+      "shadi|/ˈʃɑːdi/|n.|شادي (اسم شخص)|اسم علم ورد في القصة",
+      "different|/ˈdɪfrənt/|adj.|مختلف|",
+      "peaceful|/ˈpiːsfl/|adj.|سلمي / هادئ|",
+      "sunlight|/ˈsʌnlaɪt/|n.|ضوء الشمس|",
+      "holiday|/ˈhɑːlədeɪ/|n.|عطلة / إجازة|",
+      "plastic|/ˈplæstɪk/|n.|بلاستيك / بلاستيكي|"
     ]
   },
   {
@@ -2141,7 +2294,17 @@ window.registerStories("A1", [
       "kite|/kaɪt/|n.|طائرة ورقية|",
       "diamond|/ˈdaɪəmənd/|n.|شكل المعين / ماسة|",
       "balance|/ˈbæləns/|n.|توازن|",
-      "tail|/teɪl/|n.|ذيل|"
+      "tail|/teɪl/|n.|ذيل|",
+      "wael|/ˈwɑːɪl/|n.|وائل (اسم شخص)|اسم علم ورد في القصة",
+      "older|/ˈoʊldər/|adj.|أكبر سناً / أقدم|",
+      "asma|/ˈæsmɑː/|n.|أسماء (اسم شخص)|اسم علم ورد في القصة",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن / زاهي الألوان|",
+      "steadily|/ˈstedəli/|adv.|بثبات / باطّراد|",
+      "instead|/ɪnˈsted/|adv.|بدلاً من ذلك|",
+      "forward|/ˈfɔːrwərd/|adv.|إلى الأمام|",
+      "decide|/dɪˈsaɪd/|v.|يقرر|",
+      "steady|/ˈstedi/|adj.|ثابت / منتظم|",
+      "ribbon|/ˈrɪbən/|n.|شريط زينة|"
     ]
   },
   {
@@ -2184,7 +2347,14 @@ window.registerStories("A1", [
       "club|/klʌb/|n.|نادي|",
       "blow|/bloʊ/|v.|ينفخ|",
       "note|/noʊt/|n.|نغمة موسيقية|",
-      "squeak|/skwiːk/|n.|صوت صفير حاد|"
+      "squeak|/skwiːk/|n.|صوت صفير حاد|",
+      "hala|/ˈhɑːlə/|n.|هالة (اسم شخص)|اسم علم ورد في القصة",
+      "maher|/ˈmɑːhɪr/|n.|ماهر (اسم شخص)|اسم علم ورد في القصة",
+      "beginner|/bɪˈɡɪnər/|n.|مبتدئ|",
+      "practice|/ˈpræktɪs/|v.|يتدرّب / يمارس|",
+      "peaceful|/ˈpiːsfl/|adj.|سلمي / هادئ|",
+      "instead|/ɪnˈsted/|adv.|بدلاً من ذلك|",
+      "hallway|/ˈhɔːlweɪ/|n.|ممر / ردهة|"
     ]
   },
   {
@@ -2225,7 +2395,16 @@ window.registerStories("A1", [
       "truck|/trʌk/|n.|شاحنة|",
       "butter|/ˈbʌtər/|n.|زبدة|",
       "sugar|/ˈʃʊɡər/|n.|سكر|",
-      "friendship|/ˈfrendʃɪp/|n.|صداقة|"
+      "friendship|/ˈfrendʃɪp/|n.|صداقة|",
+      "jud|/dʒuːd/|n.|جود (اسم شخص)|اسم علم ورد في القصة",
+      "iman|/iːˈmɑːn/|n.|إيمان (اسم شخص)|اسم علم ورد في القصة",
+      "probably|/ˈprɑːbəbli/|adv.|على الأرجح / ربما|",
+      "surprise|/sərˈpraɪz/|n.|مفاجأة|",
+      "welcome|/ˈwelkəm/|v.|يرحّب بـ|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي|",
+      "napkin|/ˈnæpkɪn/|n.|منديل طاولة|",
+      "polite|/pəˈlaɪt/|adj.|مهذب|",
+      "flour|/ˈflaʊər/|n.|دقيق / طحين|"
     ]
   },
   {
@@ -2266,7 +2445,16 @@ window.registerStories("A1", [
       "zip|/zɪp/|v.|يغلق السحّاب|",
       "pipe|/paɪp/|n.|أنبوب|",
       "spray|/spreɪ/|v.|يرش رذاذ الماء|",
-      "curiously|/ˈkjʊriəsli/|adv.|بفضول / باهتمام|"
+      "curiously|/ˈkjʊriəsli/|adv.|بفضول / باهتمام|",
+      "scarves|/skɑːrvz/|n.|أوشحة|",
+      "amjad|/ˈæmdʒɑːd/|n.|أمجد (اسم شخص)|اسم علم ورد في القصة",
+      "randa|/ˈrændɑː/|n.|رندة (اسم شخص)|اسم علم ورد في القصة",
+      "easily|/ˈiːzəli/|adv.|بسهولة|",
+      "coldest|/ˈkoʊldɪst/|adj.|الأبرد|",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن / زاهي الألوان|",
+      "welcome|/ˈwelkəm/|v.|يرحّب بـ|",
+      "explain|/ɪkˈspleɪn/|v.|يشرح|",
+      "double|/ˈdʌbl/|adj.|مزدوج / مضاعف|"
     ]
   },
   {
@@ -2306,7 +2494,17 @@ window.registerStories("A1", [
       "tidy|/ˈtaɪdi/|adj.|مرتب / منظم|",
       "eraser|/ɪˈreɪsər/|n.|ممحاة|",
       "soap|/soʊp/|n.|صابون|",
-      "jam|/dʒæm/|n.|مربى|"
+      "jam|/dʒæm/|n.|مربى|",
+      "batoul|/bəˈtuːl/|n.|بتول (اسم شخص)|اسم علم ورد في القصة",
+      "plastic|/ˈplæstɪk/|n.|بلاستيك / بلاستيكي|",
+      "subject|/ˈsʌbdʒekt/|n.|مادة دراسية / موضوع|",
+      "folder|/ˈfoʊldər/|n.|مجلد|",
+      "decide|/dɪˈsaɪd/|v.|يقرر|",
+      "single|/ˈsɪŋɡl/|adj.|واحد / مفرد / أعزب|",
+      "shadow|/ˈʃædoʊ/|n.|ظل|",
+      "calmly|/ˈkɑːmli/|adv.|بهدوء|",
+      "spend|/spend/|v.|ينفق / يقضي (وقتاً)|",
+      "extra|/ˈekstrə/|adj.|إضافي|"
     ]
   },
   {
@@ -2348,7 +2546,15 @@ window.registerStories("A1", [
       "thirsty|/ˈθɜːrsti/|adj.|عطشان|",
       "neck|/nek/|n.|عنق|",
       "plop|/plɑːp/|n.|صوت سقوط حجر في الماء|",
-      "solve|/sɑːlv/|v.|يحل مشكلة|"
+      "solve|/sɑːlv/|v.|يحل مشكلة|",
+      "higher|/ˈhaɪər/|adj.|أعلى|",
+      "longer|/ˈlɔːŋɡər/|adj.|أطول|",
+      "sunlight|/ˈsʌnlaɪt/|n.|ضوء الشمس|",
+      "possible|/ˈpɑːsəbl/|adj.|ممكن|",
+      "stretch|/stretʃ/|v.|يمدّ / يتمدد|",
+      "instead|/ɪnˈsted/|adv.|بدلاً من ذلك|",
+      "patient|/ˈpeɪʃnt/|n.|مريض|",
+      "problem|/ˈprɑːbləm/|n.|مشكلة|"
     ]
   }
 ]);
