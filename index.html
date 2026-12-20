@@ -372,6 +372,52 @@ html.grl-lock,html.grl-lock body{overflow:hidden!important;height:100%;overscrol
 .you-lvm:hover{border-color:var(--ac)}
 .you-lvm b{font-size:12.5px;font-weight:800;color:var(--tx);direction:ltr;text-align:right;unicode-bidi:plaintext}
 .you-lvm small{font-size:11px;color:var(--mu);line-height:1.25}
+.yp-hero{display:flex;align-items:center;gap:13px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px}
+.yp-av{width:54px;height:54px;min-width:54px;padding:0;border-radius:50%;overflow:hidden;border:2px solid color-mix(in srgb,var(--ac) 45%,var(--bd));background:color-mix(in srgb,var(--ac) 12%,var(--s2));color:var(--ac);font-size:21px;font-weight:800;display:grid;place-items:center}
+.yp-av img{width:100%;height:100%;object-fit:cover;display:block}
+.yp-hero-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.yp-name{font-size:17px;font-weight:800;line-height:1.3;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yp-hero-line{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:12.5px;color:var(--mu)}
+.yp-dot{width:3px;height:3px;border-radius:50%;background:var(--mu);display:inline-block}
+.yp-lv{display:inline-grid;place-items:center;min-width:32px;height:24px;padding:0 8px;border-radius:7px;color:#fff;font-size:12px;font-weight:700;direction:ltr;font-family:Literata,Georgia,serif}
+.yp-edit{width:40px;height:40px;min-width:40px;min-height:40px;padding:0;border-radius:11px;background:var(--s2);border:1px solid var(--bd);color:var(--mu);display:grid;place-items:center}
+.yp-edit:hover{color:var(--ac);border-color:var(--ac)}
+.yp-card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.yp-prog-top{display:flex;align-items:center;gap:14px}
+.yp-prog-big{display:flex;flex-direction:column;align-items:center;min-width:78px}
+.yp-prog-big b{font-size:30px;font-weight:800;line-height:1.1;color:var(--ac);font-variant-numeric:tabular-nums}
+.yp-prog-big small{font-size:11.5px;color:var(--mu);margin-top:2px}
+.yp-prog-items{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.yp-pi{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:7px 10px;min-height:46px;border-radius:10px;background:var(--s2);border:1px solid transparent;text-align:start}
+.yp-pi:hover{border-color:var(--ac)}
+.yp-pi b{font-size:15px;font-weight:800;color:var(--tx);font-variant-numeric:tabular-nums}
+.yp-pi small{font-size:11px;color:var(--mu);line-height:1.2}
+.yp-bar{height:6px;border-radius:99px;background:var(--s2);overflow:hidden}
+.yp-bar i{display:block;height:100%;border-radius:99px;background:var(--ac);transition:width .3s}
+.yp-bar.sm{height:3px;margin:0 2px}
+.yp-lvs{display:flex;flex-direction:column;gap:8px}
+.yp-lv-row{border:1px solid var(--bd);border-radius:13px;padding:2px 8px 8px;background:var(--s2)}
+.yp-lv-row.cur{border-color:color-mix(in srgb,var(--ac) 55%,var(--bd))}
+.yp-lv-head{display:flex;align-items:center;gap:9px;width:100%;min-height:46px;padding:0 2px;background:transparent;border:0;text-align:start}
+.yp-lv-nm{flex:1;min-width:0;font-size:13.5px;font-weight:700;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yp-lv-pct{font-size:12.5px;font-weight:800;color:var(--ac);font-variant-numeric:tabular-nums}
+.yp-cv{display:grid;place-items:center;color:var(--mu);transition:transform .2s}
+.yp-lv-row.open .yp-cv{transform:rotate(180deg)}
+.yp-lv-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.yp-lv-body[hidden]{display:none}
+.yp-m{display:flex;flex-direction:column;gap:2px;padding:8px 9px;min-height:52px;border-radius:10px;background:var(--card);border:1px solid var(--bd);text-align:start}
+.yp-m:hover{border-color:var(--ac)}
+.yp-m b{font-size:12.5px;font-weight:800;color:var(--tx);direction:ltr;text-align:right;unicode-bidi:plaintext}
+.yp-m small{font-size:11px;color:var(--mu)}
+.yp-list{background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+.yp-row{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:10px 14px;border:0;border-bottom:1px solid var(--bd);border-radius:0;background:transparent;text-align:start}
+.yp-row:last-child{border-bottom:0}
+.yp-row:hover{background:var(--s2)}
+.yp-ico{width:36px;height:36px;min-width:36px;border-radius:10px;background:color-mix(in srgb,var(--ac) 12%,var(--s2));color:var(--ac);display:grid;place-items:center}
+.yp-rm{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.yp-rm b{font-size:14.5px;font-weight:700;color:var(--tx)}
+.yp-rm small{font-size:12px;color:var(--mu);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yp-arr{color:var(--mu);display:grid;place-items:center;transform:scaleX(-1)}
 .you-tasks{display:flex;flex-direction:column;gap:7px}
 .you-trow{display:flex;align-items:center;gap:8px;padding:9px 10px;min-height:52px;border-radius:12px;background:var(--s2);border:1px solid var(--bd);transition:background .12s ease,border-color .12s ease}
 .you-trow.done{background:color-mix(in srgb,var(--ac) 10%,var(--card));border-color:color-mix(in srgb,var(--ac) 45%,var(--bd))}
@@ -922,11 +968,11 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
   <div class="pn" id="p-set">
     <div class="pn-h"><button class="ib" onclick="closePn()" data-ico="back" data-i18n-aria="back" aria-label="رجوع"></button><h2 data-i18n="settingsTitle">الإعدادات</h2></div>
     <div class="set-sec" data-i18n="youSetAppearance">المظهر والقراءة</div>
-    <div class="set"><span data-i18n="setTheme">المظهر</span><select id="s-theme" onchange="setS('theme',this.value)"><option value="auto" data-i18n="themeAuto">تلقائي</option><option value="dark" data-i18n="themeDark">داكن</option><option value="light" data-i18n="themeLight">فاتح</option></select></div>
+    <div class="set" id="set-theme-row"><span data-i18n="setTheme">المظهر</span><select id="s-theme" onchange="setS('theme',this.value)"><option value="auto" data-i18n="themeAuto">تلقائي</option><option value="dark" data-i18n="themeDark">داكن</option><option value="light" data-i18n="themeLight">فاتح</option></select></div>
     <div class="set"><span data-i18n="setSmode">وضع قراءة القصص</span><select id="s-smode" onchange="setS('smode',this.value)"><option value="pages" data-i18n="smodePages">📖 صفحات (كتاب)</option><option value="scroll" data-i18n="smodeScroll">تمرير للأسفل</option></select></div>
     <div class="set"><span><span data-i18n="setFs">حجم خط القراءة</span> <b id="fsv"></b></span><input type="range" id="s-fs" min="15" max="30" oninput="setS('fs',+this.value)"></div>
     <div class="set"><span data-i18n="setRate">سرعة النطق الصوتي</span><select id="s-rate" onchange="setS('ttsRate',+this.value)"><option value="0.75" data-i18n="rateSlow">0.75× — بطيئة</option><option value="0.9" data-i18n="rateNormal">0.9× — عادية</option><option value="1" data-i18n="rateNatural">1.0× — طبيعية</option><option value="1.15" data-i18n="rateFast">1.15× — سريعة</option></select></div>
-    <div class="set"><span data-i18n="setVoice">صوت النطق</span><div class="voice-ctl"><select id="s-voice" onchange="setVoice(this.value)"></select><button type="button" class="wdbtn" id="s-voice-test" data-i18n-aria="voiceTest" aria-label="تجربة الصوت" onclick="testVoice()"></button></div><div class="set-hint" data-i18n="voiceHint">لصوت أوضح: ثبّت صوتاً إنجليزياً أمريكياً من إعدادات الجوال (تحويل النص إلى كلام) ثم اخترْه من هنا.</div></div>
+    <div class="set" id="set-voice-row"><span data-i18n="setVoice">صوت النطق</span><div class="voice-ctl"><select id="s-voice" onchange="setVoice(this.value)"></select><button type="button" class="wdbtn" id="s-voice-test" data-i18n-aria="voiceTest" aria-label="تجربة الصوت" onclick="testVoice()"></button></div><div class="set-hint" data-i18n="voiceHint">لصوت أوضح: ثبّت صوتاً إنجليزياً أمريكياً من إعدادات الجوال (تحويل النص إلى كلام) ثم اخترْه من هنا.</div></div>
     <div class="set-sec" data-i18n="notifTitle">التنبيهات اليومية</div>
     <div class="set-notif-box" id="set-notif-slot"></div>
     <div class="set-sec" data-i18n="setDataSec">التطبيق والبيانات</div>
@@ -977,6 +1023,14 @@ html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-
   <div class="pn" id="p-weekday">
     <div class="pn-h"><button class="ib" onclick="closePn()" data-ico="back" data-i18n-aria="back" aria-label="رجوع"></button><h2 id="wdpTitle" data-i18n="weekDayEditTitle">تخصيص يوم</h2></div>
     <div id="wdpBody"></div>
+  </div>
+  <div class="pn" id="p-plans">
+    <div class="pn-h"><button class="ib" onclick="closePn()" data-ico="back" aria-label="رجوع"></button><h2>خطتي الدراسية</h2></div>
+    <div id="plansBody"></div>
+  </div>
+  <div class="pn" id="p-account">
+    <div class="pn-h"><button class="ib" onclick="closePn()" data-ico="back" aria-label="رجوع"></button><h2>الحساب والمزامنة</h2></div>
+    <div id="accBody"></div>
   </div>
 </div>
 <input type="file" id="profAvatarIn" accept="image/*" hidden onchange="onAvatarFilePicked(this.files[0]);this.value=''">
@@ -2850,6 +2904,8 @@ function openPn(n){
   if(n==="dayplan"&&typeof renderDayPlanModal==="function")renderDayPlanModal();
   if(n==="profile"&&typeof renderProfileModal==="function")renderProfileModal();
   if(n==="weekday"&&typeof renderWeekdayModal==="function")renderWeekdayModal();
+  if(n==="plans")renderPlansPanel();
+  if(n==="account")renderAccountPanel();
   if(n==="tr"){histTr();setTimeout(()=>$("#tin").focus(),80)}
 }
 function closePn(x){const was=$("#ov").classList.contains("open");$("#ov").classList.remove("open");ED=null;if(was&&!x)popH(1,"panel");if(was){renderHome();if(T==="you")renderYou()}}
@@ -11867,6 +11923,135 @@ function buildYouAccountCard(opts={}){
   card.append(acts);
   return card;
 }
+/* ===== تبويب أنت: هوية + تقدّم + قائمة إعدادات ===== */
+const ACTIVE_DAYS_KEY="afaq_active_days_v1";
+let YOU_OPEN_LV="";
+function markActiveDay(){
+  try{
+    const arr=lsGet(ACTIVE_DAYS_KEY,[]),tk=todayKey();
+    const list=Array.isArray(arr)?arr:[];
+    if(!list.includes(tk)){list.push(tk);lsSet(ACTIVE_DAYS_KEY,list.slice(-400))}
+  }catch(e){}
+}
+function youStreak(){
+  const list=lsGet(ACTIVE_DAYS_KEY,[]);if(!Array.isArray(list)||!list.length)return 0;
+  const set=new Set(list),d=new Date();let n=0;
+  const key=x=>x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");
+  if(!set.has(key(d)))d.setDate(d.getDate()-1);
+  while(set.has(key(d))){n++;d.setDate(d.getDate()-1)}
+  return n;
+}
+function youDaysLabel(n){
+  if(n<=0)return "ابدأ اليوم";
+  if(n===1)return "يوم واحد";
+  if(n===2)return "يومان متتاليان";
+  if(n<=10)return n+" أيام متتالية";
+  return n+" يوماً متتالياً";
+}
+function openSettingsAt(id){
+  openPn("set");
+  setTimeout(()=>{const el=id&&document.getElementById(id);if(el)el.scrollIntoView({block:"start",behavior:"smooth"})},60);
+}
+function buildYouHero(stats){
+  const isAuthed=ACC.mode==="authenticated";
+  const lvMeta=LEVEL_META[PROFILE.level]||LEVEL_META.A1;
+  const dispName=PROFILE.name||ACC.name||t("profDefaultName");
+  const avatarSrc=PROFILE.avatar||(isAuthed?ACC.picture:"");
+  const card=mk("section","yp-hero");
+  const avBtn=mk("button","yp-av");avBtn.type="button";avBtn.setAttribute("aria-label",t("profPhotoBtn"));
+  avBtn.onclick=()=>pickFile("#profAvatarIn");
+  if(avatarSrc){
+    const img=mk("img");img.src=avatarSrc;img.alt=dispName;
+    if(!PROFILE.avatar&&isAuthed)img.referrerPolicy="no-referrer";
+    img.onerror=()=>{avBtn.textContent=dispName.charAt(0).toUpperCase()||"أ"};
+    avBtn.append(img);
+  }else avBtn.textContent=dispName.charAt(0).toUpperCase()||"أ";
+  const mid=mk("div","yp-hero-m");
+  mid.append(mk("div","yp-name",dispName));
+  const line=mk("div","yp-hero-line");
+  const tag=mk("span","yp-lv",PROFILE.level);tag.style.background="linear-gradient(135deg,"+lvMeta.grad.join(",")+")";
+  line.append(tag,mk("span","",lvMeta.ar),mk("i","yp-dot"),mk("span","",youDaysLabel(youStreak())));
+  mid.append(line);
+  const ed=mk("button","yp-edit");ed.type="button";ed.setAttribute("aria-label",t("profEditBtn"));
+  ed.innerHTML=ico("pen",17);ed.onclick=()=>openPn("profile");
+  card.append(avBtn,mid,ed);
+  return card;
+}
+function buildYouProgress(stats){
+  const card=mk("section","yp-card");
+  const top=mk("div","yp-prog-top");
+  const big=mk("div","yp-prog-big");
+  big.append(mk("b","",stats.overallPct+"%"),mk("small","","التقدّم الكلي"));
+  const items=mk("div","yp-prog-items");
+  [
+    [stats.wordsDone,"كلمة متقنة",()=>openMasteredPage()],
+    [stats.storiesDone,"قصة مكتملة",()=>tab("stories")],
+    [stats.grammarDone,"درس قواعد",()=>tab("grammar")],
+    [stats.savedTotal,"كلمة محفوظة",()=>openPn("vocab")]
+  ].forEach(([v,l,fn])=>{
+    const b=mk("button","yp-pi");b.type="button";b.onclick=fn;
+    b.append(mk("b","",String(v)),mk("small","",l));items.append(b);
+  });
+  top.append(big,items);
+  const bar=mk("div","yp-bar"),fill=mk("i");fill.style.width=Math.min(100,stats.overallPct)+"%";bar.append(fill);
+  card.append(top,bar);
+  const list=mk("div","yp-lvs");
+  STORY_LV.forEach(lv=>{
+    const m=LEVEL_META[lv],ls=stats.levels[lv],isCur=PROFILE.level===lv;
+    const open=YOU_OPEN_LV===lv;
+    const row=mk("div","yp-lv-row"+(isCur?" cur":""));
+    const head=mk("button","yp-lv-head");head.type="button";head.setAttribute("aria-expanded",open?"true":"false");
+    const code=mk("span","yp-lv",lv);code.style.background="linear-gradient(135deg,"+m.grad.join(",")+")";
+    const nm=mk("span","yp-lv-nm",m.ar+(isCur?" · مستواك":""));
+    const pct=mk("span","yp-lv-pct",ls.pct+"%");
+    const cv=mk("span","yp-cv");cv.innerHTML=ico("chev",16);
+    head.append(code,nm,pct,cv);
+    const pb=mk("div","yp-bar sm"),pf=mk("i");pf.style.width=ls.pct+"%";pf.style.background=m.grad[0];pb.append(pf);
+    const body=mk("div","yp-lv-body");body.hidden=!open;
+    [
+      [ls.wDone+" / "+ls.wTot,"كلمات",()=>jumpToWordsLevel(lv)],
+      [ls.gDone+" / "+ls.gTot,"قواعد",()=>jumpToGrammarLevel(lv)],
+      [ls.sDone+" / "+ls.sTot,"قصص",()=>jumpToStoriesLevel(lv)]
+    ].forEach(([v,l,fn])=>{
+      const b=mk("button","yp-m");b.type="button";b.onclick=fn;
+      b.append(mk("b","",v),mk("small","",l));body.append(b);
+    });
+    head.onclick=()=>{
+      const was=YOU_OPEN_LV===lv;YOU_OPEN_LV=was?"":lv;
+      list.querySelectorAll(".yp-lv-row").forEach(r=>{
+        const on=!was&&r===row;
+        r.classList.toggle("open",on);
+        r.querySelector(".yp-lv-body").hidden=!on;
+        r.querySelector(".yp-lv-head").setAttribute("aria-expanded",on?"true":"false");
+      });
+    };
+    if(open)row.classList.add("open");
+    row.append(head,pb,body);list.append(row);
+  });
+  card.append(list);
+  return card;
+}
+function youRow(icon,title,sub,fn,danger){
+  const b=mk("button","yp-row"+(danger?" dng":""));b.type="button";
+  const ic=mk("span","yp-ico");ic.innerHTML=ico(icon,19);
+  const m=mk("span","yp-rm");m.append(mk("b","",title));if(sub)m.append(mk("small","",sub));
+  const ar=mk("span","yp-arr");ar.innerHTML=ico("back",16);
+  b.append(ic,m,ar);b.onclick=fn;return b;
+}
+function buildYouMenu(activePreset){
+  const isAuthed=ACC.mode==="authenticated";
+  const themeLbl={auto:"تلقائي",dark:"داكن",light:"فاتح"}[S.theme||"auto"]||"تلقائي";
+  const list=mk("section","yp-list");
+  list.append(
+    youRow("calendar","خطتي الدراسية",activePreset.title,()=>openPn("plans")),
+    youRow("vol","الصوت والنطق","السرعة "+(S.ttsRate||0.9)+"×",()=>openSettingsAt("set-voice-row")),
+    youRow("sun","المظهر والقراءة",themeLbl+" · خط "+(S.fs||19),()=>openSettingsAt("set-theme-row")),
+    youRow("cloud","الحساب والمزامنة",isAuthed?(ACC.email||"حساب مرتبط"):"غير مرتبط · اربط حسابك لحفظ تقدمك",()=>isAuthed?openPn("account"):openPn("auth")),
+    youRow("download","النسخ الاحتياطي","تصدير ملف بكل تقدمك",()=>exportUserBackup()),
+    youRow("sl","كل الإعدادات","التنبيهات والبيانات",()=>openPn("set"))
+  );
+  return list;
+}
 function renderYou(){
   const host=$("#youwrap");if(!host)return;
   if(GRAMMAR_STATE.state==="idle")loadGrammar().catch(()=>0);
@@ -11874,147 +12059,78 @@ function renderYou(){
   host.innerHTML="";
   const wrap=mk("div","you-wrap");
   const stats=computeAfaqStats();
-  const todayState=getUnifiedTodayPlan();
   const activePreset=STUDY_PRESET_META[STUDY_PLAN.presetId]||STUDY_PRESET_META.p60;
-
-  /* 1. بطاقة الملف الشخصي والحساب والمزامنة الموحّدة */
-  wrap.appendChild(buildYouAccountCard({stats,activePreset}));
-
-  /* 2. مهام اليوم الموحّدة مع الرئيسية وحالة التذكير التلقائي */
-  wrap.appendChild(buildTodayTasksCard({compact:false}));
-
-  /* 4. لوحة التقدّم والإنجاز الشامل */
-  const dashCard=mk("section","you-card");
-  const dHd=mk("div","you-hd");
-  const dHm=mk("div","you-hd-m");
-  const dTtl=mk("b");dTtl.innerHTML=ico("award",17)+"<span>"+esc(t("youDashTitle"))+"</span>";
-  dHm.append(dTtl,mk("small","",t("youDashSub")));
-  dHd.append(dHm);
-  dashCard.append(dHd);
-
-  const ovGrid=mk("div","you-ovgrid");
-  [
-    [stats.wordsDone,stats.wordsTotal,t("youMasteredWordsLbl"),"checkBadge",()=>openMasteredPage()],
-    [stats.savedTotal,null,t("youSavedWordsLbl"),"star",()=>openPn("vocab"),t("dueTodayLabel")+": "+stats.dueToday],
-    [stats.grammarDone,stats.grammarTotal,t("youGrammarLbl"),"list",()=>tab("grammar")],
-    [stats.storiesDone,stats.storiesTotal,t("youStoriesLbl"),"book",()=>tab("stories")]
-  ].forEach(([val,tot,lbl,icName,fn,subOverride])=>{
-    const c=mk("button","you-ov");c.type="button";c.onclick=fn;
-    const top=mk("div","you-ov-top");
-    const numWrap=mk("div");
-    numWrap.append(mk("div","you-ov-num",String(val)),mk("div","you-ov-tot",subOverride||(tot?t("youOfTotal",tot):"")));
-    const iw=mk("span","you-st-ico");iw.innerHTML=ico(icName,15);
-    top.append(numWrap,iw);
-    c.append(top,mk("div","you-ov-lbl",lbl));
-    if(tot){
-      const pb=mk("div","pbar3"),pf=mk("i");
-      pf.style.width=Math.min(100,Math.round(val/tot*100))+"%";
-      pb.append(pf);c.append(pb);
-    }
-    ovGrid.append(c);
-  });
-  dashCard.append(ovGrid);
-
-  const lvHdr=mk("div");lvHdr.style.cssText="font-size:13px;font-weight:700;color:var(--tx);margin:4px 0 8px";
-  lvHdr.textContent=t("youLvBreakdown");
-  dashCard.append(lvHdr);
-
-  const lvList=mk("div","you-lvlist");
-  STORY_LV.forEach(lv=>{
-    const m=LEVEL_META[lv],ls=stats.levels[lv],isCur=PROFILE.level===lv;
-    const lc=mk("div","you-lvcard"+(isCur?" cur":""));
-    const ltop=mk("div","you-lvtop");
-    const lttl=mk("div","you-lvttl");
-    const code=mk("span","you-lvcode",lv);code.style.background="linear-gradient(135deg,"+m.grad.join(",")+")";
-    lttl.append(code,mk("span","you-lvname",m.ar+(isCur?" · "+t("youLvCurBadge"):"")));
-    ltop.append(lttl,mk("span","you-lvpct",ls.pct+"%"));
-
-    const lbar=mk("div","pbar3"),lfill=mk("i");
-    lfill.style.width=ls.pct+"%";lfill.style.background=m.grad[0];
-    lbar.style.height="4px";lbar.append(lfill);
-
-    const mets=mk("div","you-lvmetrics");
-    const mWords=mk("button","you-lvm");mWords.type="button";
-    mWords.onclick=()=>jumpToWordsLevel(lv);
-    mWords.append(mk("b","",ls.wDone+" / "+ls.wTot),mk("small","",t("youLvWordsMetric")+(ls.wSaved?" · "+t("youLvSavedSub",ls.wSaved):"")));
-
-    const mGram=mk("button","you-lvm");mGram.type="button";
-    mGram.onclick=()=>jumpToGrammarLevel(lv);
-    mGram.append(mk("b","",ls.gDone+" / "+ls.gTot),mk("small","",t("youLvGrammarMetric")));
-
-    const mStor=mk("button","you-lvm");mStor.type="button";
-    mStor.onclick=()=>jumpToStoriesLevel(lv);
-    mStor.append(mk("b","",ls.sDone+" / "+ls.sTot),mk("small","",t("youLvStoriesMetric")));
-
-    mets.append(mWords,mGram,mStor);
-    lc.append(ltop,lbar,mets);
-    lvList.append(lc);
-  });
-  dashCard.append(lvList);
-  wrap.appendChild(dashCard);
-
-  /* 4. الخطط الدراسية الأربع + الجدول الأسبوعي المرن + جدول الشهر */
-  const planCard=mk("section","you-card");
-  const pHd=mk("div","you-hd");
-  const pHm=mk("div","you-hd-m");
-  const pTtl=mk("b");pTtl.innerHTML=ico("calendar",17)+"<span>"+esc(t("youPlansTitle"))+"</span>";
-  pHm.append(pTtl,mk("small","",t("youPlansSub")));
-  pHd.append(pHm);
-  planCard.append(pHd);
-
+  wrap.append(buildYouHero(stats),buildYouProgress(stats),buildYouMenu(activePreset));
+  host.appendChild(wrap);
+  if($("#p-plans")&&$("#p-plans").classList.contains("open"))renderPlansPanel();
+  if($("#p-account")&&$("#p-account").classList.contains("open"))renderAccountPanel();
+}
+function renderPlansPanel(){
+  const host=$("#plansBody");if(!host)return;
+  host.innerHTML="";
+  const todayState=getUnifiedTodayPlan();
+  const wrap=mk("div","you-wrap");
   const pGrid=mk("div","you-plans");
   STUDY_PRESET_ORDER.forEach(pid=>{
     const meta=STUDY_PRESET_META[pid],isOn=STUDY_PLAN.presetId===pid;
     const tasks=presetTasksForLevel(pid,PROFILE.level);
     const b=mk("button","you-plan"+(isOn?" on":""));b.type="button";
-    b.onclick=()=>applyPresetToWeek(pid);
+    b.onclick=()=>{applyPresetToWeek(pid);renderPlansPanel()};
     const ptop=mk("div","you-plan-top");
     ptop.append(mk("b","",meta.title),mk("span","you-plan-mark",isOn?t("youPlanActiveLbl"):t("youPlanSelectLbl")));
     const ul=mk("ul","you-plan-items");
-    tasks.forEach(tkItem=>ul.append(mk("li","",tkItem.title)));
-    b.append(ptop,mk("div","you-plan-desc",meta.sub),ul);
-    pGrid.append(b);
+    tasks.forEach(x=>ul.append(mk("li","",x.title)));
+    b.append(ptop,mk("div","you-plan-desc",meta.sub),ul);pGrid.append(b);
   });
-  planCard.append(pGrid);
-
-  const wHd=mk("div","you-hd");wHd.style.marginTop="4px";
-  const wHm=mk("div","you-hd-m");
+  wrap.append(pGrid);
+  const wHm=mk("div","you-hd-m");wHm.style.marginTop="6px";
   wHm.append(mk("b","",t("youWeekTitle")),mk("small","",t("youWeekSub")));
-  wHd.append(wHm);
-  planCard.append(wHd);
-
+  wrap.append(wHm);
   const wStrip=mk("div","you-week");
   WEEK_DAYS.forEach(d=>{
     const cfg=getDaySchedule(d.k),isToday=d.k===todayState.wk;
-    const mins=(cfg.tasks||[]).reduce((a,x)=>a+(Number(x.mins)||0),0);
+    const mins=(cfg.tasks||[]).reduce((s,x)=>s+(Number(x.mins)||0),0);
     const isDoneDay=isToday&&todayState.isComplete;
     const btn=mk("button","you-wday"+(isToday?" today":"")+(!cfg.enabled?" off":"")+(isDoneDay?" done":""));
     btn.type="button";
     btn.setAttribute("aria-label",d.name+" · "+(cfg.enabled?t("youWeekMins",mins):t("youWeekOff")));
     btn.onclick=()=>openWeekdayEditor(d.k);
-    btn.append(
-      mk("span","you-wday-nm",d.short),
-      mk("span","you-wday-dot"),
-      mk("span","you-wday-mins",cfg.enabled?t("youWeekMins",mins):t("youWeekOff"))
-    );
+    btn.append(mk("span","you-wday-nm",d.short),mk("span","you-wday-dot"),mk("span","you-wday-mins",cfg.enabled?t("youWeekMins",mins):t("youWeekOff")));
     wStrip.append(btn);
   });
-  planCard.append(wStrip);
-
-  const mcalRow=mk("div");mcalRow.style.cssText="margin-top:10px;display:flex;justify-content:flex-start";
-  const mcalToggle=mk("button","",YOU_SHOW_MCAL?t("youMonthToggleHide"):t("youMonthToggleShow"));
-  mcalToggle.type="button";mcalToggle.style.cssText="min-height:38px;font-size:12.5px";
-  mcalToggle.onclick=()=>{YOU_SHOW_MCAL=!YOU_SHOW_MCAL;renderYou()};
-  mcalRow.append(mcalToggle);
-  planCard.append(mcalRow);
-  if(YOU_SHOW_MCAL){
-    const mcWrap=mk("div","you-mcal-wrap");
-    mcWrap.append(buildMonthPlannerCard());
-    planCard.append(mcWrap);
-  }
-  wrap.appendChild(planCard);
-
-  host.appendChild(wrap);
+  wrap.append(wStrip);
+  const tg=mk("button","",YOU_SHOW_MCAL?t("youMonthToggleHide"):t("youMonthToggleShow"));
+  tg.type="button";tg.style.cssText="min-height:40px;font-size:12.5px;align-self:flex-start";
+  tg.onclick=()=>{YOU_SHOW_MCAL=!YOU_SHOW_MCAL;renderPlansPanel()};
+  wrap.append(tg);
+  if(YOU_SHOW_MCAL){const mc=mk("div","you-mcal-wrap");mc.append(buildMonthPlannerCard());wrap.append(mc)}
+  host.append(wrap);
+}
+function renderAccountPanel(){
+  const host=$("#accBody");if(!host)return;
+  host.innerHTML="";
+  const isAuthed=ACC.mode==="authenticated";
+  if(!isAuthed){host.append(mk("div","you-acc-sub",t("youGuestSub")));return}
+  const wrap=mk("div","you-wrap");
+  const idc=mk("div","yp-card");
+  idc.append(mk("div","yp-name",PROFILE.name||ACC.name||t("profDefaultName")));
+  if(ACC.email)idc.append(mk("div","you-acc-mail",ACC.email));
+  const provLbl=ACC.provider==="apple"?t("youProvApple"):(ACC.provider==="password"?t("youProvPassword"):t("youProvGoogle"));
+  idc.append(mk("div","you-acc-mail",provLbl));
+  const syncBar=mk("div","you-sync-bar");syncBar.id="you-sync-slot";
+  renderSyncStatusInto(syncBar,typeof syncService!=="undefined"?syncService.getStatus():null);
+  idc.append(syncBar);
+  if(ACC.provider==="password"&&ACC.emailVerified===false)idc.append(mk("div","you-acc-sub",t("syncNeedVerifyEmail")));
+  const acts=mk("div","you-acc-acts");
+  const syncBtn=mk("button","pri");syncBtn.type="button";syncBtn.style.cssText="flex:1;font-weight:700";
+  syncBtn.innerHTML=ico("refresh",15)+"<span>"+esc(t("syncNowBtn"))+"</span>";
+  syncBtn.onclick=async()=>{syncBtn.disabled=true;try{await syncService.syncNow({manual:true})}finally{if(syncBtn.isConnected)syncBtn.disabled=false}};
+  const swBtn=mk("button","",t("youSwitchAccBtn"));swBtn.type="button";swBtn.onclick=()=>openPn("auth");
+  const outBtn=mk("button","dng");outBtn.type="button";
+  outBtn.innerHTML=ico("logout",15)+"<span>"+esc(t("youSignOutBtn"))+"</span>";
+  outBtn.onclick=()=>signOutAccount();
+  acts.append(syncBtn,swBtn,outBtn);idc.append(acts);
+  wrap.append(idc);host.append(wrap);
 }
 
 /* ---------- الصفحات والقائمة الجانبية ---------- */
@@ -12237,6 +12353,7 @@ function buildShell(){
     sessions=old.map(s=>({id:s.id,title:s.title,created:s.createdAt,updated:s.updatedAt,blocks:s.blocks||[]})).filter(s=>s.blocks.length)}
   prune();
   cur=mkSession();sessions.unshift(cur);
+  markActiveDay();
   lsSet("reader_seen",Date.now());setInterval(()=>lsSet("reader_seen",Date.now()),20000);
   matchMedia("(prefers-color-scheme:dark)").addEventListener("change",applyS);
   if("serviceWorker"in navigator){
