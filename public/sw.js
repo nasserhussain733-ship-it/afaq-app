@@ -1,4 +1,4 @@
-const CACHE_NAME = "afaq-pwa-v48";
+const CACHE_NAME = "afaq-pwa-v49";
 const PRECACHE_URLS = [
   "/",
   "/manifest.json",
