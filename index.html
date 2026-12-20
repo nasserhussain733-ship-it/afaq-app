@@ -418,6 +418,11 @@ html.grl-lock,html.grl-lock body{overflow:hidden!important;height:100%;overscrol
 .yp-rm b{font-size:14.5px;font-weight:700;color:var(--tx)}
 .yp-rm small{font-size:12px;color:var(--mu);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .yp-arr{color:var(--mu);display:grid;place-items:center;transform:scaleX(-1)}
+.you-plan .you-plan-items{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+.you-plan .you-plan-items li{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;padding:0}
+.you-plan .you-plan-items li::before,.you-plan .you-plan-items li::marker{content:none}
+.you-plan .you-plan-items li .pm{font-size:12px;color:var(--mu);font-variant-numeric:tabular-nums}
+.you-plan .you-plan-items li.bn{padding-top:6px;margin-top:2px;border-top:1px dashed var(--bd);color:var(--mu)}
 .you-tasks{display:flex;flex-direction:column;gap:7px}
 .you-trow{display:flex;align-items:center;gap:8px;padding:9px 10px;min-height:52px;border-radius:12px;background:var(--s2);border:1px solid var(--bd);transition:background .12s ease,border-color .12s ease}
 .you-trow.done{background:color-mix(in srgb,var(--ac) 10%,var(--card));border-color:color-mix(in srgb,var(--ac) 45%,var(--bd))}
@@ -688,7 +693,7 @@ span.hd{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}
 .wdbtn.exp{width:24px;border:0;background:transparent;color:var(--mu);transition:transform .14s ease}
 .wdr.open .wdbtn.exp{transform:rotate(180deg);color:var(--ac)}
 .sh-ms{background:var(--s2);color:var(--mu);border:1px solid var(--bd);font-weight:700}
-.sh-ms.on{background:color-mix(in srgb,var(--ok) 16%,transparent);border-color:var(--ok);color:var(--ok)}
+.sh-ms.on{background:var(--ok);border-color:var(--ok);color:#fff}
 html.ms-lock,html.ms-lock body{overflow:hidden!important;height:100%;overscroll-behavior:none!important}
 .masteredpg{position:fixed;inset:0;z-index:46;background:var(--bg);display:none;flex-direction:column;overflow:hidden;overscroll-behavior:none}
 .masteredpg.open{display:flex}
@@ -2457,7 +2462,7 @@ async function openWord(word,sen,node,ctx){
   document.querySelectorAll(".w.on,.box.on").forEach(e=>e.classList.remove("on"));if(node)node.classList.add("on");
   curW={word,sen};const me=++tick,sh=openSheetElement(),key=word.toLowerCase(),findV=()=>vocab.find(v=>v.word.toLowerCase()===key);
   const wd=mk("div","sh-w",word),sp=mk("button","","🔊"),st=mk("button","",findV()?"★":"☆");
-  const msOn=isWordMastered(word),ms=mk("button","sh-ms"+(msOn?" on":""),msOn?"":"✓");
+  const msOn=isWordMastered(word),ms=mk("button","sh-ms"+(msOn?" on":""),"✓");
   wd.dir="ltr";wd.style.textAlign="left";
   sp.setAttribute("aria-label",t("speakWordAria"));st.setAttribute("aria-label",t("starWordAria"));
   ms.setAttribute("aria-label",msOn?t("unmasterWordAria"):t("masterWordAria"));
@@ -2580,7 +2585,7 @@ async function openWord(word,sen,node,ctx){
       const lvHint=(ctx&&ctx.story&&ctx.story.level)||"";
       const nowM=toggleMasteredWord({w:word,ar:meaning,ipa:r.ipa||"",pos:r.pos||"",ex:r.example||sen||"",exAr:r.example_ar||""},null,null,{levelHint:lvHint});
       ms.classList.toggle("on",nowM);
-      ms.textContent=nowM?"":"✓";
+      ms.textContent="✓";
       ms.setAttribute("aria-pressed",nowM?"true":"false");
       ms.setAttribute("aria-label",nowM?t("unmasterWordAria"):t("masterWordAria"));
       ms.title=nowM?t("unmasterWordAria"):t("masterWordAria");
@@ -2592,7 +2597,7 @@ async function openWord(word,sen,node,ctx){
       const lvHint=(ctx&&ctx.story&&ctx.story.level)||"";
       const nowM=toggleMasteredWord({w:word,ar:"",ex:sen||""},null,null,{levelHint:lvHint});
       ms.classList.toggle("on",nowM);
-      ms.textContent=nowM?"":"✓";
+      ms.textContent="✓";
       ms.setAttribute("aria-pressed",nowM?"true":"false");
       ms.setAttribute("aria-label",nowM?t("unmasterWordAria"):t("masterWordAria"));
       ms.title=nowM?t("unmasterWordAria"):t("masterWordAria");
@@ -11078,42 +11083,21 @@ const WEEK_DAYS=[
 ];
 const STUDY_PRESET_ORDER=["p30","p60","p120","p180"];
 function presetTasksForLevel(presetId,lv){
-  const isA1=(lv||"A1")==="A1";
-  if(presetId==="p30"){
-    return[
-      {id:"p30_read",kind:"stories",mins:12,title:"استماع وقراءة قصة قصيرة أو فقرة"},
-      {id:"p30_words",kind:"words",mins:10,title:"تعلّم ومراجعة 5 كلمات جديدة"},
-      {id:"p30_rev",kind:"vocab",mins:8,title:"مراجعة سريعة للكلمات أو القواعد"}
-    ];
-  }
-  if(presetId==="p60"){
-    return[
-      {id:"p60_read",kind:"stories",mins:20,title:"استماع وقراءة قصة مركّزة"},
-      {id:"p60_words",kind:"words",mins:15,title:"حفظ ومراجعة 10 كلمات يومياً"},
-      {id:"p60_gram",kind:"grammar",mins:15,title:"دراسة قاعدة واحدة وفهم أمثلتها"},
-      {id:"p60_prac",kind:"tr",mins:10,title:isA1?"ترديد النطق وبناء جمل بسيطة":"مراجعة وكتابة جمل قصيرة وترديد شفهي"}
-    ];
-  }
-  if(presetId==="p120"){
-    return[
-      {id:"p120_read",kind:"stories",mins:40,title:"قراءة واستماع لقصتين مع الترجمة"},
-      {id:"p120_words",kind:"words",mins:30,title:"حفظ ومراجعة 20 كلمة وتثبيت المُتقَنة"},
-      {id:"p120_gram",kind:"grammar",mins:25,title:"دراسة قاعدتين وتطبيق أمثلتهما"},
-      {id:"p120_prac",kind:"tr",mins:25,title:isA1?"تدريب نطق مكثف ونسخ وتركيب جمل":"تدريب كتابة قصيرة وممارسة التحدث"}
-    ];
-  }
+  const M={p30:[10,8,7,5],p60:[20,15,15,10],p120:[40,30,30,20],p180:[60,45,45,30]}[presetId]||[20,15,15,10];
+  const p=STUDY_PRESET_ORDER.includes(presetId)?presetId:"p60";
   return[
-    {id:"p180_read",kind:"stories",mins:60,title:"استماع وقراءة مكثفة للقصص والنصوص"},
-    {id:"p180_words",kind:"words",mins:45,title:"تعلّم ومراجعة 30 كلمة وتصفية المُتقَنة"},
-    {id:"p180_gram",kind:"grammar",mins:40,title:"دراسة متقدمة وتطبيق قواعد المستوى"},
-    {id:"p180_prac",kind:"tr",mins:35,title:isA1?"محاكاة النطق وبناء الجمل والمراجعة الشاملة":"كتابة تطبيقية وتدريب محادثة ومراجعة شاملة"}
+    {id:p+"_listen",kind:"stories",mins:M[0],title:"استماع"},
+    {id:p+"_read",kind:"stories",mins:M[1],title:"قراءة"},
+    {id:p+"_words",kind:"words",mins:M[2],title:"حفظ الكلمات"},
+    {id:p+"_speak",kind:"tr",mins:M[3],title:"تحدّث وكتابة"},
+    {id:p+"_gram",kind:"grammar",mins:0,bonus:true,title:"قاعدة واحدة يومياً"}
   ];
 }
 const STUDY_PRESET_META={
-  p30:{id:"p30",title:"30 دقيقة يومياً",sub:"بداية خفيفة ومتواصلة للأيام المزدحمة"},
-  p60:{id:"p60",title:"ساعة يومياً",sub:"توازن يومي ثابت للقراءة والكلمات والقواعد"},
-  p120:{id:"p120",title:"ساعتان يومياً",sub:"تقدّم متسارع في الفهم والمفردات والتطبيق"},
-  p180:{id:"p180",title:"3 ساعات يومياً",sub:"مسار مكثف شامل لبناء الطلاقة السريعة"}
+  p30:{id:"p30",title:"30 دقيقة يومياً",sub:"للأيام المزدحمة"},
+  p60:{id:"p60",title:"ساعة يومياً",sub:"توازن ثابت"},
+  p120:{id:"p120",title:"ساعتان يومياً",sub:"تقدّم أسرع"},
+  p180:{id:"p180",title:"3 ساعات يومياً",sub:"مسار مكثف"}
 };
 function defaultProfile(){
   const hasAcc=typeof ACC!=="undefined"&&ACC&&ACC.mode==="google";
@@ -11167,9 +11151,10 @@ function normalizeStudyTask(it,idx){
   const title=String(it.title||"").trim();
   if(!title)return null;
   const kind=["stories","words","grammar","vocab","tr"].includes(it.kind)?it.kind:"tr";
-  const mins=Math.max(5,Math.min(180,Math.round(Number(it.mins)||15)));
+  const bonus=!!it.bonus;
+  const mins=bonus?0:Math.max(5,Math.min(180,Math.round(Number(it.mins)||15)));
   const id=typeof it.id==="string"&&it.id.trim()?it.id.trim():("t_"+idx+"_"+Math.random().toString(36).slice(2,6));
-  return{id,kind,mins,title};
+  return bonus?{id,kind,mins,title,bonus:true}:{id,kind,mins,title};
 }
 function loadStudyPlan(){
   const raw=lsGet(K.studyPlan,null);
@@ -11183,7 +11168,7 @@ function loadStudyPlan(){
     days[d.k]={
       enabled:src&&typeof src.enabled==="boolean"?src.enabled:(d.k!=="5"),
       custom:!!(src&&src.custom),
-      tasks:tasks.length?tasks:presetTasksForLevel(presetId,PROFILE.level)
+      tasks:(tasks.length&&(raw.planVer===2||(src&&src.custom)))?tasks:presetTasksForLevel(presetId,PROFILE.level)
     };
   });
   const completions={};
@@ -11203,6 +11188,7 @@ function loadStudyPlan(){
     days,
     completions,
     dismissedReminderDate:typeof raw.dismissedReminderDate==="string"?raw.dismissedReminderDate:"",
+    planVer:2,
     updatedAt:Number(raw.updatedAt)||Date.now()
   };
 }
@@ -11231,8 +11217,9 @@ function getTodayStudyState(){
   const cfg=getDaySchedule(wk);
   const comp=STUDY_PLAN.completions[tk]||{};
   const tasks=cfg.tasks||[];
-  const doneCount=tasks.filter(x=>!!comp[x.id]).length;
-  const totalCount=tasks.length;
+  const core=tasks.filter(x=>!x.bonus);
+  const doneCount=core.filter(x=>!!comp[x.id]).length;
+  const totalCount=core.length;
   const isRest=!cfg.enabled;
   const isComplete=!isRest&&totalCount>0&&doneCount===totalCount;
   const totalMins=tasks.reduce((a,x)=>a+(Number(x.mins)||0),0);
@@ -11249,7 +11236,8 @@ function getUnifiedTodayPlan(){
         id:item.id,
         title:item.title,
         dir:"rtl",
-        sub:t("youTaskMins",item.mins),
+        sub:item.bonus?"إضافي · اختياري":t("youTaskMins",item.mins),
+        bonus:!!item.bonus,
         done:!!base.comp[item.id],
         onToggle:()=>toggleTodayStudyTask(item.id),
         onStart:()=>runStudyTaskAction(item.kind)
@@ -11311,8 +11299,9 @@ function getUnifiedTodayPlan(){
     });
   }
   const isRest=base.isRest&&!items.length;
-  const doneCount=items.filter(x=>x.done).length;
-  const totalCount=items.length;
+  const coreItems=items.filter(x=>!x.bonus);
+  const doneCount=coreItems.filter(x=>x.done).length;
+  const totalCount=coreItems.length;
   const isComplete=!isRest&&totalCount>0&&doneCount===totalCount;
   return{wk:base.wk,dayName:base.dayName,isRest,items,doneCount,totalCount,isComplete};
 }
@@ -12044,7 +12033,6 @@ function buildYouMenu(activePreset){
   const list=mk("section","yp-list");
   list.append(
     youRow("calendar","خطتي الدراسية",activePreset.title,()=>openPn("plans")),
-    youRow("vol","الصوت والنطق","السرعة "+(S.ttsRate||0.9)+"×",()=>openSettingsAt("set-voice-row")),
     youRow("sun","المظهر والقراءة",themeLbl+" · خط "+(S.fs||19),()=>openSettingsAt("set-theme-row")),
     youRow("cloud","الحساب والمزامنة",isAuthed?(ACC.email||"حساب مرتبط"):"غير مرتبط · اربط حسابك لحفظ تقدمك",()=>isAuthed?openPn("account"):openPn("auth")),
     youRow("download","النسخ الاحتياطي","تصدير ملف بكل تقدمك",()=>exportUserBackup()),
@@ -12079,7 +12067,7 @@ function renderPlansPanel(){
     const ptop=mk("div","you-plan-top");
     ptop.append(mk("b","",meta.title),mk("span","you-plan-mark",isOn?t("youPlanActiveLbl"):t("youPlanSelectLbl")));
     const ul=mk("ul","you-plan-items");
-    tasks.forEach(x=>ul.append(mk("li","",x.title)));
+    tasks.forEach(x=>{const li=mk("li",x.bonus?"bn":"");li.append(mk("span","",x.title),mk("span","pm",x.bonus?"إضافي":x.mins+" د"));ul.append(li)});
     b.append(ptop,mk("div","you-plan-desc",meta.sub),ul);pGrid.append(b);
   });
   wrap.append(pGrid);
