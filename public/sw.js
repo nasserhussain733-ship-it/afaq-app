@@ -1,4 +1,4 @@
-const CACHE_NAME = "afaq-pwa-v49";
+const CACHE_NAME = "afaq-pwa-v55";
 const PRECACHE_URLS = [
   "/",
   "/manifest.json",
@@ -43,7 +43,10 @@ self.addEventListener("install", (event) => {
       )
     )
   );
-  self.skipWaiting();
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {

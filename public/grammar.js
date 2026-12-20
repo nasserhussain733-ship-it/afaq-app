@@ -2208,3 +2208,199 @@ window.registerGrammar([
     ]
   }
 ]);
+
+/* أفق — تمارين القواعد: 3 أسئلة لكل درس. الصيغة: [السؤال, [الصحيح, خطأ1, خطأ2], الشرح] والتبديل عشوائي وقت العرض */
+window.AFAQ_GRAMMAR_QUIZ={
+"a1-pronouns-possessives":[
+["My sister loves ___ job.",["her","she","hers"],"صفة الملكية «her» تأتي قبل الاسم."],
+["Ali and Sam are my friends. ___ live near me.",["They","Them","Their"],"ضمير الفاعل للجمع الغائب هو «They»."],
+["The cat is drinking ___ milk.",["its","it's","it"],"«its» للملكية، أما «it's» فاختصار it is."]],
+"a1-verb-to-be":[
+["She ___ a teacher.",["is","am","are"],"مع he / she / it نستخدم «is»."],
+["They ___ at home now.",["are","is","am"],"مع they / we / you نستخدم «are»."],
+["___ you tired?",["Are","Is","Am"],"في السؤال نقدّم الفعل: Are you ...?"]],
+"a1-demonstratives-plurals":[
+["I have two ___.",["boxes","boxs","box"],"الأسماء المنتهية بـ x تأخذ es في الجمع."],
+["(I hold keys in my hand) ___ are my keys.",["These","This","That"],"للقريب والجمع نستخدم «These»."],
+["(far away) ___ house is very big.",["That","This","These"],"للبعيد والمفرد نستخدم «That»."]],
+"a1-articles-nouns":[
+["I need ___ umbrella.",["an","a","some"],"umbrella يبدأ بصوت حرف علة فنستخدم «an»."],
+["We don't have ___ milk.",["any","a","many"],"milk غير معدود، والنفي يأخذ «any»."],
+["She has ___ sister and two brothers.",["a","an","many"],"sister مفرد يبدأ بحرف ساكن فنستخدم «a»."]],
+"a1-there-is-are":[
+["There ___ three chairs in the room.",["are","is","be"],"الجمع يأخذ «There are»."],
+["___ there a bank near here?",["Is","Are","Do"],"السؤال للمفرد: Is there ...?"],
+["There ___ any milk in the fridge.",["isn't","aren't","doesn't"],"milk غير معدود فنستخدم «isn't»."]],
+"a1-have-has-possessive-s":[
+["He ___ a new bike.",["has","have","haves"],"مع he / she / it نستخدم «has»."],
+["This is Sara___ car.",["'s","s","'"],"الملكية تُكتب بـ 's بعد الاسم."],
+["They ___ two children.",["have","has","having"],"مع they نستخدم «have»."]],
+"a1-present-simple":[
+["My brother ___ football every Friday.",["plays","play","playing"],"مع المفرد الغائب نضيف s للفعل."],
+["She ___ not like coffee.",["does","do","is"],"النفي مع she يكون does not + الفعل الأصلي."],
+["___ he work in a bank?",["Does","Do","Is"],"السؤال مع he يبدأ بـ Does."]],
+"a1-adverbs-frequency":[
+["She ___ late for work.",["is never","never is","does never"],"ظرف التكرار يأتي بعد فعل to be."],
+["I ___ drink tea in the morning.",["always","am always","always is"],"ظرف التكرار يأتي قبل الفعل العادي."],
+["اختر الجملة الصحيحة:",["He usually walks to school.","He walks usually to school.","Usually he to walks school."],"ظرف التكرار قبل الفعل العادي."]],
+"a1-prepositions-time-place":[
+["The class starts ___ 8 o'clock.",["at","in","on"],"مع الساعة نستخدم «at»."],
+["My birthday is ___ July.",["in","on","at"],"مع الشهور نستخدم «in»."],
+["We meet ___ Monday.",["on","in","at"],"مع أيام الأسبوع نستخدم «on»."]],
+"a1-can-ability-requests":[
+["I ___ swim, but I can't dive.",["can","cans","am can"],"can لا يتغير مع أي ضمير."],
+["___ you help me, please?",["Can","Do","Are"],"للطلب المهذب نقول: Can you ...?"],
+["She can't ___ the answer.",["find","finds","to find"],"بعد can نستخدم الفعل الأصلي بدون to."]],
+"a1-imperatives":[
+["___ the door, please. It's cold.",["Close","Closing","To close"],"الأمر يبدأ بالفعل الأصلي."],
+["___ run in the corridor!",["Don't","Not","No"],"النهي: Don't + الفعل."],
+["___ us a story, Dad.",["Tell","Telling","Tells"],"الأمر بالفعل الأصلي بدون s."]],
+"a1-present-continuous":[
+["I ___ a letter now.",["am writing","write","writes"],"الحدث الجاري الآن: am / is / are + ing."],
+["They ___ TV at the moment.",["are watching","watch","is watching"],"مع they نستخدم are + ing."],
+["___ she studying?",["Is","Does","Are"],"السؤال: Is she + ing؟"]],
+"a2-past-simple":[
+["We ___ to Aden last year.",["went","go","goed"],"go فعل شاذ ماضيه went."],
+["She did not ___ me yesterday.",["call","called","calls"],"بعد did not نستخدم الفعل الأصلي."],
+["___ you see the match?",["Did","Do","Were"],"سؤال الماضي البسيط يبدأ بـ Did."]],
+"a2-present-cont-vs-simple":[
+["He ___ at the office every day.",["works","is working","work"],"العادة المتكررة: مضارع بسيط."],
+["Look! The baby ___.",["is sleeping","sleeps","sleep"],"Look! تدل على حدث جارٍ الآن."],
+["Be quiet! Dad ___ on the phone.",["is talking","talks","talk"],"حدث يجري الآن: مضارع مستمر."]],
+"a2-past-continuous":[
+["At 9 last night, I ___ a film.",["was watching","watched","were watching"],"حدث جارٍ في وقت محدد بالماضي."],
+["They ___ when the rain started.",["were playing","was playing","play"],"مع they نستخدم were + ing."],
+["What ___ you doing at noon?",["were","was","did"],"مع you نستخدم were."]],
+"a2-past-simple-vs-cont":[
+["I ___ when the phone rang.",["was sleeping","slept","sleep"],"الحدث الطويل الجاري يُعبَّر عنه بالماضي المستمر."],
+["While she ___ dinner, he arrived.",["was cooking","cooked","cooks"],"مع While نستخدم الماضي المستمر غالباً."],
+["He ___ his key while he was running.",["lost","was losing","loses"],"الحدث القصير المقاطِع: ماضٍ بسيط."]],
+"a2-future-forms":[
+["Look at the sky! It ___ rain.",["is going to","goes to","will to"],"التوقع من دليل واضح: going to."],
+["I'm tired. I think I ___ go to bed.",["will","am go","going"],"القرار اللحظي: will."],
+["We ___ our cousins tomorrow; we have tickets.",["are visiting","visit","visited"],"الخطة المرتبة: مضارع مستمر للمستقبل."]],
+"a2-comparatives-superlatives":[
+["This bag is ___ than that one.",["cheaper","more cheap","cheapest"],"الصفة القصيرة تأخذ er في المقارنة."],
+["She is the ___ student in class.",["smartest","smarter","most smart"],"للتفضيل نضيف est للصفة القصيرة."],
+["This book is ___ than the first one.",["more interesting","interestinger","most interesting"],"الصفة الطويلة تأخذ more."]],
+"a2-adverbs-as-as":[
+["He speaks English very ___.",["well","good","goodly"],"ظرف الصفة good هو well."],
+["She runs as ___ as her brother.",["fast","faster","fastest"],"في as ... as نستخدم الصفة كما هي."],
+["The test was easy; he answered ___.",["quickly","quick","quickness"],"ظرف الحال يأخذ ly عادة."]],
+"a2-quantifiers":[
+["How ___ water do you drink?",["much","many","few"],"water غير معدود فنستخدم much."],
+["There are ___ people in the hall.",["a lot of","much","a little"],"people معدود، و a lot of تصلح."],
+["I need ___ sugar in my tea.",["a little","a few","many"],"sugar غير معدود فنستخدم a little."]],
+"a2-modals-obligation":[
+["You ___ wear a seatbelt. It's the law.",["must","mustn't","don't have to"],"الإلزام القوي: must."],
+["You ___ bring food. We have enough.",["don't have to","mustn't","must"],"don't have to = ليس ضرورياً."],
+["You ___ smoke here. It's forbidden.",["mustn't","don't have to","should"],"mustn't = ممنوع."]],
+"a2-prepositions-expanded":[
+["The bird flew ___ the window.",["out of","out","outside"],"الحركة للخارج: out of."],
+["He has lived here ___ 2015.",["since","for","during"],"since مع نقطة بداية محددة."],
+["We walked ___ the bridge to the other side.",["across","between","among"],"across = عبر."]],
+"a2-pronouns-reflexive":[
+["She hurt ___ while cooking.",["herself","her","hers"],"الفاعل والمفعول نفس الشخص: ضمير انعكاسي."],
+["That bag is Sara's. It's ___.",["hers","her","herself"],"ضمير الملكية hers يغني عن الاسم."],
+["Please call ___ tomorrow.",["me","I","myself"],"بعد الفعل نستخدم ضمير المفعول me."]],
+"a2-conditionals-0-1":[
+["If it ___ tomorrow, we will stay home.",["rains","will rain","rain"],"بعد If في الشرط الأول: مضارع بسيط."],
+["If you mix red and blue, you ___ purple.",["get","will got","getting"],"الحقيقة العامة: مضارع في الجملتين."],
+["I ___ you if I find your phone.",["will call","would call","called"],"نتيجة الشرط الأول: will + فعل."]],
+"b1-present-perfect-simple":[
+["I ___ my keys. I can't find them.",["have lost","has lost","have losing"],"نتيجة حالية لحدث ماضٍ: have + V3."],
+["He has never ___ sushi.",["eaten","ate","eat"],"بعد has نستخدم التصريف الثالث eaten."],
+["___ you ever visited Egypt?",["Have","Did","Are"],"للتجارب: Have you ever + V3؟"]],
+"b1-present-perfect-markers":[
+["I have lived here ___ ten years.",["for","since","ago"],"for مع مدة زمنية."],
+["She has worked here ___ 2019.",["since","for","during"],"since مع نقطة بداية."],
+["Have you finished ___?",["yet","already","since"],"yet في السؤال والنفي."]],
+"b1-present-perfect-vs-past":[
+["I ___ him yesterday.",["saw","have seen","have saw"],"yesterday وقت محدد فنستخدم الماضي البسيط."],
+["We ___ in London for five years. We still live there.",["have lived","lived","are lived"],"ما زال مستمراً: مضارع تام."],
+["When ___ you buy this car?",["did","have","do"],"When مع حدث ماضٍ محدد تأخذ did."]],
+"b1-present-perfect-continuous":[
+["I ___ for an hour.",["have been waiting","has been waiting","have been wait"],"التركيز على الاستمرار: have been + ing."],
+["She is tired because she ___ all day.",["has been working","have been working","is been working"],"مع she نستخدم has been."],
+["How long ___ you been studying English?",["have","has","did"],"مع you نستخدم have."]],
+"b1-conditionals-1-2":[
+["If I ___ rich, I would travel the world.",["were","am","will be"],"الشرط الثاني (خيالي): If + ماضٍ."],
+["If it doesn't rain, we ___ to the beach.",["will go","would go","went"],"الشرط الأول (محتمل): will."],
+["She would help you if she ___ time.",["had","has","will have"],"في الشرط الثاني نستخدم الماضي بعد If."]],
+"b1-passive-present-past":[
+["English ___ in many countries.",["is spoken","speaks","is speak"],"المبني للمجهول: be + V3."],
+["The window ___ yesterday.",["was broken","were broken","has broke"],"الماضي المجهول للمفرد: was + V3."],
+["These cars ___ in Japan.",["are made","is made","make"],"الجمع في المضارع المجهول: are + V3."]],
+"b1-defining-relative-clauses":[
+["The woman ___ lives next door is a nurse.",["who","which","whose"],"who للأشخاص كفاعل."],
+["This is the book ___ I told you about.",["that","who","where"],"that تصلح للأشياء."],
+["That is the man ___ car was stolen.",["whose","who","which"],"whose للملكية."]],
+"b1-reported-speech":[
+["He said, “I am tired.” → He said that he ___ tired.",["was","is","am"],"ننقل خطوة للماضي: am → was."],
+["She said, “I will call you.” → She said she ___ call me.",["would","will","can"],"will → would في الكلام المنقول."],
+["“Where do you live?” → He asked me where I ___.",["lived","did live","do live"],"السؤال المنقول: ترتيب خبري + ماضٍ."]],
+"b1-modals-deduction":[
+["The lights are off and the door is locked. They ___ be at home.",["can't","must","will"],"can't = استنتاج قوي بالنفي."],
+["She has been working all day. She ___ be tired.",["must","can't","mustn't"],"must = استنتاج قوي بالإثبات."],
+["I'm not sure, but it ___ rain later.",["might","must","can't"],"might = احتمال ضعيف."]],
+"b1-used-to":[
+["I ___ play football when I was a child.",["used to","use to","am used to"],"used to لعادة ماضية انتهت."],
+["Did you ___ live in Aden?",["use to","used to","using to"],"بعد did نعود إلى use to."],
+["He ___ smoke, but now he doesn't.",["used to","is used to","uses to"],"عادة قديمة توقفت."]],
+"b1-gerunds-infinitives":[
+["I enjoy ___ English.",["studying","to study","study"],"enjoy تأتي بعدها صيغة ing."],
+["She decided ___ a new job.",["to find","finding","find"],"decide تأتي بعدها to + فعل."],
+["He is good at ___ pictures.",["drawing","to draw","draw"],"بعد حرف الجر نستخدم ing."]],
+"b1-linking-words":[
+["___ it was raining, we went out.",["Although","Despite","Because of"],"Although + جملة كاملة للتناقض."],
+["She stayed home ___ the rain.",["because of","because","although"],"because of + اسم."],
+["I study hard ___ I can pass the exam.",["so that","because of","despite"],"so that للغرض والنتيجة."]],
+"b2-past-perfect-simple":[
+["When I arrived, the film ___ already started.",["had","has","have"],"حدث سبق حدثاً ماضياً: had + V3."],
+["She said she ___ the report before the meeting.",["had finished","has finished","have finished"],"أسبق من الماضي في الكلام المنقول."],
+["After he ___ dinner, he went out.",["had eaten","has eaten","eating"],"الحدث الأول يأخذ الماضي التام."]],
+"b2-past-perfect-continuous":[
+["He was tired because he ___ all night.",["had been working","has been working","was been working"],"استمرار سبق حدثاً ماضياً."],
+["They ___ for two hours when it started to rain.",["had been walking","have been walking","had walk"],"had been + ing."],
+["I ___ waiting long when the bus came.",["hadn't been","haven't been","wasn't been"],"النفي: hadn't been + ing."]],
+"b2-past-perfect-vs-simple-cont":[
+["When I got home, my mother ___ dinner. It was ready.",["had cooked","was cooking","cooks"],"الطبخ انتهى قبل وصولي."],
+["I ___ TV when the lights went out.",["was watching","had watched","had been watched"],"الحدث الجاري وقت المقاطعة."],
+["By the time we arrived, they ___ left.",["had","were","have"],"By the time + ماضٍ → had + V3."]],
+"b2-future-perfect-continuous":[
+["By 2030, I ___ my degree.",["will have finished","will finish","will be finish"],"ينتهي قبل زمن مستقبلي: will have + V3."],
+["This time tomorrow, I ___ on the beach.",["will be lying","will lie","will have lain"],"حدث جارٍ في وقت مستقبلي."],
+["By next June, she ___ here for ten years.",["will have worked","will be work","has worked"],"will have + V3 مع By + وقت."]],
+"b2-third-conditional-review":[
+["If I ___ harder, I would have passed.",["had studied","studied","would study"],"الشرط الثالث: If + had + V3."],
+["She ___ the job if she had applied.",["would have got","would get","had got"],"النتيجة: would have + V3."],
+["If they ___ earlier, they wouldn't have missed the train.",["had left","left","would leave"],"الشرط الثالث لا يستخدم would بعد If."]],
+"b2-mixed-conditionals":[
+["If I had taken that job, I ___ rich now.",["would be","would have been","will be"],"شرط ماضٍ ونتيجة حاضرة: would + فعل."],
+["I'm not rich now because I didn't invest. If I ___, I'd be rich.",["had invested","invested","would invest"],"الجزء الماضي: had + V3."],
+["If he were more careful, he ___ the glass yesterday.",["wouldn't have broken","wouldn't break","won't break"],"صفة حالية ونتيجة ماضية."]],
+"b2-passive-advanced":[
+["The house ___ right now.",["is being painted","is painted","has painting"],"المستمر المجهول: is being + V3."],
+["The letter has already ___.",["been sent","sent","being sent"],"التام المجهول: has been + V3."],
+["The work must ___ by Friday.",["be finished","finished","being finished"],"بعد must: be + V3."]],
+"b2-non-defining-relative":[
+["My brother, ___ lives in Dubai, is visiting us.",["who","that","which"],"في غير المحدِّدة لا تُستخدم that."],
+["Sana'a, ___ is the capital, is very old.",["which","that","who"],"which للأشياء مع الفاصلتين."],
+["اختر الجملة الصحيحة:",["Paris, which is in France, is beautiful.","Paris, that is in France, is beautiful.","Paris which, is in France is beautiful."],"جملة الوصل غير المحدِّدة بين فاصلتين وبـ which."]],
+"b2-advanced-reported-speech":[
+["“Don't touch it,” he said. → He ___ me not to touch it.",["told","said","explained"],"told + مفعول + to."],
+["She ___ stealing the money.",["denied","refused","suggested"],"deny + ing."],
+["He ___ to help us.",["offered","suggested","denied"],"offer + to + فعل."]],
+"b2-past-modals-deduction-regret":[
+["I ___ studied more. I failed the test.",["should have","should","must be"],"الندم على الماضي: should have + V3."],
+["His car is gone. He ___ left already.",["must have","must","should be"],"استنتاج قوي عن الماضي."],
+["You ___ told me earlier! I was worried.",["could have","could","can"],"لوم على فعل لم يحدث."]],
+"b2-used-to-be-get-used-to":[
+["I'm used to ___ up early.",["getting","get","got"],"be used to + ing."],
+["I ___ the cold weather now. It's fine.",["have got used to","used to","am use to"],"get used to = اعتاد تدريجياً."],
+["He ___ live in a village, but now lives in a city.",["used to","is used to","gets used to"],"عادة ماضية انتهت."]],
+"b2-wish-if-only-advanced":[
+["I wish I ___ more free time.",["had","have","would have"],"التمني للحاضر: wish + ماضٍ."],
+["I wish I ___ for the exam last week. I failed.",["had studied","studied","would study"],"الندم على الماضي: wish + had + V3."],
+["If only he ___ listen!",["would","will","is"],"If only + would للتذمّر من سلوك."]]
+};
