@@ -11246,7 +11246,7 @@ function presetTasksForLevel(presetId,lv){
     {id:p+"_read",kind:"stories",mins:M[1],title:"قراءة"},
     {id:p+"_words",kind:"words",mins:M[2],title:"حفظ الكلمات"},
     {id:p+"_speak",kind:"tr",mins:M[3],title:"تحدّث وكتابة"},
-    {id:p+"_gram",kind:"grammar",mins:0,bonus:true,title:"قاعدة واحدة يومياً"}
+    {id:p+"_gram",kind:"grammar",mins:0,title:"قاعدة واحدة يومياً"}
   ];
 }
 const STUDY_PRESET_META={
@@ -11307,10 +11307,10 @@ function normalizeStudyTask(it,idx){
   const title=String(it.title||"").trim();
   if(!title)return null;
   const kind=["stories","words","grammar","vocab","tr"].includes(it.kind)?it.kind:"tr";
-  const bonus=!!it.bonus;
-  const mins=bonus?0:Math.max(5,Math.min(180,Math.round(Number(it.mins)||15)));
+  const zero=Number(it.mins)===0;
+  const mins=zero?0:Math.max(5,Math.min(180,Math.round(Number(it.mins)||15)));
   const id=typeof it.id==="string"&&it.id.trim()?it.id.trim():("t_"+idx+"_"+Math.random().toString(36).slice(2,6));
-  return bonus?{id,kind,mins,title,bonus:true}:{id,kind,mins,title};
+  return{id,kind,mins,title};
 }
 function loadStudyPlan(){
   const raw=lsGet(K.studyPlan,null);
@@ -11324,7 +11324,7 @@ function loadStudyPlan(){
     days[d.k]={
       enabled:src&&typeof src.enabled==="boolean"?src.enabled:(d.k!=="5"),
       custom:!!(src&&src.custom),
-      tasks:(tasks.length&&(raw.planVer===2||(src&&src.custom)))?tasks:presetTasksForLevel(presetId,PROFILE.level)
+      tasks:(tasks.length&&(raw.planVer===3||(src&&src.custom)))?tasks:presetTasksForLevel(presetId,PROFILE.level)
     };
   });
   const completions={};
@@ -11344,7 +11344,7 @@ function loadStudyPlan(){
     days,
     completions,
     dismissedReminderDate:typeof raw.dismissedReminderDate==="string"?raw.dismissedReminderDate:"",
-    planVer:2,
+    planVer:3,
     updatedAt:Number(raw.updatedAt)||Date.now()
   };
 }
@@ -11392,7 +11392,7 @@ function getUnifiedTodayPlan(){
         id:item.id,
         title:item.title,
         dir:"rtl",
-        sub:item.bonus?"إضافي · اختياري":t("youTaskMins",item.mins),
+        sub:item.mins>0?t("youTaskMins",item.mins):"بدون وقت محدد",
         bonus:!!item.bonus,
         done:!!base.comp[item.id],
         onToggle:()=>toggleTodayStudyTask(item.id),
@@ -12230,7 +12230,7 @@ function renderPlansPanel(){
     const ptop=mk("div","you-plan-top");
     ptop.append(mk("b","",meta.title),mk("span","you-plan-mark",isOn?t("youPlanActiveLbl"):t("youPlanSelectLbl")));
     const ul=mk("ul","you-plan-items");
-    tasks.forEach(x=>{const li=mk("li",x.bonus?"bn":"");li.append(mk("span","",x.title),mk("span","pm",x.bonus?"إضافي":x.mins+" د"));ul.append(li)});
+    tasks.forEach(x=>{const li=mk("li","");li.append(mk("span","",x.title),mk("span","pm",x.mins>0?x.mins+" د":"بدون وقت"));ul.append(li)});
     b.append(ptop,mk("div","you-plan-desc",meta.sub),ul);pGrid.append(b);
   });
   wrap.append(pGrid);
