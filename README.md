@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# أفق
 
-# Run and deploy your AI Studio app
+تطبيق عربي لتعلّم الإنجليزية من A1 إلى B2: قصص مع استماع وترجمة، وكلمات ومراجعة متباعدة، ودروس قواعد مع تمارين قصيرة.
 
-This contains everything you need to run your app locally.
+## التشغيل محلياً
 
-View your app in AI Studio: https://ai.studio/apps/6147c6f4-adba-45f0-80b9-d6a109d57888
+1. `npm install`
+2. ضع `GEMINI_API_KEY` في ملف `.env.local`
+3. `npm run dev`
 
-## Run Locally
+## ملفات المحتوى
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- `stories-*.js`: القصص لكل مستوى
+- `words-*.js`: الكلمات لكل مستوى
+- `grammar.js`: دروس القواعد وتمارينها
+- `sw.js`: التخزين دون اتصال (ارفع رقم النسخة عند كل تحديث)

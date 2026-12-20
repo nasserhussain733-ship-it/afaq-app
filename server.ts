@@ -4,22 +4,25 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { GoogleGenAI, type Part } from "@google/genai";
 
+const DEFAULT_MODEL = "gemini-3.5-flash-lite";
+
 const ALLOWED_MODELS = new Set([
-  "gemini-2.5-flash",
-  "gemini-2.5-flash-lite",
-  "gemini-2.5-pro",
-  "gemini-4-hydrogen",
-  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.8-flash",
 ]);
 
+// أسماء قديمة أو متقاعدة تُحوَّل تلقائياً إلى النماذج الحالية
 const LEGACY_MODEL_ALIASES: Record<string, string> = {
-  "gemini-3.5-flash-lite": "gemini-2.5-flash",
+  "gemini-2.5-flash": "gemini-3.5-flash-lite",
+  "gemini-2.5-flash-lite": "gemini-3.5-flash-lite",
+  "gemini-2.5-pro": "gemini-3.8-flash",
+  "gemini-3.1-flash-lite": "gemini-3.5-flash-lite",
+  "gemini-4-hydrogen": "gemini-3.5-flash-lite",
 };
 
 const MODEL_FALLBACKS = [
-  "gemini-2.5-flash",
-  "gemini-4-hydrogen",
-  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite",
+  "gemini-3.8-flash",
 ];
 
 let preferredFallbackModel: string | null = null;
@@ -57,10 +60,10 @@ function getAiClient(): GoogleGenAI | null {
 }
 
 function resolveModel(input: unknown): string | null {
-  if (input == null || input === "") return "gemini-2.5-flash";
+  if (input == null || input === "") return DEFAULT_MODEL;
   if (typeof input !== "string") return null;
   const trimmed = input.trim();
-  if (!trimmed) return "gemini-2.5-flash";
+  if (!trimmed) return DEFAULT_MODEL;
   const normalized = LEGACY_MODEL_ALIASES[trimmed] || trimmed;
   return ALLOWED_MODELS.has(normalized) ? normalized : null;
 }
@@ -160,7 +163,7 @@ async function startServer() {
     const model = resolveModel((body as { model?: unknown }).model);
     if (!model) {
       res.status(400).json({
-        error: "النموذج غير مدعوم. استخدم gemini-2.5-flash.",
+        error: "النموذج غير مدعوم. استخدم gemini-3.5-flash-lite.",
       });
       return;
     }
@@ -260,7 +263,7 @@ async function startServer() {
     }
     if (/NOT_FOUND/i.test(rawMsg) || errStatus === 404) {
       res.status(404).json({
-        error: "النموذج غير متاح. تحقق من استخدام gemini-2.5-flash.",
+        error: "النموذج غير متاح. تحقق من استخدام gemini-3.5-flash-lite.",
       });
       return;
     }
