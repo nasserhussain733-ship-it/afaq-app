@@ -2556,5 +2556,1283 @@ window.registerStories("A1", [
       "patient|/ˈpeɪʃnt/|n.|مريض|",
       "problem|/ˈprɑːbləm/|n.|مشكلة|"
     ]
+  },
+  {
+    "id": "a1-birthday-cake-for-mama",
+    "title": "A Birthday Cake for Mama",
+    "level": "A1",
+    "desc": "قصة دافئة عن نور وأخيها حمزة اللذين يصنعان مع أبيهما كعكة مفاجئة لأمهما في يوم ميلادها.",
+    "poster": {
+      "gradient": [
+        "#ec4899",
+        "#f59e0b",
+        "#7c2d12"
+      ],
+      "accent": "#fde68a",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n01\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fde047\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fde047\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n01)\"/><rect x=\"90\" y=\"300\" width=\"220\" height=\"14\" rx=\"7\" fill=\"#fff\" opacity=\"0.85\"/><rect x=\"120\" y=\"240\" width=\"160\" height=\"62\" rx=\"12\" fill=\"#fbbf24\"/><rect x=\"140\" y=\"190\" width=\"120\" height=\"52\" rx=\"12\" fill=\"#f9a8d4\"/><circle cx=\"165\" cy=\"188\" r=\"10\" fill=\"#ef4444\"/><circle cx=\"200\" cy=\"184\" r=\"10\" fill=\"#ef4444\"/><circle cx=\"235\" cy=\"188\" r=\"10\" fill=\"#ef4444\"/><rect x=\"196\" y=\"140\" width=\"8\" height=\"40\" rx=\"3\" fill=\"#fff\"/><path d=\"M200 108 C214 128 214 138 200 142 C186 138 186 128 200 108Z\" fill=\"#fde047\"/><path d=\"M120 262 Q140 276 160 262 T200 262 T240 262 T280 262\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" opacity=\"0.8\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Today is Mama's birthday. Nour and her little brother Hamza wake up very early. They want to make a surprise for her. Mama is still sleeping in her room, so the children walk quietly to the kitchen. The house is very quiet, and the morning sun comes through the window.",
+      "In the kitchen, Baba is waiting for them. He has a big bowl, some eggs, sugar, flour, and milk on the table. \"Today we make a cake for Mama,\" he says with a smile. Nour is very happy.",
+      "First, Nour puts three eggs into the bowl. Hamza adds the sugar and the flour. Baba helps them mix everything with a big wooden spoon. The mix is soft and yellow. Nour is careful, and she does not drop any shell into the mix. Hamza laughs because some flour is on his nose.",
+      "Then Baba puts the cake in the hot oven. \"We must wait for thirty minutes,\" he says. The children sit at the table and make a big card for Mama. Hamza draws a red heart. Nour writes \"Happy Birthday, Mama!\" in blue letters.",
+      "Soon the kitchen smells sweet and warm. Baba takes the cake out of the oven. It is round and golden. Nour puts strawberries on the top, and Hamza puts a small candle in the middle. Baba says, \"It looks beautiful, my children. Mama will love it.\"",
+      "Mama comes into the kitchen. She sees the cake and the card, and her eyes are full of happy tears. \"Thank you, my dear children,\" she says. She hugs Nour and Hamza for a long time. \"This is the best day of my year,\" she says.",
+      "They all sit together and eat the cake with hot tea. Mama says it is the best cake in the world. Nour smiles. She learns that a small gift from the heart can make a big day."
+    ],
+    "arParas": [
+      "اليوم هو عيد ميلاد ماما. تستيقظ نور وأخوها الصغير حمزة مبكرين جداً. يريدان أن يصنعا لها مفاجأة. ما تزال ماما نائمة في غرفتها، لذلك يمشي الطفلان بهدوء إلى المطبخ. البيت هادئ جداً، وشمس الصباح تدخل من النافذة.",
+      "في المطبخ، ينتظرهما بابا. عنده وعاء كبير وبعض البيض والسكر والدقيق والحليب على الطاولة. يقول بابتسامة: «اليوم نصنع كعكة لماما». نور سعيدة جداً.",
+      "أولاً، تضع نور ثلاث بيضات في الوعاء. ويضيف حمزة السكر والدقيق. ويساعدهما بابا على خلط كل شيء بملعقة خشبية كبيرة. الخليط ناعم وأصفر. نور حذرة، ولا تُسقط أي قشرة في الخليط. ويضحك حمزة لأن بعض الدقيق على أنفه.",
+      "ثم يضع بابا الكعكة في الفرن الساخن. يقول: «يجب أن ننتظر ثلاثين دقيقة». يجلس الطفلان إلى الطاولة ويصنعان بطاقة كبيرة لماما. يرسم حمزة قلباً أحمر. وتكتب نور «عيد ميلاد سعيد يا ماما!» بحروف زرقاء.",
+      "سريعاً تصبح رائحة المطبخ حلوة ودافئة. يُخرج بابا الكعكة من الفرن. إنها دائرية وذهبية اللون. تضع نور الفراولة فوقها، ويضع حمزة شمعة صغيرة في الوسط. يقول بابا: «تبدو جميلة يا صغيريّ. ستحبها ماما».",
+      "تدخل ماما إلى المطبخ. ترى الكعكة والبطاقة، وتمتلئ عيناها بدموع الفرح. تقول: «شكراً لكما يا صغيريّ العزيزين». وتعانق نور وحمزة وقتاً طويلاً. تقول: «هذا أجمل يوم في سنتي».",
+      "يجلسون جميعاً معاً ويأكلون الكعكة مع الشاي الساخن. تقول ماما إنها أجمل كعكة في العالم. تبتسم نور. وتتعلم أن هدية صغيرة من القلب تصنع يوماً كبيراً."
+    ],
+    "dict": [
+      "birthday|/ˈbɜːrθdeɪ/|n.|عيد ميلاد|",
+      "surprise|/sərˈpraɪz/|n.|مفاجأة|",
+      "kitchen|/ˈkɪtʃɪn/|n.|مطبخ|",
+      "bowl|/boʊl/|n.|وعاء عميق|",
+      "flour|/ˈflaʊər/|n.|دقيق|",
+      "spoon|/spuːn/|n.|ملعقة|",
+      "mix|/mɪks/|v.|يخلط|",
+      "oven|/ˈʌvn/|n.|فرن|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي اللون|",
+      "strawberry|/ˈstrɔːberi/|n.|فراولة|",
+      "candle|/ˈkændl/|n.|شمعة|",
+      "card|/kɑːrd/|n.|بطاقة|",
+      "hug|/hʌɡ/|v.|يعانق|",
+      "tear|/tɪr/|n.|دمعة|",
+      "round|/raʊnd/|adj.|دائري|",
+      "quietly|/ˈkwaɪətli/|adv.|بهدوء|"
+    ]
+  },
+  {
+    "id": "a1-snow-day-snowman",
+    "title": "The Snow Day",
+    "level": "A1",
+    "desc": "قصة شتوية خفيفة عن زياد وأخته رنا وصديقهما كريم يوم تتوقف المدرسة بسبب الثلج فيصنعون رجل ثلج.",
+    "poster": {
+      "gradient": [
+        "#60a5fa",
+        "#1e40af",
+        "#0f172a"
+      ],
+      "accent": "#e0f2fe",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n02\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#bae6fd\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#bae6fd\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n02)\"/><circle cx=\"200\" cy=\"300\" r=\"62\" fill=\"#f8fafc\"/><circle cx=\"200\" cy=\"215\" r=\"44\" fill=\"#f1f5f9\"/><circle cx=\"200\" cy=\"148\" r=\"30\" fill=\"#fff\"/><circle cx=\"190\" cy=\"142\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"210\" cy=\"142\" r=\"4\" fill=\"#0f172a\"/><path d=\"M200 150 L232 156 L200 160Z\" fill=\"#f97316\"/><rect x=\"172\" y=\"112\" width=\"56\" height=\"10\" rx=\"3\" fill=\"#7c2d12\"/><rect x=\"182\" y=\"84\" width=\"36\" height=\"30\" rx=\"4\" fill=\"#7c2d12\"/><rect x=\"170\" y=\"176\" width=\"60\" height=\"9\" rx=\"4\" fill=\"#dc2626\"/><circle cx=\"200\" cy=\"215\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"200\" cy=\"238\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"90\" r=\"4\" fill=\"#fff\"/><circle cx=\"330\" cy=\"130\" r=\"5\" fill=\"#fff\"/><circle cx=\"110\" cy=\"200\" r=\"3\" fill=\"#fff\"/><circle cx=\"310\" cy=\"250\" r=\"4\" fill=\"#fff\"/><circle cx=\"80\" cy=\"300\" r=\"3\" fill=\"#fff\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "This morning, Ziad opens the window and sees a white world. Snow is on the roofs, on the trees, and on the road. His mother says, \"School is closed today.\" Ziad jumps with joy. The air is cold and clean, and the whole town is quiet.",
+      "Ziad puts on his warm coat, his green hat, and his thick gloves. His sister Rana puts on a red scarf. Then they run outside into the cold air. Their mother says, \"Do not stay out too long, and come back if you are cold.\"",
+      "Their friend Karim comes from the next house. \"Let us build a snowman!\" he says. They start with a small ball of snow and push it slowly across the garden. The ball becomes big and heavy. Karim brings a small wooden shovel, and he helps Ziad make the snow smooth.",
+      "The children make three balls and put them one on top of the other. Rana brings a carrot from the kitchen for the nose. Karim finds two black stones for the eyes. It is taller than Rana, and she is very proud of it.",
+      "Ziad puts his hat on the snowman's head. Rana puts the red scarf around its neck. Now the snowman looks very happy. The three friends laugh and take a picture.",
+      "From the window, Grandfather watches them with a smile. After an hour, he calls, \"Come inside, children! The milk is warm.\" Their hands and noses are red from the cold. Rana's fingers are so cold that she cannot open the door by herself.",
+      "They drink the warm milk near the fire. Later, the sun comes out and the snow begins to melt, so the snowman becomes smaller. Ziad is not sad. He says, \"We have a picture, and tomorrow we can build another one.\" Grandfather laughs and says, \"A good day is a day with friends and family.\""
+    ],
+    "arParas": [
+      "في هذا الصباح، يفتح زياد النافذة ويرى عالماً أبيض. الثلج على الأسطح وعلى الأشجار وعلى الطريق. تقول أمه: «المدرسة مغلقة اليوم». يقفز زياد فرحاً. الهواء بارد ونظيف، والبلدة كلها هادئة.",
+      "يرتدي زياد معطفه الدافئ وقبعته الخضراء وقفازاته السميكة. وترتدي أخته رنا وشاحاً أحمر. ثم يركضان إلى الخارج في الهواء البارد. وتقول أمهما: «لا تبقيا في الخارج طويلاً، وارجعا إذا شعرتما بالبرد».",
+      "يأتي صديقهما كريم من البيت المجاور. يقول: «هيا نبني رجل ثلج!» يبدؤون بكرة ثلج صغيرة ويدفعونها ببطء عبر الحديقة. تصبح الكرة كبيرة وثقيلة. ويحضر كريم مجرفة خشبية صغيرة، ويساعد زياداً على تسوية الثلج.",
+      "يصنع الأطفال ثلاث كرات ويضعونها واحدة فوق الأخرى. تحضر رنا جزرة من المطبخ لتكون الأنف. ويجد كريم حجرين أسودين ليكونا العينين. إنه أطول من رنا، وهي فخورة به جداً.",
+      "يضع زياد قبعته على رأس رجل الثلج. وتضع رنا الوشاح الأحمر حول عنقه. الآن يبدو رجل الثلج سعيداً جداً. يضحك الأصدقاء الثلاثة ويلتقطون صورة.",
+      "من النافذة، يراقبهم الجد بابتسامة. وبعد ساعة ينادي: «تعالوا إلى الداخل يا أولاد! الحليب دافئ». أيديهم وأنوفهم حمراء من البرد. أصابع رنا باردة جداً حتى إنها لا تستطيع فتح الباب وحدها.",
+      "يشربون الحليب الدافئ قرب النار. وفي وقت لاحق تظهر الشمس ويبدأ الثلج بالذوبان، فيصغر رجل الثلج. لا يحزن زياد. يقول: «عندنا صورة، وغداً نستطيع أن نبني واحداً آخر». يضحك الجد ويقول: «اليوم الجيد هو يوم مع الأصدقاء والعائلة»."
+    ],
+    "dict": [
+      "snow|/snoʊ/|n.|ثلج|",
+      "snowman|/ˈsnoʊmæn/|n.|رجل ثلج|",
+      "roof|/ruːf/|n.|سقف|",
+      "closed|/kloʊzd/|adj.|مغلق|",
+      "coat|/koʊt/|n.|معطف|",
+      "glove|/ɡlʌv/|n.|قفاز|",
+      "hat|/hæt/|n.|قبعة|",
+      "scarf|/skɑːrf/|n.|وشاح|",
+      "cold|/koʊld/|adj.|بارد|",
+      "build|/bɪld/|v.|يبني|",
+      "carrot|/ˈkærət/|n.|جزرة|",
+      "stone|/stoʊn/|n.|حجر|",
+      "picture|/ˈpɪktʃər/|n.|صورة|",
+      "melt|/melt/|v.|يذوب|",
+      "warm|/wɔːrm/|adj.|دافئ|"
+    ]
+  },
+  {
+    "id": "a1-adam-new-glasses",
+    "title": "Adam's New Glasses",
+    "level": "A1",
+    "desc": "قصة لطيفة عن آدم الذي لا يرى السبورة جيداً، فيذهب مع أمه إلى طبيب العيون ويكتشف جمال العالم بنظارته الجديدة.",
+    "poster": {
+      "gradient": [
+        "#0ea5e9",
+        "#0f766e",
+        "#134e4a"
+      ],
+      "accent": "#ccfbf1",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n03\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#5eead4\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#5eead4\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n03)\"/><circle cx=\"145\" cy=\"210\" r=\"58\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"10\"/><circle cx=\"255\" cy=\"210\" r=\"58\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"10\"/><circle cx=\"145\" cy=\"210\" r=\"50\" fill=\"#bae6fd\" opacity=\"0.45\"/><circle cx=\"255\" cy=\"210\" r=\"50\" fill=\"#bae6fd\" opacity=\"0.45\"/><path d=\"M203 205 Q200 195 197 205\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\"/><path d=\"M87 205 L40 190 M313 205 L360 190\" stroke=\"#0f172a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M120 190 L140 176\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M230 190 L250 176\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.7\"/><circle cx=\"320\" cy=\"90\" r=\"26\" fill=\"#fef9c3\"/><circle cx=\"332\" cy=\"84\" r=\"22\" fill=\"#134e4a\" opacity=\"0.55\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Adam is eight years old. He likes school, but he has a small problem. When the teacher writes on the board, the letters look blurry. Adam cannot read them well. He sits in the last row, and he often puts his head close to his notebook.",
+      "Every day, Adam moves his chair closer to the board. His teacher, Mr. Khalid, sees this and asks, \"Adam, can you see the board?\" Adam says quietly, \"No, not very well.\" Adam is a little shy, so he does not tell anyone about his problem.",
+      "That evening, Mr. Khalid talks to Adam's mother. She takes Adam to the eye doctor on Saturday. The doctor is kind. He asks Adam to read small letters on a wall. Adam is a little afraid, but his mother holds his hand, and he feels better.",
+      "\"You need glasses, Adam,\" says the doctor with a smile. Adam chooses a blue frame. The doctor says, \"Wear them every day, and your eyes will be fine.\" Adam looks in the mirror and smiles. He looks like a smart boy.",
+      "On Monday, Adam wears his new glasses to school. He looks at the board and says, \"I can read everything!\" His friends say that the blue frame looks very nice. Mr. Khalid says, \"I am happy for you, Adam. Now you can learn better.\"",
+      "After school, Adam walks home with his mother. He looks at the trees and sees every leaf clearly. \"Mama, the leaves are green and yellow, and the sky is so big!\" he says happily. He even sees a little bird on the high branch of a tall tree.",
+      "That night, Adam sees the moon through his window. It is round and bright. He smiles and says, \"Thank you, God, for my eyes and for my new glasses.\""
+    ],
+    "arParas": [
+      "آدم عمره ثماني سنوات. يحب المدرسة، لكن عنده مشكلة صغيرة. عندما يكتب المعلم على السبورة تبدو الحروف غير واضحة. لا يستطيع آدم قراءتها جيداً. يجلس في الصف الأخير، وكثيراً ما يقرّب رأسه من دفتره.",
+      "كل يوم يقرّب آدم كرسيه من السبورة. يرى معلمه الأستاذ خالد ذلك ويسأله: «يا آدم، هل تستطيع أن ترى السبورة؟» يقول آدم بهدوء: «لا، ليس جيداً». آدم خجول قليلاً، لذلك لا يخبر أحداً بمشكلته.",
+      "في ذلك المساء يتحدث الأستاذ خالد إلى أم آدم. وتأخذ آدم إلى طبيب العيون يوم السبت. الطبيب لطيف. يطلب من آدم أن يقرأ حروفاً صغيرة على الجدار. آدم خائف قليلاً، لكن أمه تمسك يده فيشعر بتحسن.",
+      "يقول الطبيب بابتسامة: «أنت تحتاج إلى نظارة يا آدم». يختار آدم إطاراً أزرق. ويقول الطبيب: «ارتدها كل يوم، وستكون عيناك بخير». ينظر آدم في المرآة ويبتسم. يبدو كولد ذكي.",
+      "يوم الاثنين يرتدي آدم نظارته الجديدة إلى المدرسة. ينظر إلى السبورة ويقول: «أستطيع أن أقرأ كل شيء!» ويقول أصدقاؤه إن الإطار الأزرق جميل جداً. يقول الأستاذ خالد: «أنا سعيد من أجلك يا آدم. الآن تستطيع أن تتعلم أفضل».",
+      "بعد المدرسة يمشي آدم إلى البيت مع أمه. ينظر إلى الأشجار ويرى كل ورقة بوضوح. يقول بسعادة: «ماما، الأوراق خضراء وصفراء، والسماء كبيرة جداً!» بل يرى عصفوراً صغيراً على غصن عالٍ في شجرة طويلة.",
+      "في تلك الليلة يرى آدم القمر من نافذته. إنه مستدير ومضيء. يبتسم ويقول: «شكراً لك يا الله على عينيّ وعلى نظارتي الجديدة»."
+    ],
+    "dict": [
+      "glasses|/ˈɡlæsɪz/|n.|نظارة طبية|",
+      "problem|/ˈprɑːbləm/|n.|مشكلة|",
+      "board|/bɔːrd/|n.|سبورة|",
+      "blurry|/ˈblɜːri/|adj.|غير واضح / ضبابي|",
+      "letter|/ˈletər/|n.|حرف|",
+      "closer|/ˈkloʊsər/|adv.|أقرب|",
+      "doctor|/ˈdɑːktər/|n.|طبيب|",
+      "eye|/aɪ/|n.|عين|",
+      "wall|/wɔːl/|n.|جدار|",
+      "frame|/freɪm/|n.|إطار النظارة|",
+      "wear|/wer/|v.|يرتدي|",
+      "clearly|/ˈklɪrli/|adv.|بوضوح|",
+      "leaf|/liːf/|n.|ورقة شجر|",
+      "moon|/muːn/|n.|قمر|",
+      "bright|/braɪt/|adj.|مضيء / ساطع|"
+    ]
+  },
+  {
+    "id": "a1-class-turtle-slow",
+    "title": "Slow, the Class Turtle",
+    "level": "A1",
+    "desc": "قصة عن مها وزملائها في الصف الذين يعتنون بسلحفاة الصف «سلو»، وتتعلم مها معنى المسؤولية يوم دورها.",
+    "poster": {
+      "gradient": [
+        "#16a34a",
+        "#065f46",
+        "#14532d"
+      ],
+      "accent": "#bbf7d0",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n04\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#86efac\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#86efac\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n04)\"/><rect x=\"80\" y=\"300\" width=\"240\" height=\"70\" rx=\"10\" fill=\"#0ea5e9\" opacity=\"0.35\" stroke=\"#e0f2fe\" stroke-width=\"4\"/><path d=\"M95 340 Q200 320 305 340 V365 H95Z\" fill=\"#7dd3fc\" opacity=\"0.55\"/><ellipse cx=\"200\" cy=\"262\" rx=\"70\" ry=\"44\" fill=\"#166534\"/><path d=\"M150 262 H250 M175 232 L168 292 M200 220 V304 M225 232 L232 292\" stroke=\"#4ade80\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"288\" cy=\"256\" r=\"20\" fill=\"#65a30d\"/><circle cx=\"294\" cy=\"251\" r=\"4\" fill=\"#0f172a\"/><ellipse cx=\"150\" cy=\"302\" rx=\"18\" ry=\"9\" fill=\"#65a30d\"/><ellipse cx=\"250\" cy=\"302\" rx=\"18\" ry=\"9\" fill=\"#65a30d\"/><path d=\"M60 180 Q80 140 100 180 Q80 200 60 180Z\" fill=\"#4ade80\"/><path d=\"M320 140 Q340 100 360 140 Q340 160 320 140Z\" fill=\"#4ade80\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "There is a small turtle in Maha's classroom. Its name is Slow, and it lives in a glass tank near the window. The children love Slow, and they take care of it together. Some children say that Slow is the oldest student in the class.",
+      "Every child has a day for the turtle. On Sunday, Ali feeds Slow. On Monday, Sara cleans the water. The teacher writes the names of all the children on a big paper on the wall. Slow does not run, and he does not play, but everyone loves him.",
+      "Maha's day is Friday. On Thursday, she is excited. \"Tomorrow I am the turtle helper!\" she tells her mother. She goes to bed early and dreams about Slow. She asks her mother, \"What does a turtle eat?\" Her mother says, \"Green leaves and a little fruit.\"",
+      "On Friday morning, Maha goes to the tank first. Slow is hiding under his shell. \"Good morning, Slow,\" she says softly. She is careful and does not make any loud noise. After one minute, Slow looks at her with his small black eyes.",
+      "First, Maha puts green lettuce in the tank. Slow slowly puts out his head and eats. Then Maha takes out the old water and puts in clean water. She remembers every step. She does not touch the shell too much, because Slow is a living animal and needs a calm place.",
+      "After the class, the teacher says, \"Maha, you are a good helper. Slow is happy and clean today.\" Maha smiles with pride. She feels big and responsible. The other children clap their hands for her.",
+      "At the end of the week, the teacher says that Slow can stay with Maha on the weekend. Maha puts him in a small box with soft grass. She walks home with a big smile."
+    ],
+    "arParas": [
+      "هناك سلحفاة صغيرة في صف مها. اسمها «سلو»، وتعيش في حوض زجاجي قرب النافذة. يحب الأطفال سلو، ويعتنون بها معاً. ويقول بعض الأطفال إن سلو أقدم طالبة في الصف.",
+      "لكل طفل يوم مع السلحفاة. يوم الأحد يطعم علي سلو. ويوم الاثنين تنظف سارة الماء. وتكتب المعلمة أسماء كل الأطفال على ورقة كبيرة على الجدار. سلو لا تركض ولا تلعب، لكن الجميع يحبها.",
+      "يوم مها هو الجمعة. يوم الخميس تكون متحمسة. تقول لأمها: «غداً أنا مساعدة السلحفاة!» وتنام مبكراً وتحلم بسلو. وتسأل أمها: «ماذا تأكل السلحفاة؟» فتقول أمها: «أوراقاً خضراء وقليلاً من الفاكهة».",
+      "صباح الجمعة تذهب مها إلى الحوض أولاً. سلو مختبئة تحت درعها. تقول بلطف: «صباح الخير يا سلو». إنها حذرة ولا تصدر أي صوت عالٍ. وبعد دقيقة، تنظر سلو إليها بعينيها السوداوين الصغيرتين.",
+      "أولاً تضع مها الخس الأخضر في الحوض. تُخرج سلو رأسها ببطء وتأكل. ثم تُخرج مها الماء القديم وتضع ماءً نظيفاً. وتتذكر كل خطوة. ولا تلمس الدرع كثيراً، لأن سلو كائن حي ويحتاج إلى مكان هادئ.",
+      "بعد الحصة تقول المعلمة: «يا مها، أنت مساعدة جيدة. سلو سعيدة ونظيفة اليوم». تبتسم مها بفخر. تشعر أنها كبيرة ومسؤولة. ويصفق الأطفال الآخرون لها.",
+      "في نهاية الأسبوع تقول المعلمة إن سلو تستطيع أن تبقى مع مها في عطلة نهاية الأسبوع. تضعها مها في صندوق صغير مع عشب ناعم. وتمشي إلى البيت بابتسامة كبيرة."
+    ],
+    "dict": [
+      "turtle|/ˈtɜːrtl/|n.|سلحفاة|",
+      "classroom|/ˈklæsruːm/|n.|غرفة الصف|",
+      "tank|/tæŋk/|n.|حوض زجاجي|",
+      "feed|/fiːd/|v.|يطعم|",
+      "clean|/kliːn/|v.|ينظّف|",
+      "excited|/ɪkˈsaɪtɪd/|adj.|متحمس|",
+      "hide|/haɪd/|v.|يختبئ|",
+      "shell|/ʃel/|n.|درع السلحفاة|",
+      "careful|/ˈkerfl/|adj.|حذر|",
+      "lettuce|/ˈletɪs/|n.|خس|",
+      "head|/hed/|n.|رأس|",
+      "remember|/rɪˈmembər/|v.|يتذكر|",
+      "pride|/praɪd/|n.|فخر|",
+      "responsible|/rɪˈspɑːnsəbl/|adj.|مسؤول|",
+      "weekend|/ˈwiːkend/|n.|عطلة نهاية الأسبوع|"
+    ]
+  },
+  {
+    "id": "a1-yusuf-sleepy-goat",
+    "title": "Yusuf and the Sleepy Goat",
+    "level": "A1",
+    "desc": "قصة ريفية هادئة عن يوسف الذي يجد ماعزاً صغيرة نائمة عند بوابة مزرعة جده، فيعيدها إلى جارهم ويتعلم معنى الأمانة.",
+    "poster": {
+      "gradient": [
+        "#a3e635",
+        "#65a30d",
+        "#365314"
+      ],
+      "accent": "#ecfccb",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n05\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fde047\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fde047\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n05)\"/><rect x=\"60\" y=\"270\" width=\"280\" height=\"10\" rx=\"4\" fill=\"#92400e\"/><rect x=\"80\" y=\"220\" width=\"12\" height=\"70\" fill=\"#92400e\"/><rect x=\"170\" y=\"220\" width=\"12\" height=\"70\" fill=\"#92400e\"/><rect x=\"260\" y=\"220\" width=\"12\" height=\"70\" fill=\"#92400e\"/><rect x=\"60\" y=\"235\" width=\"280\" height=\"9\" rx=\"4\" fill=\"#b45309\"/><ellipse cx=\"205\" cy=\"335\" rx=\"74\" ry=\"38\" fill=\"#f5f5f4\"/><circle cx=\"268\" cy=\"312\" r=\"26\" fill=\"#f5f5f4\"/><path d=\"M262 292 L256 268 M278 292 L286 270\" stroke=\"#a8a29e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M256 328 Q268 340 280 328\" fill=\"none\" stroke=\"#a8a29e\" stroke-width=\"4\"/><path d=\"M270 308 Q274 304 278 308\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"155\" y=\"360\" width=\"10\" height=\"28\" rx=\"4\" fill=\"#d6d3d1\"/><rect x=\"230\" y=\"360\" width=\"10\" height=\"28\" rx=\"4\" fill=\"#d6d3d1\"/><path d=\"M60 410 l8-20 l8 20 M90 410 l8-24 l8 24 M300 410 l8-20 l8 20\" stroke=\"#bef264\" stroke-width=\"4\" fill=\"none\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Yusuf is visiting his grandfather's farm for the weekend. He loves the quiet fields and the fresh morning air. On Saturday, he wakes up early and walks to the front gate. His grandfather has sheep, a few chickens, and a small garden with tomatoes.",
+      "Near the gate, Yusuf sees a small white goat on the green grass. The goat is sleeping, and it has a red rope around its neck. \"This goat is not ours,\" Yusuf thinks. Its white hair is wet from the morning air, and its ears are small and soft.",
+      "He runs back to the house and tells his grandfather. \"I think the goat is lost,\" says Yusuf. Grandfather smiles and says, \"Let us look for its owner together.\" Grandfather puts on his old hat, and they take a bottle of water with them.",
+      "They walk along the path between the fields. Yusuf holds the rope, and the sleepy goat follows them slowly. A few minutes later, they see a farmer at the end of the path. On the way, Yusuf gives the goat some green grass, and she eats it happily.",
+      "\"Good morning, Mr. Salem,\" says Grandfather. \"Is this your goat?\" Mr. Salem opens his eyes wide. \"Yes! She ran away last night, and I looked for her everywhere.\" He hugs the goat and says, \"Thank God, she is safe.\"",
+      "Mr. Salem thanks Yusuf many times. He gives the boy a bottle of fresh milk and a bag of sweet dates. \"You are an honest boy,\" he says. \"I am proud of you.\" Yusuf says, \"You do not need to thank me. I only do what is right.\"",
+      "Yusuf walks back with his grandfather. He is happy because he helps a neighbor. His grandfather says, \"Doing the right thing is always the best gift, my son.\""
+    ],
+    "arParas": [
+      "يزور يوسف مزرعة جده في عطلة نهاية الأسبوع. يحب الحقول الهادئة وهواء الصباح العليل. يوم السبت يستيقظ مبكراً ويمشي إلى البوابة الأمامية. عند جده أغنام وبضع دجاجات وحديقة صغيرة فيها طماطم.",
+      "قرب البوابة يرى يوسف ماعزاً صغيرة بيضاء على العشب الأخضر. الماعز نائمة، وحول رقبتها حبل أحمر. يفكر يوسف: «هذه الماعز ليست لنا». وفراؤها الأبيض مبلل من هواء الصباح، وأذناها صغيرتان وناعمتان.",
+      "يركض عائداً إلى البيت ويخبر جده. يقول يوسف: «أظن أن الماعز ضائعة». يبتسم الجد ويقول: «هيا نبحث عن صاحبها معاً». يضع الجد قبعته القديمة، ويأخذان معهما زجاجة ماء.",
+      "يمشيان على الطريق بين الحقول. يمسك يوسف الحبل، وتتبعهما الماعز النعسانة ببطء. وبعد دقائق قليلة يريان مزارعاً في نهاية الطريق. وفي الطريق يعطي يوسف الماعز بعض العشب الأخضر فتأكله بسعادة.",
+      "يقول الجد: «صباح الخير يا سيد سالم. هل هذه ماعزك؟» يفتح السيد سالم عينيه على اتساعهما: «نعم! هربت ليلة أمس، وبحثت عنها في كل مكان». يعانق الماعز ويقول: «الحمد لله، إنها بخير».",
+      "يشكر السيد سالم يوسف كثيراً. ويعطي الولد زجاجة حليب طازج وكيساً من التمر الحلو. ويقول: «أنت ولد أمين. أنا فخور بك». يقول يوسف: «لا داعي لأن تشكرني. أنا أفعل ما هو صواب فقط».",
+      "يمشي يوسف عائداً مع جده. إنه سعيد لأنه ساعد جاراً. يقول له جده: «فعل الصواب دائماً هو أفضل هدية يا بني»."
+    ],
+    "dict": [
+      "farm|/fɑːrm/|n.|مزرعة|",
+      "field|/fiːld/|n.|حقل|",
+      "gate|/ɡeɪt/|n.|بوابة|",
+      "goat|/ɡoʊt/|n.|ماعز|",
+      "grass|/ɡræs/|n.|عشب|",
+      "rope|/roʊp/|n.|حبل|",
+      "neck|/nek/|n.|رقبة|",
+      "lost|/lɔːst/|adj.|ضائع|",
+      "owner|/ˈoʊnər/|n.|صاحب / مالك|",
+      "path|/pæθ/|n.|طريق ضيق / ممر|",
+      "farmer|/ˈfɑːrmər/|n.|مزارع|",
+      "neighbor|/ˈneɪbər/|n.|جار|",
+      "honest|/ˈɑːnɪst/|adj.|أمين / صادق|",
+      "sleepy|/ˈsliːpi/|adj.|نعسان|",
+      "fresh|/freʃ/|adj.|طازج|"
+    ]
+  },
+  {
+    "id": "a1-minas-red-umbrella",
+    "title": "Mina's Red Umbrella",
+    "level": "A1",
+    "desc": "قصة قصيرة عن مينا التي تشارك مظلتها الحمراء مع زميلتها دانة في صباح ماطر، وتتعلم أن المشاركة تصنع صداقة جميلة.",
+    "poster": {
+      "gradient": [
+        "#ef4444",
+        "#1d4ed8",
+        "#1e1b4b"
+      ],
+      "accent": "#fecaca",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n06\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#93c5fd\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#93c5fd\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n06)\"/><path d=\"M80 230 C80 130 320 130 320 230 C300 214 282 214 266 230 C250 214 230 214 200 230 C176 214 154 214 134 230 C116 214 98 214 80 230Z\" fill=\"#dc2626\"/><path d=\"M200 232 V330 Q200 360 172 352\" fill=\"none\" stroke=\"#7c2d12\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M200 134 V226 M140 160 L160 226 M260 160 L240 226\" stroke=\"#fecaca\" stroke-width=\"3\" opacity=\"0.7\"/><path d=\"M60 80 l-8 22 M110 60 l-8 22 M300 70 l-8 22 M350 100 l-8 22 M70 160 l-8 22 M340 180 l-8 22 M240 60 l-8 22\" stroke=\"#bfdbfe\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"200\" cy=\"396\" rx=\"110\" ry=\"14\" fill=\"#60a5fa\" opacity=\"0.5\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It is a rainy Monday morning. Mina takes her red umbrella and walks to school with her mother. The street is wet, and small rivers of water run beside the road. Mina likes the sound of the rain on her umbrella. It sounds like a soft song.",
+      "At the school gate, Mina sees her classmate Dana. Dana has no umbrella, and her blue coat is wet. She stands under a small roof and looks cold and sad. Her bag is on the ground, and her shoes are full of water.",
+      "\"Good morning, Dana,\" says Mina. \"Why do you stand here?\" Dana answers, \"I forgot my umbrella at home. My mother is at work, and I do not want to be late for the first class.\"",
+      "Mina thinks for a moment. Then she opens her umbrella wide and says, \"Come under my umbrella. It is big, and we can go together.\" Dana smiles for the first time that morning and says, \"Thank you, Mina. You are kind.\"",
+      "The two girls walk across the yard. The rain falls on the red umbrella, and they hold it together. Mina carries both school bags, and Dana holds the umbrella high above their heads. They laugh when a big drop falls on Mina's nose. Other children look at them and smile.",
+      "In the classroom, the teacher sees Dana's wet coat. She gives Dana a warm towel and says, \"Thank you, Mina, for helping your friend.\" Mina feels happy and a little shy. She looks at her desk and smiles.",
+      "After school, the rain stops, and a small rainbow appears over the playground. Dana says, \"Tomorrow I will bring an umbrella for you, Mina.\" Mina laughs and says, \"Bring one for both of us. Friends always share.\""
+    ],
+    "arParas": [
+      "إنه صباح اثنين ماطر. تأخذ مينا مظلتها الحمراء وتمشي إلى المدرسة مع أمها. الشارع مبلل، وجداول صغيرة من الماء تجري بجانب الطريق. تحب مينا صوت المطر على مظلتها. يبدو كأغنية ناعمة.",
+      "عند بوابة المدرسة ترى مينا زميلتها دانة. ليس مع دانة مظلة، ومعطفها الأزرق مبلل. تقف تحت سقف صغير وتبدو باردة وحزينة. حقيبتها على الأرض، وحذاؤها ممتلئ بالماء.",
+      "تقول مينا: «صباح الخير يا دانة. لماذا تقفين هنا؟» تجيب دانة: «نسيت مظلتي في البيت. أمي في العمل، ولا أريد أن أتأخر عن الحصة الأولى».",
+      "تفكر مينا لحظة. ثم تفتح مظلتها على اتساعها وتقول: «تعالي تحت مظلتي. إنها كبيرة ونستطيع أن نذهب معاً». تبتسم دانة للمرة الأولى في ذلك الصباح وتقول: «شكراً يا مينا. أنت لطيفة».",
+      "تمشي الفتاتان عبر الساحة. يسقط المطر على المظلة الحمراء وهما تمسكانها معاً. تحمل مينا الحقيبتين، وترفع دانة المظلة عالياً فوق رأسيهما. تضحكان عندما تسقط قطرة كبيرة على أنف مينا. وينظر الأطفال الآخرون إليهما ويبتسمون.",
+      "في الصف ترى المعلمة معطف دانة المبلل. تعطي دانة منشفة دافئة وتقول: «شكراً لك يا مينا لأنك ساعدت صديقتك». تشعر مينا بالسعادة وبشيء من الخجل. تنظر إلى مقعدها وتبتسم.",
+      "بعد المدرسة يتوقف المطر، ويظهر قوس قزح صغير فوق الملعب. تقول دانة: «غداً سأحضر لك مظلة يا مينا». تضحك مينا وتقول: «أحضري واحدة لنا نحن الاثنتين. الأصدقاء يتشاركون دائماً»."
+    ],
+    "dict": [
+      "umbrella|/ʌmˈbrelə/|n.|مظلة|",
+      "rainy|/ˈreɪni/|adj.|ماطر|",
+      "street|/striːt/|n.|شارع|",
+      "river|/ˈrɪvər/|n.|نهر / جدول|",
+      "gate|/ɡeɪt/|n.|بوابة|",
+      "classmate|/ˈklæsmeɪt/|n.|زميل صف|",
+      "coat|/koʊt/|n.|معطف|",
+      "roof|/ruːf/|n.|سقف|",
+      "forgot|/fərˈɡɑːt/|v.|نسي (ماضي forget)|",
+      "yard|/jɑːrd/|n.|ساحة المدرسة|",
+      "towel|/ˈtaʊəl/|n.|منشفة|",
+      "shy|/ʃaɪ/|adj.|خجول|",
+      "rainbow|/ˈreɪnboʊ/|n.|قوس قزح|",
+      "playground|/ˈpleɪɡraʊnd/|n.|ملعب أطفال|",
+      "share|/ʃer/|v.|يتشارك|",
+      "drop|/drɑːp/|n.|قطرة|"
+    ]
+  },
+  {
+    "id": "a1-walk-with-grandfather",
+    "title": "A Walk with Grandfather",
+    "level": "A1",
+    "desc": "قصة هادئة عن كريم الذي يمشي مع جده كل جمعة في الحديقة القديمة، ويكتب في دفتره أسماء الطيور التي يراها.",
+    "poster": {
+      "gradient": [
+        "#84cc16",
+        "#15803d",
+        "#14532d"
+      ],
+      "accent": "#d9f99d",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n07\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fef08a\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fef08a\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n07)\"/><ellipse cx=\"200\" cy=\"360\" rx=\"150\" ry=\"28\" fill=\"#2563eb\" opacity=\"0.4\"/><path d=\"M92 300 V210 M92 210 C60 190 54 160 74 142 M92 210 C124 190 130 160 110 142 M92 214 C80 176 100 150 92 132\" stroke=\"#78350f\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M92 132 C70 116 52 120 44 138 M92 132 C116 114 138 120 146 138\" stroke=\"#16a34a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"236\" y=\"286\" width=\"110\" height=\"14\" rx=\"4\" fill=\"#92400e\"/><rect x=\"246\" y=\"300\" width=\"10\" height=\"34\" fill=\"#78350f\"/><rect x=\"326\" y=\"300\" width=\"10\" height=\"34\" fill=\"#78350f\"/><ellipse cx=\"290\" cy=\"170\" rx=\"22\" ry=\"14\" fill=\"#22c55e\"/><circle cx=\"310\" cy=\"162\" r=\"10\" fill=\"#22c55e\"/><path d=\"M318 162 L330 166 L318 168Z\" fill=\"#f59e0b\"/><circle cx=\"313\" cy=\"160\" r=\"2.5\" fill=\"#0f172a\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Every Friday morning, Karim walks with his grandfather in the old park near their house. The air is fresh, and the sun is soft and yellow. Grandfather uses a brown wooden stick, and he walks slowly. Karim holds his other hand. Karim likes these quiet mornings because Grandfather tells him old and beautiful stories.",
+      "\"Today we look for birds,\" says Grandfather. He gives Karim a small notebook and a pencil. \"Write the names of the birds that you see.\" Karim is excited, and he opens the notebook at once.",
+      "Under a tall palm tree, they see a small green bird. \"That is a parrot,\" says Grandfather. Karim writes the word and draws a little picture. The bird makes a loud sound and flies away. He draws green feathers and a red beak.",
+      "Then they sit on a bench near the pond. Two white ducks swim on the water with their babies. Karim counts five little ducks. Grandfather smiles and says, \"A mother duck is very patient with her children.\"",
+      "Grandfather also shows Karim the trees. He touches a rough brown trunk and says, \"This tree is older than your father.\" Karim touches it too and feels the cold bark under his hand. He says, \"It is like a very old friend.\"",
+      "After an hour, Karim is tired and hungry. Grandfather takes two dates and a small bottle of water from his bag. They eat and drink on the bench, and they listen to the birds in the trees. The dates are sweet and soft, and Karim says thank you.",
+      "On the way home, Karim reads his list: parrot, duck, sparrow, and crow. Grandfather says, \"You have a good eye, my son.\" Karim holds his hand and says, \"Next Friday, I will bring a bigger notebook.\""
+    ],
+    "arParas": [
+      "كل صباح جمعة يمشي كريم مع جده في الحديقة القديمة قرب بيتهم. الهواء منعش، والشمس ناعمة وصفراء. يستعمل الجد عصا خشبية بنية، ويمشي ببطء. ويمسك كريم يده الأخرى. يحب كريم هذه الصباحات الهادئة لأن جده يحكي له قصصاً قديمة وجميلة.",
+      "يقول الجد: «اليوم نبحث عن الطيور». يعطي كريم دفتراً صغيراً وقلم رصاص. «اكتب أسماء الطيور التي تراها». كريم متحمس، ويفتح الدفتر فوراً.",
+      "تحت نخلة طويلة يريان طائراً أخضر صغيراً. يقول الجد: «هذا ببغاء». يكتب كريم الكلمة ويرسم صورة صغيرة. يصدر الطائر صوتاً عالياً ويطير بعيداً. يرسم ريشاً أخضر ومنقاراً أحمر.",
+      "ثم يجلسان على مقعد قرب البركة. تسبح بطتان بيضاوان على الماء مع صغارهما. يعدّ كريم خمسة بط صغار. يبتسم الجد ويقول: «الأم البطة صبورة جداً مع أولادها».",
+      "ويُري الجد كريماً الأشجار أيضاً. يلمس جذعاً بنياً خشناً ويقول: «هذه الشجرة أكبر من أبيك». يلمسها كريم أيضاً ويشعر بالقشرة الباردة تحت يده. ويقول: «إنها كصديق قديم جداً».",
+      "بعد ساعة يشعر كريم بالتعب والجوع. يخرج الجد تمرتين وزجاجة ماء صغيرة من حقيبته. يأكلان ويشربان على المقعد، ويستمعان إلى الطيور في الأشجار. التمر حلو وطري، ويقول كريم شكراً.",
+      "في طريق العودة يقرأ كريم قائمته: ببغاء، بطة، عصفور، وغراب. يقول الجد: «عينك جيدة يا بني». يمسك كريم يده ويقول: «الجمعة القادمة سأحضر دفتراً أكبر»."
+    ],
+    "dict": [
+      "park|/pɑːrk/|n.|حديقة عامة|",
+      "stick|/stɪk/|n.|عصا|",
+      "slowly|/ˈsloʊli/|adv.|ببطء|",
+      "notebook|/ˈnoʊtbʊk/|n.|دفتر|",
+      "pencil|/ˈpensl/|n.|قلم رصاص|",
+      "parrot|/ˈpærət/|n.|ببغاء|",
+      "bench|/bentʃ/|n.|مقعد طويل|",
+      "pond|/pɑːnd/|n.|بركة|",
+      "duck|/dʌk/|n.|بطة|",
+      "patient|/ˈpeɪʃnt/|adj.|صبور|",
+      "trunk|/trʌŋk/|n.|جذع الشجرة|",
+      "bark|/bɑːrk/|n.|قشرة الشجرة|",
+      "tired|/ˈtaɪərd/|adj.|متعب|",
+      "hungry|/ˈhʌŋɡri/|adj.|جائع|",
+      "sparrow|/ˈspæroʊ/|n.|عصفور|",
+      "crow|/kroʊ/|n.|غراب|"
+    ]
+  },
+  {
+    "id": "a1-sparrow-at-the-window",
+    "title": "The Little Sparrow at the Window",
+    "level": "A1",
+    "desc": "قصة عن بلال الذي يجد عصفوراً صغيراً مجروح الجناح عند نافذته، فيعتني به ثلاثة أيام ثم يطلقه في الحديقة.",
+    "poster": {
+      "gradient": [
+        "#f59e0b",
+        "#78350f",
+        "#292524"
+      ],
+      "accent": "#fde68a",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n08\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fde68a\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fde68a\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n08)\"/><rect x=\"110\" y=\"270\" width=\"180\" height=\"90\" rx=\"10\" fill=\"#b45309\"/><path d=\"M110 290 H290\" stroke=\"#fcd34d\" stroke-width=\"4\" opacity=\"0.6\"/><ellipse cx=\"200\" cy=\"262\" rx=\"46\" ry=\"34\" fill=\"#a16207\"/><circle cx=\"238\" cy=\"246\" r=\"20\" fill=\"#a16207\"/><path d=\"M254 246 L272 252 L254 256Z\" fill=\"#f59e0b\"/><circle cx=\"243\" cy=\"243\" r=\"3.5\" fill=\"#0f172a\"/><path d=\"M170 262 Q190 232 218 256\" fill=\"#854d0e\" stroke=\"#451a03\" stroke-width=\"3\"/><path d=\"M174 296 q12 -10 24 0 M214 300 q12 -10 24 0 M246 292 q12 -10 24 0\" stroke=\"#fde68a\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"90\" cy=\"120\" r=\"30\" fill=\"#fef3c7\" opacity=\"0.9\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "One cold morning, Bilal hears a small sound at his window. He looks outside and sees a little sparrow on the stone. The bird cannot fly, and one of its wings looks hurt. It makes a weak sound. Bilal is worried, because the weather is very cold and the little bird is alone.",
+      "Bilal runs to his mother. \"Mama, a bird is hurt! Can we help it?\" His mother puts on her coat and comes with him. She says, \"Be gentle, my son. A hurt bird is afraid.\"",
+      "Bilal takes the sparrow carefully in his hands and puts it in a small box. The box has soft cloth and some dry leaves. The bird looks at him with its small black eyes and does not move. He puts the box in a warm corner of his room.",
+      "Bilal puts a little water and some seeds in the box. He asks, \"Will it eat?\" His mother says, \"Wait and be quiet.\" After a few minutes, the sparrow eats a few seeds and drinks some water.",
+      "For three days, Bilal takes care of the bird. Every morning, he changes the water and gives it fresh seeds. He tells his friends at school about his little guest, and they ask many questions. Every afternoon, he sits near the box and tells the bird a quiet story.",
+      "On the fourth day, the sparrow stands up and moves its wing. It jumps around the box and makes a happy sound. Bilal's mother says, \"I think it is ready to go home to the sky.\"",
+      "They go to the garden together. Bilal opens the box, and the sparrow flies up to the tree. Bilal smiles with wet eyes and says, \"Goodbye, little friend. Be safe.\" The sparrow sings a short song."
+    ],
+    "arParas": [
+      "في صباح بارد يسمع بلال صوتاً صغيراً عند نافذته. ينظر إلى الخارج ويرى عصفوراً صغيراً على الحجر. لا يستطيع الطائر الطيران، ويبدو أن أحد جناحيه مجروح. يصدر صوتاً ضعيفاً. بلال قلق، لأن الجو بارد جداً والطائر الصغير وحيد.",
+      "يركض بلال إلى أمه. «ماما، هناك طائر مجروح! هل نستطيع مساعدته؟» ترتدي أمه معطفها وتأتي معه. تقول: «كن لطيفاً يا بني. الطائر المجروح خائف».",
+      "يأخذ بلال العصفور بحذر بين يديه ويضعه في صندوق صغير. في الصندوق قماش ناعم وبعض الأوراق الجافة. ينظر الطائر إليه بعينيه السوداوين الصغيرتين ولا يتحرك. ويضع الصندوق في ركن دافئ من غرفته.",
+      "يضع بلال قليلاً من الماء وبعض البذور في الصندوق. يسأل: «هل سيأكل؟» تقول أمه: «انتظر واهدأ». وبعد بضع دقائق يأكل العصفور بعض البذور ويشرب قليلاً من الماء.",
+      "ثلاثة أيام يعتني بلال بالطائر. كل صباح يغيّر الماء ويعطيه بذوراً طازجة. ويحكي لأصدقائه في المدرسة عن ضيفه الصغير، فيسألونه أسئلة كثيرة. وكل عصر يجلس قرب الصندوق ويحكي للطائر قصة هادئة.",
+      "في اليوم الرابع يقف العصفور ويحرك جناحه. يقفز حول الصندوق ويصدر صوتاً سعيداً. تقول أم بلال: «أظنه جاهزاً للعودة إلى بيته في السماء».",
+      "يذهبان إلى الحديقة معاً. يفتح بلال الصندوق، فيطير العصفور إلى الشجرة. يبتسم بلال وعيناه مبللتان ويقول: «وداعاً يا صديقي الصغير. كن بأمان». ويغني العصفور أغنية قصيرة."
+    ],
+    "dict": [
+      "sparrow|/ˈspæroʊ/|n.|عصفور|",
+      "window|/ˈwɪndoʊ/|n.|نافذة|",
+      "wing|/wɪŋ/|n.|جناح|",
+      "hurt|/hɜːrt/|adj.|مجروح|",
+      "fly|/flaɪ/|v.|يطير|",
+      "gentle|/ˈdʒentl/|adj.|لطيف / رقيق|",
+      "afraid|/əˈfreɪd/|adj.|خائف|",
+      "carefully|/ˈkerfəli/|adv.|بحذر|",
+      "box|/bɑːks/|n.|صندوق|",
+      "cloth|/klɔːθ/|n.|قماش|",
+      "seed|/siːd/|n.|بذرة|",
+      "guest|/ɡest/|n.|ضيف|",
+      "jump|/dʒʌmp/|v.|يقفز|",
+      "garden|/ˈɡɑːrdn/|n.|حديقة|",
+      "safe|/seɪf/|adj.|آمن|"
+    ]
+  },
+  {
+    "id": "a1-a-day-at-the-zoo",
+    "title": "A Day at the Zoo",
+    "level": "A1",
+    "desc": "قصة عن رحلة الصف الثالث إلى حديقة الحيوان مع معلمهم الأستاذ حمزة، حيث يرون الزرافات والقرود والجمال ويتعلمون المحافظة على النظافة.",
+    "poster": {
+      "gradient": [
+        "#facc15",
+        "#16a34a",
+        "#14532d"
+      ],
+      "accent": "#fef9c3",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n09\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fde047\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fde047\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n09)\"/><path d=\"M170 380 V250 L196 250 V380 M206 380 V256 L232 256 V380\" stroke=\"#d97706\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M174 258 C168 200 176 160 186 120 L214 120 C206 164 208 204 222 262Z\" fill=\"#fbbf24\"/><ellipse cx=\"200\" cy=\"102\" rx=\"32\" ry=\"22\" fill=\"#fbbf24\"/><path d=\"M180 84 L176 66 M214 84 L218 66\" stroke=\"#92400e\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"212\" cy=\"98\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"188\" cy=\"168\" r=\"9\" fill=\"#b45309\"/><circle cx=\"198\" cy=\"208\" r=\"10\" fill=\"#b45309\"/><circle cx=\"184\" cy=\"236\" r=\"9\" fill=\"#b45309\"/><circle cx=\"216\" cy=\"150\" r=\"7\" fill=\"#b45309\"/><path d=\"M60 400 l8-24 l8 24 M300 400 l8-28 l8 28 M336 400 l8-20 l8 20\" stroke=\"#22c55e\" stroke-width=\"5\" fill=\"none\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Today is a special day for Class Three. The teacher, Mr. Hamza, says, \"We are going to the zoo!\" The children shout with joy. They take their bags and sit on the big yellow bus. Some boys sing a happy song on the way. The teacher counts the children twice to be sure that nobody is missing.",
+      "At the zoo gate, Mr. Hamza gives each child a paper with pictures of animals. \"Find these animals and put a mark next to each one,\" he says. The children run to the first path with big smiles.",
+      "First, they see two tall giraffes eating leaves from a high tree. Yasir looks up and says, \"Their necks are very long!\" Sami laughs and says, \"They can see the whole zoo from up there.\" Mr. Hamza takes a picture of them under the tall tree.",
+      "Next, they visit the monkeys. A small monkey climbs a rope and takes a banana from its friend. The children laugh loudly. Mr. Hamza says, \"Please do not give food to the animals. They have their own food.\"",
+      "Then they walk to the camels. A big brown camel looks at the children with calm eyes. Adam says, \"My grandfather has a camel like this one.\" The camel moves its mouth slowly, and the boys laugh again.",
+      "At noon, they eat lunch under a big tree. They share bread, cheese, and fruit. Mr. Hamza reminds them to put the empty bags in the trash can. The zoo stays clean, and the children feel proud.",
+      "On the bus home, everyone is tired but happy. Yasir looks at his paper and says, \"We saw all the animals!\" Mr. Hamza says, \"Tomorrow, please write three sentences about your favorite animal.\" Some children fall asleep on the seat before the bus reaches the school."
+    ],
+    "arParas": [
+      "اليوم يوم خاص للصف الثالث. يقول المعلم الأستاذ حمزة: «سنذهب إلى حديقة الحيوان!» يصيح الأطفال فرحاً. يأخذون حقائبهم ويجلسون في الحافلة الصفراء الكبيرة. ويغني بعض الأولاد أغنية سعيدة في الطريق. ويعدّ المعلم الأطفال مرتين ليتأكد أن لا أحد ناقص.",
+      "عند بوابة الحديقة يعطي الأستاذ حمزة كل طفل ورقة فيها صور حيوانات. يقول: «ابحثوا عن هذه الحيوانات وضعوا علامة بجانب كل واحد». يركض الأطفال إلى الطريق الأول بابتسامات كبيرة.",
+      "أولاً يرون زرافتين طويلتين تأكلان أوراقاً من شجرة عالية. ينظر ياسر إلى الأعلى ويقول: «رقبتاهما طويلتان جداً!» يضحك سامي ويقول: «تستطيعان رؤية الحديقة كلها من هناك». ويلتقط الأستاذ حمزة صورة لهم تحت الشجرة العالية.",
+      "بعد ذلك يزورون القرود. يتسلق قرد صغير حبلاً ويأخذ موزة من صديقه. يضحك الأطفال بصوت عالٍ. يقول الأستاذ حمزة: «من فضلكم لا تعطوا الطعام للحيوانات. لها طعامها الخاص».",
+      "ثم يمشون إلى الجمال. ينظر جمل بني كبير إلى الأطفال بعينين هادئتين. يقول آدم: «جدي عنده جمل مثل هذا». يحرك الجمل فمه ببطء، فيضحك الأولاد مرة أخرى.",
+      "عند الظهر يتناولون الغداء تحت شجرة كبيرة. يتشاركون الخبز والجبن والفاكهة. يذكّرهم الأستاذ حمزة بوضع الأكياس الفارغة في سلة القمامة. تبقى الحديقة نظيفة، ويشعر الأطفال بالفخر.",
+      "في الحافلة عائدين يكون الجميع متعبين لكن سعداء. ينظر ياسر إلى ورقته ويقول: «رأينا كل الحيوانات!» يقول الأستاذ حمزة: «غداً من فضلكم اكتبوا ثلاث جمل عن حيوانكم المفضل». وينام بعض الأطفال على المقعد قبل أن تصل الحافلة إلى المدرسة."
+    ],
+    "dict": [
+      "zoo|/zuː/|n.|حديقة حيوان|",
+      "special|/ˈspeʃl/|adj.|خاص|",
+      "bus|/bʌs/|n.|حافلة|",
+      "mark|/mɑːrk/|n.|علامة|",
+      "giraffe|/dʒəˈræf/|n.|زرافة|",
+      "neck|/nek/|n.|رقبة|",
+      "monkey|/ˈmʌŋki/|n.|قرد|",
+      "rope|/roʊp/|n.|حبل|",
+      "banana|/bəˈnænə/|n.|موز|",
+      "camel|/ˈkæml/|n.|جمل|",
+      "calm|/kɑːm/|adj.|هادئ|",
+      "lunch|/lʌntʃ/|n.|غداء|",
+      "trash can|/ˈtræʃ kæn/|n.|سلة قمامة|",
+      "clean|/kliːn/|adj.|نظيف|",
+      "proud|/praʊd/|adj.|فخور|"
+    ]
+  },
+  {
+    "id": "a1-the-thirsty-plant",
+    "title": "The Thirsty Plant",
+    "level": "A1",
+    "desc": "قصة عن لينا التي تنسى سقي نبتتها الصغيرة أسبوع الامتحانات، فتتعلم أن الخطأ فرصة لتجربة جديدة، وأن الاعتناء يحتاج إلى انتظام.",
+    "poster": {
+      "gradient": [
+        "#34d399",
+        "#0f766e",
+        "#134e4a"
+      ],
+      "accent": "#a7f3d0",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n10\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#6ee7b7\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#6ee7b7\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n10)\"/><path d=\"M150 340 L160 410 H240 L250 340Z\" fill=\"#c2410c\"/><rect x=\"144\" y=\"326\" width=\"112\" height=\"20\" rx=\"6\" fill=\"#ea580c\"/><path d=\"M200 326 C200 280 198 240 200 200\" stroke=\"#15803d\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M200 250 C160 240 140 210 150 184 C182 190 200 216 200 250Z\" fill=\"#22c55e\"/><path d=\"M200 220 C240 214 264 188 252 160 C222 164 200 188 200 220Z\" fill=\"#4ade80\"/><path d=\"M200 200 C190 170 200 140 214 126 C224 156 216 184 200 200Z\" fill=\"#16a34a\"/><path d=\"M300 170 C316 200 316 220 300 224 C284 220 284 200 300 170Z\" fill=\"#38bdf8\"/><rect x=\"60\" y=\"90\" width=\"90\" height=\"110\" rx=\"6\" fill=\"none\" stroke=\"#a7f3d0\" stroke-width=\"5\"/><path d=\"M105 90 V200 M60 145 H150\" stroke=\"#a7f3d0\" stroke-width=\"4\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Lina has a small green plant on her desk. Her father gave it to her last month. It has four bright leaves, and Lina loves it. She says good morning to it every day before she opens her books. She puts it near the window so that it can see the garden.",
+      "Her father told her, \"A plant needs water, light, and love. Please give it a little water every two days.\" Lina wrote this rule on a card and put the card near the window. She was very careful at first.",
+      "But this week, Lina has an exam, and she studies late every evening. She forgets the plant. On Thursday morning, she looks at it and feels a pain in her heart. She is very sorry. Her mother says, \"Take a short rest, Lina.\" Lina says, \"I must study.\"",
+      "The leaves are yellow and soft. The plant bends to one side as if it is tired. \"Oh no! My poor plant is thirsty,\" says Lina. She runs to the kitchen and fills a cup with water.",
+      "She pours the water slowly into the soil and waits. The soil drinks the water quickly, like a thirsty child. Lina moves the plant near the window to get more light from the sun. After a few minutes, the soil becomes dark and wet.",
+      "In the evening, she tells her father the story. He is not angry. He says, \"Everyone forgets sometimes, Lina. The important thing is to learn and try again.\" He gives her a small blue bottle for the plant.",
+      "Two days later, a new green leaf appears at the top of the plant. Lina smiles and touches it gently. She writes a new line on her card: \"Look at the plant every morning.\""
+    ],
+    "arParas": [
+      "عند لينا نبتة خضراء صغيرة على مكتبها. أعطاها إياها أبوها الشهر الماضي. لها أربع أوراق زاهية، وتحبها لينا. تقول لها صباح الخير كل يوم قبل أن تفتح كتبها. وضعتها قرب النافذة لتستطيع أن ترى الحديقة.",
+      "قال لها أبوها: «النبتة تحتاج إلى ماء وضوء وحب. من فضلك أعطيها قليلاً من الماء كل يومين». كتبت لينا هذه القاعدة على بطاقة ووضعت البطاقة قرب النافذة. كانت حريصة جداً في البداية.",
+      "لكن في هذا الأسبوع عند لينا امتحان، وهي تذاكر متأخرة كل مساء. تنسى النبتة. صباح الخميس تنظر إليها وتشعر بألم في قلبها. إنها آسفة جداً. تقول أمها: «خذي استراحة قصيرة يا لينا». تقول لينا: «يجب أن أذاكر».",
+      "الأوراق صفراء وطرية. والنبتة تنحني إلى جانب واحد كأنها متعبة. تقول لينا: «يا إلهي! نبتتي المسكينة عطشانة». تركض إلى المطبخ وتملأ كوباً بالماء.",
+      "تسكب الماء ببطء في التربة وتنتظر. تشرب التربة الماء بسرعة، كطفل عطشان. تنقل لينا النبتة قرب النافذة لتحصل على مزيد من ضوء الشمس. وبعد دقائق قليلة تصبح التربة داكنة ورطبة.",
+      "في المساء تحكي القصة لأبيها. لا يغضب. يقول: «الجميع ينسون أحياناً يا لينا. المهم أن نتعلم ونحاول من جديد». ويعطيها زجاجة زرقاء صغيرة للنبتة.",
+      "بعد يومين تظهر ورقة خضراء جديدة في أعلى النبتة. تبتسم لينا وتلمسها بلطف. وتكتب سطراً جديداً على بطاقتها: «انظري إلى النبتة كل صباح»."
+    ],
+    "dict": [
+      "plant|/plænt/|n.|نبتة|",
+      "desk|/desk/|n.|مكتب|",
+      "leaf|/liːf/|n.|ورقة شجر|",
+      "bright|/braɪt/|adj.|زاهٍ / ساطع|",
+      "rule|/ruːl/|n.|قاعدة|",
+      "card|/kɑːrd/|n.|بطاقة|",
+      "exam|/ɪɡˈzæm/|n.|امتحان|",
+      "forget|/fərˈɡet/|v.|ينسى|",
+      "yellow|/ˈjeloʊ/|adj.|أصفر|",
+      "bend|/bend/|v.|ينحني|",
+      "thirsty|/ˈθɜːrsti/|adj.|عطشان|",
+      "pour|/pɔːr/|v.|يسكب|",
+      "soil|/sɔɪl/|n.|تربة|",
+      "gently|/ˈdʒentli/|adv.|بلطف|",
+      "important|/ɪmˈpɔːrtnt/|adj.|مهم|"
+    ]
+  },
+  {
+    "id": "a1-tea-for-tired-baba",
+    "title": "Tea for Tired Baba",
+    "level": "A1",
+    "desc": "قصة دافئة عن سارة التي ترى أباها متعباً بعد العمل، فتصنع له كوب شاي بالنعناع بنفسها، وتتعلم أن العمل اللطيف الصغير يصنع فرقاً كبيراً.",
+    "poster": {
+      "gradient": [
+        "#f59e0b",
+        "#b45309",
+        "#431407"
+      ],
+      "accent": "#fde68a",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n11\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fcd34d\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fcd34d\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n11)\"/><path d=\"M130 230 H270 V300 Q270 340 230 340 H170 Q130 340 130 300Z\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"6\"/><path d=\"M270 244 Q312 244 312 278 Q312 312 270 312\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"9\"/><path d=\"M142 250 H258 V296 Q258 326 228 326 H172 Q142 326 142 296Z\" fill=\"#b45309\" opacity=\"0.85\"/><path d=\"M180 200 C170 178 196 170 186 146 M214 202 C204 180 230 172 220 148 M248 200 C238 178 264 170 254 146\" stroke=\"#fef3c7\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.85\"/><path d=\"M150 346 H250\" stroke=\"#92400e\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M86 160 C70 150 70 128 90 124 C100 140 100 150 86 160Z\" fill=\"#4ade80\"/><path d=\"M322 172 C306 162 306 140 326 136 C336 152 336 162 322 172Z\" fill=\"#22c55e\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It is Thursday evening, and Baba comes home late from work. He sits on the sofa and closes his eyes for a moment. His shoulders are low, and his face looks tired. Sara watches him quietly from the kitchen door.",
+      "\"Baba is very tired today,\" Sara thinks. \"I want to do something kind for him.\" She remembers that her father loves hot tea with a little sugar and a few mint leaves. Her mother is busy with the baby, so Sara decides to make the tea alone.",
+      "First, she fills the small kettle with water and puts it on the stove. Her mother has taught her to be careful with hot things, so she stands far from the steam and waits quietly. After a few minutes, the water starts to sing.",
+      "Sara puts one spoon of tea leaves into the teapot. She pours in the hot water slowly and adds two mint leaves from the small pot on the window. The kitchen smells fresh and sweet. Then she puts the teapot and one glass on a small tray.",
+      "She walks very slowly to the living room, with the tray in both hands. \"Baba, I made tea for you,\" she says softly. Her father opens his eyes and looks at the tray with surprise. He sits up and smiles for the first time that evening.",
+      "He drinks a little and says, \"This is the best tea in the world, my daughter. Thank you.\" Sara feels warm inside, even warmer than the glass. She sits next to him, and he puts his arm around her shoulder.",
+      "They drink the tea together and talk about the day. Baba tells her a funny story about a donkey at the market. Sara laughs, and the tired look leaves her father's face. She learns that a small kind act can make a big difference in a family."
+    ],
+    "arParas": [
+      "إنه مساء الخميس، ويعود بابا متأخراً من العمل. يجلس على الأريكة ويغمض عينيه لحظة. كتفاه منخفضتان، ووجهه يبدو متعباً. تراقبه سارة بهدوء من باب المطبخ.",
+      "تفكر سارة: «بابا متعب جداً اليوم. أريد أن أفعل شيئاً لطيفاً له». تتذكر أن أباها يحب الشاي الساخن بقليل من السكر وبضع أوراق نعناع. أمها مشغولة بالطفل الصغير، فتقرر سارة أن تصنع الشاي وحدها.",
+      "أولاً تملأ الغلاية الصغيرة بالماء وتضعها على الموقد. علّمتها أمها أن تكون حذرة مع الأشياء الساخنة، فتقف بعيداً عن البخار وتنتظر بهدوء. وبعد دقائق يبدأ الماء بالغناء.",
+      "تضع سارة ملعقة واحدة من أوراق الشاي في الإبريق. تسكب الماء الساخن ببطء وتضيف ورقتي نعناع من الإصيص الصغير على النافذة. تفوح من المطبخ رائحة منعشة وحلوة. ثم تضع الإبريق وكأساً واحدة على صينية صغيرة.",
+      "تمشي ببطء شديد إلى غرفة الجلوس والصينية بين يديها. تقول بلطف: «بابا، صنعت لك شاياً». يفتح أبوها عينيه وينظر إلى الصينية بدهشة. يعتدل في جلسته ويبتسم للمرة الأولى في ذلك المساء.",
+      "يشرب قليلاً ويقول: «هذا أطيب شاي في العالم يا ابنتي. شكراً لك». تشعر سارة بالدفء في داخلها، أدفأ من الكأس نفسها. تجلس بجانبه، ويضع ذراعه حول كتفها.",
+      "يشربان الشاي معاً ويتحدثان عن اليوم. يحكي لها بابا قصة مضحكة عن حمار في السوق. تضحك سارة، ويزول التعب عن وجه أبيها. وتتعلم أن عملاً لطيفاً صغيراً يستطيع أن يصنع فرقاً كبيراً في الأسرة."
+    ],
+    "dict": [
+      "tired|/ˈtaɪərd/|adj.|متعب|",
+      "sofa|/ˈsoʊfə/|n.|أريكة|",
+      "shoulder|/ˈʃoʊldər/|n.|كتف|",
+      "mint|/mɪnt/|n.|نعناع|",
+      "kettle|/ˈketl/|n.|غلاية|",
+      "stove|/stoʊv/|n.|موقد|",
+      "careful|/ˈkerfl/|adj.|حذر|",
+      "steam|/stiːm/|n.|بخار|",
+      "teapot|/ˈtiːpɑːt/|n.|إبريق شاي|",
+      "pour|/pɔːr/|v.|يسكب|",
+      "tray|/treɪ/|n.|صينية|",
+      "surprise|/sərˈpraɪz/|n.|دهشة / مفاجأة|",
+      "kind|/kaɪnd/|adj.|لطيف|",
+      "funny|/ˈfʌni/|adj.|مضحك|",
+      "difference|/ˈdɪfrəns/|n.|فرق|"
+    ]
+  },
+  {
+    "id": "a1-alis-loose-tooth",
+    "title": "Ali's Loose Tooth",
+    "level": "A1",
+    "desc": "قصة طريفة عن علي الذي يهتز أحد أسنانه الأمامية، فيخاف قليلاً ثم يتعلم من أمه ومعلمته أن سن اللبن يسقط ليخرج سن جديد.",
+    "poster": {
+      "gradient": [
+        "#38bdf8",
+        "#0369a1",
+        "#0c4a6e"
+      ],
+      "accent": "#e0f2fe",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n12\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#bae6fd\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#bae6fd\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n12)\"/><path d=\"M120 150 C120 110 170 100 200 124 C230 100 280 110 280 150 C280 210 262 270 240 330 C232 350 214 350 208 322 C204 300 196 300 192 322 C186 350 168 350 160 330 C138 270 120 210 120 150Z\" fill=\"#fff\" stroke=\"#bae6fd\" stroke-width=\"6\"/><path d=\"M200 126 V210\" stroke=\"#e0f2fe\" stroke-width=\"4\"/><path d=\"M140 160 Q150 150 162 156\" stroke=\"#e0f2fe\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"318\" cy=\"130\" r=\"22\" fill=\"#fde047\"/><circle cx=\"318\" cy=\"130\" r=\"14\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/><rect x=\"60\" y=\"360\" width=\"90\" height=\"40\" rx=\"8\" fill=\"#7c3aed\"/><path d=\"M60 372 H150\" stroke=\"#c4b5fd\" stroke-width=\"4\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Ali is six years old, and he has a small problem. One of his front teeth is loose. When he eats bread, the tooth moves, and when he touches it with his tongue, it feels strange. He does not like it very much.",
+      "At breakfast, Ali tells his mother, \"My tooth is moving, Mama. Is it sick?\" His mother smiles and says, \"No, my son. It is a baby tooth, and it is time for a new tooth to come. This is normal for children.\"",
+      "\"Will it hurt?\" Ali asks with big eyes. His mother says, \"Only a little, and only for a moment. Do not pull it with your fingers. Let it fall by itself when it is ready.\" Ali nods, but he still looks worried.",
+      "At school, his friend Walid says, \"My tooth fell out last week. I put it under my pillow, and in the morning I found a small coin.\" Ali is not sure about this story, but he laughs, and he feels a little better.",
+      "At lunch, Ali bites a piece of apple, and suddenly the tooth comes out. He holds it in his hand and looks at it. It is small and white. There is a tiny space in his mouth, and his tongue goes there again and again.",
+      "He runs to the teacher. \"Look, Miss! My tooth!\" The teacher gives him a small cup of water and a clean tissue. \"Well done, Ali,\" she says. \"Now you are a big boy. Put the tooth in a small box and show your mother.\"",
+      "At home, Ali's mother hugs him and says, \"A new tooth will come in a few months. Brush your teeth every morning and every night, and it will be strong.\" Ali smiles with the new space in his mouth and goes to brush his teeth."
+    ],
+    "arParas": [
+      "علي عمره ست سنوات، وعنده مشكلة صغيرة. أحد أسنانه الأمامية مرتخٍ. عندما يأكل الخبز يتحرك السن، وعندما يلمسه بلسانه يشعر بشيء غريب. لا يحب ذلك كثيراً.",
+      "عند الفطور يقول علي لأمه: «سني يتحرك يا ماما. هل هو مريض؟» تبتسم أمه وتقول: «لا يا بني. إنه سن لبني، وقد حان وقت مجيء سن جديد. هذا طبيعي للأطفال».",
+      "يسأل علي بعينين واسعتين: «هل سيؤلمني؟» تقول أمه: «قليلاً فقط، ولحظة فقط. لا تسحبه بأصابعك. دعه يسقط وحده عندما يكون جاهزاً». يومئ علي، لكنه ما يزال قلقاً.",
+      "في المدرسة يقول صديقه وليد: «سقط سني الأسبوع الماضي. وضعته تحت وسادتي، وفي الصباح وجدت قطعة نقود صغيرة». علي غير متأكد من هذه القصة، لكنه يضحك ويشعر بتحسن قليل.",
+      "عند الغداء يعضّ علي قطعة تفاح، وفجأة يخرج السن. يمسكه بيده وينظر إليه. إنه صغير وأبيض. هناك فراغ صغير في فمه، ويذهب لسانه إليه مراراً وتكراراً.",
+      "يركض إلى المعلمة: «انظري يا آنسة! سني!» تعطيه المعلمة كأس ماء صغيرة ومنديلاً نظيفاً. تقول: «أحسنت يا علي. الآن أنت ولد كبير. ضع السن في علبة صغيرة وأره لأمك».",
+      "في البيت تعانق أم علي ابنها وتقول: «سيأتي سن جديد بعد أشهر. نظّف أسنانك كل صباح وكل مساء، وسيكون قوياً». يبتسم علي بفراغه الجديد في فمه ويذهب لينظف أسنانه."
+    ],
+    "dict": [
+      "loose|/luːs/|adj.|مرتخٍ|",
+      "tooth|/tuːθ/|n.|سن|",
+      "tongue|/tʌŋ/|n.|لسان|",
+      "strange|/streɪndʒ/|adj.|غريب|",
+      "baby tooth|/ˈbeɪbi tuːθ/|n.|سن لبني|",
+      "normal|/ˈnɔːrml/|adj.|طبيعي|",
+      "hurt|/hɜːrt/|v.|يؤلم|",
+      "worried|/ˈwɜːrid/|adj.|قلق|",
+      "pillow|/ˈpɪloʊ/|n.|وسادة|",
+      "coin|/kɔɪn/|n.|قطعة نقود|",
+      "bite|/baɪt/|v.|يعضّ|",
+      "space|/speɪs/|n.|فراغ|",
+      "tissue|/ˈtɪʃuː/|n.|منديل ورقي|",
+      "brush|/brʌʃ/|v.|ينظّف بالفرشاة|",
+      "strong|/strɔːŋ/|adj.|قوي|"
+    ]
+  },
+  {
+    "id": "a1-the-muddy-football",
+    "title": "The Muddy Football",
+    "level": "A1",
+    "desc": "قصة مرحة عن حامد وصديقه خالد يلعبان كرة القدم بعد ليلة ممطرة فيتسخان بالطين، ثم يساعدان في التنظيف ويتعلمان تحمّل المسؤولية.",
+    "poster": {
+      "gradient": [
+        "#65a30d",
+        "#78350f",
+        "#1c1917"
+      ],
+      "accent": "#d9f99d",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n13\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#bef264\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#bef264\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n13)\"/><path d=\"M0 330 Q100 308 200 330 T400 318 V460 H0Z\" fill=\"#78350f\"/><path d=\"M0 372 Q120 352 240 374 T400 362 V460 H0Z\" fill=\"#92400e\"/><circle cx=\"200\" cy=\"262\" r=\"56\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"5\"/><path d=\"M200 232 L226 252 L216 284 H184 L174 252Z\" fill=\"#1e293b\"/><circle cx=\"170\" cy=\"300\" r=\"12\" fill=\"#92400e\"/><circle cx=\"238\" cy=\"290\" r=\"16\" fill=\"#92400e\"/><circle cx=\"214\" cy=\"232\" r=\"8\" fill=\"#92400e\"/><path d=\"M90 200 q10 -30 20 0 M290 190 q10 -30 20 0\" stroke=\"#f8fafc\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M60 100 l-8 20 M110 70 l-8 20 M300 80 l-8 20 M350 110 l-8 20\" stroke=\"#bae6fd\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It rains all night, and in the morning the street near Hamid's house is full of mud. The sun comes out, and the sky is blue again. Hamid looks at the field next to the street and sees a small lake. He wants to play there.",
+      "His friend Khaled comes with a football under his arm. \"Let us play!\" he says. Hamid's mother is washing clothes in the kitchen. \"Be careful, children,\" she says. \"The ground is wet, and your shoes are clean.\"",
+      "The two boys run to the field and start to play. The ball is heavy and wet, and it does not go far. Hamid laughs when his foot slips in the mud. He falls on his back, and Khaled falls on top of him.",
+      "Soon their shoes are brown, and their clothes are brown too. There is mud on their hands, on their knees, and even on their faces. They look at each other and laugh until their stomachs hurt.",
+      "When Hamid comes home, his mother stands at the door. She looks at his shoes and his shirt, and she does not smile. \"Hamid,\" she says calmly, \"football is good, but mud in the house is not good.\"",
+      "Hamid feels a little ashamed. \"I am sorry, Mama,\" he says. \"I will clean everything.\" He takes off his shoes outside and brings a bucket of water. Khaled helps him wash the shoes with a brush, and they put them in the sun.",
+      "In the evening, the shoes are clean again, and the boys are clean too. Hamid's mother gives them warm bread with cheese. \"Play as much as you like,\" she says, \"but clean everything after the game.\" The boys nod and eat happily."
+    ],
+    "arParas": [
+      "تمطر طوال الليل، وفي الصباح يمتلئ الشارع قرب بيت حامد بالطين. تخرج الشمس، وتعود السماء زرقاء. ينظر حامد إلى الملعب المجاور للشارع ويرى بحيرة صغيرة. يريد أن يلعب هناك.",
+      "يأتي صديقه خالد وتحت ذراعه كرة قدم. يقول: «هيا نلعب!» أم حامد تغسل الثياب في المطبخ. تقول: «انتبها يا ولدين. الأرض مبللة وحذاؤكما نظيف».",
+      "يركض الولدان إلى الملعب ويبدآن اللعب. الكرة ثقيلة ومبللة ولا تذهب بعيداً. يضحك حامد عندما تنزلق قدمه في الطين. يقع على ظهره، ويقع خالد فوقه.",
+      "سريعاً يصير حذاؤهما بنياً، وملابسهما بنية أيضاً. هناك طين على أيديهما وركبتيهما وحتى على وجهيهما. ينظر كل منهما إلى الآخر ويضحكان حتى تؤلمهما بطونهما.",
+      "عندما يصل حامد إلى البيت تقف أمه عند الباب. تنظر إلى حذائه وقميصه ولا تبتسم. تقول بهدوء: «يا حامد، كرة القدم جيدة، لكن الطين في البيت ليس جيداً».",
+      "يشعر حامد ببعض الخجل. يقول: «أنا آسف يا ماما. سأنظف كل شيء». يخلع حذاءه في الخارج ويحضر دلواً من الماء. ويساعده خالد في غسل الحذاء بفرشاة، ثم يضعانه في الشمس.",
+      "في المساء يصير الحذاءان نظيفين من جديد، ويصير الولدان نظيفين أيضاً. تعطيهما أم حامد خبزاً دافئاً مع الجبن. تقول: «العبا بقدر ما تحبان، لكن نظّفا كل شيء بعد اللعب». يومئ الولدان ويأكلان بسعادة."
+    ],
+    "dict": [
+      "mud|/mʌd/|n.|طين|",
+      "field|/fiːld/|n.|ملعب / حقل|",
+      "lake|/leɪk/|n.|بحيرة|",
+      "football|/ˈfʊtbɔːl/|n.|كرة قدم|",
+      "wet|/wet/|adj.|مبلل|",
+      "slip|/slɪp/|v.|ينزلق|",
+      "fall|/fɔːl/|v.|يقع|",
+      "knee|/niː/|n.|ركبة|",
+      "stomach|/ˈstʌmək/|n.|بطن|",
+      "calmly|/ˈkɑːmli/|adv.|بهدوء|",
+      "ashamed|/əˈʃeɪmd/|adj.|يشعر بالخجل|",
+      "bucket|/ˈbʌkɪt/|n.|دلو|",
+      "brush|/brʌʃ/|n.|فرشاة|",
+      "clean|/kliːn/|adj.|نظيف|",
+      "cheese|/tʃiːz/|n.|جبن|"
+    ]
+  },
+  {
+    "id": "a1-idris-first-steps",
+    "title": "Idris Takes His First Steps",
+    "level": "A1",
+    "desc": "قصة عائلية سعيدة عن فاطمة التي تراقب أخاها الصغير إدريس وهو يحاول المشي، وتشاركه فرحة أول خطواته مع أمها وأبيها.",
+    "poster": {
+      "gradient": [
+        "#fb7185",
+        "#be185d",
+        "#4c0519"
+      ],
+      "accent": "#fecdd3",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n14\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fda4af\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fda4af\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n14)\"/><rect x=\"60\" y=\"330\" width=\"280\" height=\"14\" rx=\"7\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"200\" cy=\"170\" r=\"42\" fill=\"#fde68a\"/><circle cx=\"186\" cy=\"164\" r=\"5\" fill=\"#0f172a\"/><circle cx=\"214\" cy=\"164\" r=\"5\" fill=\"#0f172a\"/><path d=\"M186 184 Q200 198 214 184\" fill=\"none\" stroke=\"#9f1239\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"170\" y=\"212\" width=\"60\" height=\"76\" rx=\"22\" fill=\"#38bdf8\"/><path d=\"M178 288 L170 330 M222 288 L230 330\" stroke=\"#fde68a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M170 232 L116 262 M230 232 L284 262\" stroke=\"#fde68a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M92 270 q8 -22 16 0 M296 270 q8 -22 16 0\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Fatima has a little brother. His name is Idris, and he is eleven months old. He has big brown eyes and a round face. He can sit, and he can crawl, but he cannot walk yet. Every day, he tries to stand near the sofa.",
+      "This morning, Fatima sits on the carpet with Idris. She puts a red ball in front of him and says, \"Come, Idris! Take the ball!\" Idris looks at the ball and puts his hands on the sofa. He pushes up slowly with his small legs.",
+      "Mama comes from the kitchen and stands near the door. \"Look at him,\" she says quietly. \"He wants to stand today.\" Fatima holds her breath. Idris stands for a few seconds, and then he sits down again with a soft bump.",
+      "\"Do not worry, Idris,\" says Fatima. \"Try again.\" She holds out her hands and moves back one step. The little boy looks at her hands. He lets go of the sofa and moves one foot forward. Then he moves the other foot.",
+      "One step, two steps, three steps! Idris walks to Fatima's hands and falls into her arms. Fatima shouts, \"Mama, he walked! Idris walked!\" Mama runs to them with tears in her eyes and kisses the baby's head.",
+      "In the evening, Baba comes home, and Fatima tells him the news. Baba puts down his bag and sits on the carpet. \"Show me, my little man,\" he says. Idris smiles, stands up, and takes three steps again.",
+      "That night, Fatima writes in her notebook: \"Today my brother walked.\" She draws a small picture of Idris with a big smile. She is happy because she was there to see his first steps."
+    ],
+    "arParas": [
+      "عند فاطمة أخ صغير. اسمه إدريس، وعمره أحد عشر شهراً. له عينان بنيتان كبيرتان ووجه مستدير. يستطيع الجلوس والزحف، لكنه لا يستطيع المشي بعد. كل يوم يحاول الوقوف قرب الأريكة.",
+      "هذا الصباح تجلس فاطمة على السجادة مع إدريس. تضع كرة حمراء أمامه وتقول: «تعال يا إدريس! خذ الكرة!» ينظر إدريس إلى الكرة ويضع يديه على الأريكة. يدفع نفسه إلى الأعلى ببطء بساقيه الصغيرتين.",
+      "تأتي ماما من المطبخ وتقف قرب الباب. تقول بهدوء: «انظري إليه. يريد أن يقف اليوم». تحبس فاطمة أنفاسها. يقف إدريس بضع ثوان، ثم يجلس من جديد بارتطام خفيف.",
+      "تقول فاطمة: «لا تقلق يا إدريس. حاول من جديد». تمدّ يديها وتتراجع خطوة واحدة. ينظر الصغير إلى يديها. يترك الأريكة ويحرك قدماً إلى الأمام. ثم يحرك القدم الأخرى.",
+      "خطوة، خطوتان، ثلاث خطوات! يمشي إدريس إلى يدي فاطمة ويقع في حضنها. تصيح فاطمة: «ماما، لقد مشى! إدريس مشى!» تركض ماما إليهما والدموع في عينيها وتقبّل رأس الطفل.",
+      "في المساء يعود بابا إلى البيت، وتخبره فاطمة بالخبر. يضع بابا حقيبته ويجلس على السجادة. يقول: «أرني يا رجلي الصغير». يبتسم إدريس ويقف ويمشي ثلاث خطوات من جديد.",
+      "في تلك الليلة تكتب فاطمة في دفترها: «اليوم مشى أخي». وترسم صورة صغيرة لإدريس بابتسامة كبيرة. إنها سعيدة لأنها كانت هناك لترى خطواته الأولى."
+    ],
+    "dict": [
+      "brother|/ˈbrʌðər/|n.|أخ|",
+      "month|/mʌnθ/|n.|شهر|",
+      "crawl|/krɔːl/|v.|يزحف|",
+      "carpet|/ˈkɑːrpɪt/|n.|سجادة|",
+      "ball|/bɔːl/|n.|كرة|",
+      "push|/pʊʃ/|v.|يدفع|",
+      "leg|/leɡ/|n.|ساق|",
+      "breath|/breθ/|n.|نَفَس|",
+      "bump|/bʌmp/|n.|ارتطام|",
+      "step|/step/|n.|خطوة|",
+      "arm|/ɑːrm/|n.|ذراع|",
+      "tear|/tɪr/|n.|دمعة|",
+      "kiss|/kɪs/|v.|يقبّل|",
+      "news|/nuːz/|n.|خبر|",
+      "notebook|/ˈnoʊtbʊk/|n.|دفتر|"
+    ]
+  },
+  {
+    "id": "a1-walking-to-the-mosque-at-dawn",
+    "title": "Walking to the Mosque at Dawn",
+    "level": "A1",
+    "desc": "قصة هادئة عن عمّار الذي يمشي مع أبيه إلى المسجد قبل الفجر في الشتاء، ويلاحظ جمال الشارع الساكن ودفء الخبز بعد الصلاة.",
+    "poster": {
+      "gradient": [
+        "#4f46e5",
+        "#0f766e",
+        "#1e1b4b"
+      ],
+      "accent": "#c7d2fe",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n15\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#a5b4fc\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#a5b4fc\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n15)\"/><path d=\"M0 340 H400 V460 H0Z\" fill=\"#1e1b4b\" opacity=\"0.75\"/><path d=\"M110 340 V250 H290 V340\" fill=\"#e0e7ff\"/><path d=\"M130 250 C130 200 270 200 270 250Z\" fill=\"#c7d2fe\"/><path d=\"M200 200 V172\" stroke=\"#fde68a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M200 154 C188 154 180 162 180 172 C180 182 190 188 200 188 C192 184 188 178 188 172 C188 166 192 158 200 154Z\" fill=\"#fde68a\"/><rect x=\"82\" y=\"190\" width=\"22\" height=\"150\" fill=\"#e0e7ff\"/><path d=\"M82 190 L93 160 L104 190Z\" fill=\"#a5b4fc\"/><rect x=\"180\" y=\"286\" width=\"40\" height=\"54\" rx=\"20\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"90\" r=\"3\" fill=\"#fff\"/><circle cx=\"170\" cy=\"60\" r=\"2.5\" fill=\"#fff\"/><circle cx=\"320\" cy=\"90\" r=\"3\" fill=\"#fff\"/><circle cx=\"260\" cy=\"130\" r=\"2\" fill=\"#fff\"/><circle cx=\"350\" cy=\"50\" r=\"2\" fill=\"#fff\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It is a cold winter morning, and the sky is still dark. Ammar wakes up when Baba touches his shoulder gently. \"It is time for Fajr prayer, my son,\" says Baba softly. Ammar washes his face, puts on his warm coat, and walks to the door.",
+      "The street is very quiet. There are no cars, and the shops are closed. A few stars shine in the sky, and the air is cold and clean. Ammar holds his father's hand, and their steps make a small sound on the road.",
+      "On the way, they see an old man with a white cap. He is Uncle Saleh, their neighbor. \"Peace be upon you,\" says Baba. \"And upon you be peace,\" says the old man with a smile. They walk together to the mosque.",
+      "Near the mosque door, a small cat sits on the wall. It looks at Ammar with bright eyes. Ammar smiles at it but does not touch it. His father says, \"Be quiet near the mosque, my son. It is a place of peace.\"",
+      "Inside, the floor is soft and warm, and the light is gentle. Ammar stands next to his father in the line, and they pray together. He feels calm, and his heart is light. Everything is still and peaceful.",
+      "After the prayer, the sky becomes a little blue, and a golden line appears over the roofs. The birds begin to sing. Ammar says, \"Baba, the morning is beautiful.\" His father smiles and says, \"Yes, and it is a gift.\"",
+      "On the way home, Baba stops at the small bakery and buys two warm loaves of bread. Ammar carries the bag in his arms, and its warmth reaches his hands. At home, the family eats breakfast together, and Ammar feels happy."
+    ],
+    "arParas": [
+      "إنه صباح شتوي بارد، وما تزال السماء مظلمة. يستيقظ عمّار عندما يلمس بابا كتفه بلطف. يقول بابا بهدوء: «حان وقت صلاة الفجر يا بني». يغسل عمّار وجهه ويرتدي معطفه الدافئ ويمشي إلى الباب.",
+      "الشارع ساكن جداً. لا سيارات، والمحلات مغلقة. تلمع بضع نجوم في السماء، والهواء بارد ونظيف. يمسك عمّار يد أبيه، وتصدر خطواتهما صوتاً صغيراً على الطريق.",
+      "في الطريق يريان رجلاً عجوزاً بطاقية بيضاء. إنه العم صالح، جارهم. يقول بابا: «السلام عليكم». فيجيب العجوز مبتسماً: «وعليكم السلام». ويمشون معاً إلى المسجد.",
+      "قرب باب المسجد تجلس قطة صغيرة على الجدار. تنظر إلى عمّار بعينين لامعتين. يبتسم عمّار لها لكنه لا يلمسها. يقول أبوه: «كن هادئاً قرب المسجد يا بني. إنه مكان سلام».",
+      "في الداخل الأرض ناعمة ودافئة، والضوء لطيف. يقف عمّار بجانب أبيه في الصف، ويصليان معاً. يشعر بالهدوء، وقلبه خفيف. كل شيء ساكن ومطمئن.",
+      "بعد الصلاة تصبح السماء زرقاء قليلاً، ويظهر خط ذهبي فوق الأسطح. تبدأ الطيور بالغناء. يقول عمّار: «بابا، الصباح جميل». يبتسم أبوه ويقول: «نعم، وهو نعمة».",
+      "في طريق العودة يتوقف بابا عند المخبز الصغير ويشتري رغيفين دافئين. يحمل عمّار الكيس بين ذراعيه، ويصل دفؤه إلى يديه. في البيت تتناول الأسرة الفطور معاً، ويشعر عمّار بالسعادة."
+    ],
+    "dict": [
+      "Fajr|/ˈfædʒər/|n.|صلاة الفجر|",
+      "prayer|/prer/|n.|صلاة|",
+      "coat|/koʊt/|n.|معطف|",
+      "quiet|/ˈkwaɪət/|adj.|هادئ|",
+      "shop|/ʃɑːp/|n.|محل|",
+      "star|/stɑːr/|n.|نجمة|",
+      "neighbor|/ˈneɪbər/|n.|جار|",
+      "peace|/piːs/|n.|سلام|",
+      "wall|/wɔːl/|n.|جدار|",
+      "calm|/kɑːm/|adj.|هادئ / مطمئن|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي|",
+      "roof|/ruːf/|n.|سقف|",
+      "bakery|/ˈbeɪkəri/|n.|مخبز|",
+      "loaf|/loʊf/|n.|رغيف|",
+      "gift|/ɡɪft/|n.|هدية / نعمة|"
+    ]
+  },
+  {
+    "id": "a1-the-rooster-on-the-roof",
+    "title": "The Rooster on the Roof",
+    "level": "A1",
+    "desc": "قصة ريفية خفيفة عن تميم الذي ينزعج من ديك الجيران الصاخب كل فجر، ثم يفتقده يوماً ويساعده، فيكتشف أن الصوت الذي نحبه يصير أغنية.",
+    "poster": {
+      "gradient": [
+        "#f97316",
+        "#b91c1c",
+        "#431407"
+      ],
+      "accent": "#fed7aa",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n16\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fdba74\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fdba74\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n16)\"/><path d=\"M80 330 L200 250 L320 330Z\" fill=\"#92400e\"/><rect x=\"100\" y=\"330\" width=\"200\" height=\"60\" fill=\"#b45309\"/><ellipse cx=\"200\" cy=\"218\" rx=\"46\" ry=\"38\" fill=\"#dc2626\"/><circle cx=\"236\" cy=\"178\" r=\"22\" fill=\"#dc2626\"/><path d=\"M224 150 q6 -20 14 -4 q8 -18 14 2 q-8 -4 -14 6 q-8 -10 -14 -4Z\" fill=\"#ef4444\"/><path d=\"M256 180 L282 188 L256 194Z\" fill=\"#fbbf24\"/><circle cx=\"242\" cy=\"174\" r=\"4\" fill=\"#0f172a\"/><path d=\"M160 204 Q130 170 150 140 Q168 170 180 200Z\" fill=\"#15803d\"/><path d=\"M168 212 Q120 196 118 160 Q154 170 176 206Z\" fill=\"#16a34a\"/><path d=\"M190 254 V282 M214 254 V282\" stroke=\"#f59e0b\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"90\" r=\"30\" fill=\"#fde047\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Tamim lives in a small village with his grandmother. Every morning, a loud sound wakes him before the sun comes up. \"Cock-a-doodle-doo!\" It is the red rooster of the neighbor, and he sits on the roof like a king.",
+      "Tamim covers his ears with the pillow and says, \"Why does he shout so early? I want to sleep!\" His grandmother laughs and says, \"The rooster has an important job, my son. He tells the whole village that the day begins.\"",
+      "One morning, Tamim wakes up and hears nothing. The house is quiet, and the sun is already high. He looks out of the window, but the roof is empty. \"Where is the rooster?\" he asks. He feels a little worried, and this is strange for him.",
+      "He puts on his sandals and goes to the neighbor's house. The old neighbor, Mr. Daoud, is standing in the yard with a sad face. \"I cannot find him,\" he says. \"He did not come down from the roof last night.\"",
+      "Tamim walks around the house and looks behind the wall, under the tree, and near the water jar. Then he hears a very small sound. Behind a big bag of grain, the rooster is sitting with his leg caught in a piece of rope.",
+      "Tamim kneels down and speaks softly. \"Do not be afraid, my friend.\" Slowly, he opens the rope with his fingers. The rooster stands up, shakes his feathers, and looks at the boy with one bright eye. Mr. Daoud thanks Tamim and gives him two fresh eggs.",
+      "The next morning, Tamim wakes up to the loud sound again. This time, he smiles and says, \"Good morning, my noisy friend.\" His grandmother, who is making tea, laughs and says, \"Now you like the rooster.\" Tamim nods, because a noise that you love becomes a song."
+    ],
+    "arParas": [
+      "يعيش تميم في قرية صغيرة مع جدته. وكل صباح يوقظه صوت عالٍ قبل أن تشرق الشمس. «كوكو كوكو!» إنه ديك الجيران الأحمر، وهو يجلس على السطح كأنه ملك.",
+      "يغطي تميم أذنيه بالوسادة ويقول: «لماذا يصيح مبكراً هكذا؟ أريد أن أنام!» تضحك جدته وتقول: «للديك عمل مهم يا بني. إنه يخبر القرية كلها أن اليوم بدأ».",
+      "في صباح أحد الأيام يستيقظ تميم ولا يسمع شيئاً. البيت هادئ، والشمس عالية أصلاً. ينظر من النافذة لكن السطح فارغ. يسأل: «أين الديك؟» ويشعر بقلق قليل، وهذا غريب عليه.",
+      "يلبس صندله ويذهب إلى بيت الجيران. يقف الجار العجوز السيد داود في الفناء بوجه حزين. يقول: «لا أستطيع أن أجده. لم ينزل عن السطح ليلة أمس».",
+      "يمشي تميم حول البيت وينظر خلف الجدار وتحت الشجرة وقرب الجرّة. ثم يسمع صوتاً صغيراً جداً. خلف كيس كبير من الحبوب يجلس الديك وساقه عالقة في قطعة حبل.",
+      "يجثو تميم ويتكلم بلطف: «لا تخف يا صديقي». وببطء يفتح الحبل بأصابعه. يقف الديك وينفض ريشه وينظر إلى الولد بعين لامعة. يشكر السيد داود تميماً ويعطيه بيضتين طازجتين.",
+      "في الصباح التالي يستيقظ تميم على الصوت العالي مرة أخرى. وهذه المرة يبتسم ويقول: «صباح الخير يا صديقي الصاخب». تضحك جدته وهي تعدّ الشاي وتقول: «الآن صرت تحب الديك». يومئ تميم، لأن الضجيج الذي تحبه يصير أغنية."
+    ],
+    "dict": [
+      "village|/ˈvɪlɪdʒ/|n.|قرية|",
+      "rooster|/ˈruːstər/|n.|ديك|",
+      "roof|/ruːf/|n.|سطح|",
+      "pillow|/ˈpɪloʊ/|n.|وسادة|",
+      "shout|/ʃaʊt/|v.|يصيح|",
+      "important|/ɪmˈpɔːrtnt/|adj.|مهم|",
+      "empty|/ˈempti/|adj.|فارغ|",
+      "worried|/ˈwɜːrid/|adj.|قلق|",
+      "sandal|/ˈsændl/|n.|صندل|",
+      "yard|/jɑːrd/|n.|فناء|",
+      "grain|/ɡreɪn/|n.|حبوب|",
+      "rope|/roʊp/|n.|حبل|",
+      "kneel|/niːl/|v.|يجثو|",
+      "feather|/ˈfeðər/|n.|ريشة|",
+      "noise|/nɔɪz/|n.|ضجيج|"
+    ]
+  },
+  {
+    "id": "a1-the-man-with-the-big-truck",
+    "title": "The Man with the Big Truck",
+    "level": "A1",
+    "desc": "قصة عن يزن الذي يراقب عامل النظافة السيد حسان كل صباح، فيكتب له بطاقة شكر ويتعلم أن كل عمل شريف يستحق الاحترام.",
+    "poster": {
+      "gradient": [
+        "#16a34a",
+        "#f97316",
+        "#14532d"
+      ],
+      "accent": "#bbf7d0",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n17\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#86efac\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#86efac\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n17)\"/><rect x=\"70\" y=\"220\" width=\"170\" height=\"110\" rx=\"10\" fill=\"#16a34a\"/><rect x=\"240\" y=\"250\" width=\"86\" height=\"80\" rx=\"10\" fill=\"#15803d\"/><rect x=\"262\" y=\"262\" width=\"44\" height=\"30\" rx=\"4\" fill=\"#bae6fd\"/><circle cx=\"130\" cy=\"338\" r=\"28\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"338\" r=\"12\" fill=\"#94a3b8\"/><circle cx=\"278\" cy=\"338\" r=\"28\" fill=\"#0f172a\"/><circle cx=\"278\" cy=\"338\" r=\"12\" fill=\"#94a3b8\"/><path d=\"M96 250 H214 M96 280 H214\" stroke=\"#bbf7d0\" stroke-width=\"5\" opacity=\"0.7\"/><rect x=\"330\" y=\"290\" width=\"40\" height=\"50\" rx=\"6\" fill=\"#64748b\"/><path d=\"M330 290 H370\" stroke=\"#94a3b8\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"110\" r=\"26\" fill=\"#fde047\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Every morning at six o'clock, a big green truck comes to Yazan's street. It makes a loud noise, and a man in orange clothes jumps down and takes the bins from the front of the houses. His name is Mr. Hassan, and he collects the garbage.",
+      "Yazan watches him from the window. Mr. Hassan works fast, and he carries heavy bags. The street is cold and dark, but the man does not stop. Yazan thinks, \"He works while everybody is sleeping.\"",
+      "At school, some children say that garbage is dirty and that the garbage man has a bad job. Yazan feels uncomfortable. At home, he tells his mother, \"Mama, is it true that his job is bad?\" She says, \"No, my son. His job is very important. Without him, our street will be full of bad smells and flies.\"",
+      "\"What can we do?\" asks Yazan. His mother thinks and says, \"We can say thank you. A kind word is a small gift, and it makes the heart strong.\" That evening, Yazan writes a card with colorful letters: \"Thank you, Mr. Hassan, for keeping our street clean.\"",
+      "The next morning, Yazan wakes up early. When the truck stops, he opens the door and runs out with the card and a bottle of cold water. \"Good morning, Uncle Hassan,\" he says shyly. \"This is for you.\"",
+      "Mr. Hassan looks at the card and reads it slowly. His eyes become bright, and he smiles under his mask. \"Nobody has given me a card before,\" he says. \"Thank you, my young friend. This makes my morning warm.\"",
+      "From that day, Yazan waves every morning, and Mr. Hassan waves back and blows the horn twice. Yazan's neighbors begin to greet him too. Yazan learns that every honest job deserves respect."
+    ],
+    "arParas": [
+      "كل صباح في السادسة تأتي شاحنة خضراء كبيرة إلى شارع يزن. تصدر ضجيجاً عالياً، ويقفز منها رجل بثياب برتقالية ويأخذ الحاويات من أمام البيوت. اسمه السيد حسان، وهو يجمع القمامة.",
+      "يراقبه يزن من النافذة. يعمل السيد حسان بسرعة ويحمل أكياساً ثقيلة. الشارع بارد ومظلم، لكن الرجل لا يتوقف. يفكر يزن: «إنه يعمل بينما الجميع نائمون».",
+      "في المدرسة يقول بعض الأطفال إن القمامة وسخة وإن عمل عامل القمامة سيئ. يشعر يزن بعدم الارتياح. وفي البيت يقول لأمه: «ماما، هل صحيح أن عمله سيئ؟» تقول: «لا يا بني. عمله مهم جداً. بدونه سيمتلئ شارعنا بالروائح الكريهة والذباب».",
+      "يسأل يزن: «ماذا نستطيع أن نفعل؟» تفكر أمه وتقول: «نستطيع أن نقول شكراً. الكلمة الطيبة هدية صغيرة، وتقوّي القلب». وفي المساء يكتب يزن بطاقة بحروف ملونة: «شكراً يا سيد حسان لأنك تحافظ على نظافة شارعنا».",
+      "في الصباح التالي يستيقظ يزن مبكراً. وعندما تتوقف الشاحنة يفتح الباب ويركض إلى الخارج ومعه البطاقة وزجاجة ماء بارد. يقول بخجل: «صباح الخير يا عم حسان. هذه لك».",
+      "ينظر السيد حسان إلى البطاقة ويقرؤها ببطء. تلمع عيناه ويبتسم تحت كمامته. يقول: «لم يعطني أحد بطاقة من قبل. شكراً يا صديقي الصغير. هذا يجعل صباحي دافئاً».",
+      "ومن ذلك اليوم يلوّح يزن كل صباح، ويلوّح السيد حسان له ويطلق البوق مرتين. ويبدأ جيران يزن بتحيته هم أيضاً. ويتعلم يزن أن كل عمل شريف يستحق الاحترام."
+    ],
+    "dict": [
+      "truck|/trʌk/|n.|شاحنة|",
+      "noise|/nɔɪz/|n.|ضجيج|",
+      "bin|/bɪn/|n.|حاوية قمامة|",
+      "garbage|/ˈɡɑːrbɪdʒ/|n.|قمامة|",
+      "heavy|/ˈhevi/|adj.|ثقيل|",
+      "uncomfortable|/ʌnˈkʌmftəbl/|adj.|غير مرتاح|",
+      "important|/ɪmˈpɔːrtnt/|adj.|مهم|",
+      "smell|/smel/|n.|رائحة|",
+      "flies|/flaɪz/|n.|ذباب (جمع fly)|",
+      "card|/kɑːrd/|n.|بطاقة|",
+      "shyly|/ˈʃaɪli/|adv.|بخجل|",
+      "mask|/mæsk/|n.|كمامة|",
+      "horn|/hɔːrn/|n.|بوق|",
+      "greet|/ɡriːt/|v.|يحيّي|",
+      "respect|/rɪˈspekt/|n.|احترام|"
+    ]
+  },
+  {
+    "id": "a1-soup-for-a-cold",
+    "title": "Soup for a Cold",
+    "level": "A1",
+    "desc": "قصة دافئة عن جابر الذي يصاب بزكام فيبقى في البيت، وتعتني به أمه بالحساء الساخن ويحكي له جده قصة، فيتعلم قيمة الراحة والعناية.",
+    "poster": {
+      "gradient": [
+        "#f59e0b",
+        "#dc2626",
+        "#7c2d12"
+      ],
+      "accent": "#fde68a",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n18\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fcd34d\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fcd34d\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n18)\"/><path d=\"M100 220 H300 Q300 310 200 320 Q100 310 100 220Z\" fill=\"#f8fafc\" stroke=\"#fbbf24\" stroke-width=\"6\"/><ellipse cx=\"200\" cy=\"220\" rx=\"100\" ry=\"20\" fill=\"#f59e0b\"/><circle cx=\"160\" cy=\"220\" r=\"12\" fill=\"#ef4444\"/><circle cx=\"210\" cy=\"216\" r=\"10\" fill=\"#fdba74\"/><circle cx=\"240\" cy=\"224\" r=\"9\" fill=\"#16a34a\"/><path d=\"M160 186 C150 164 176 156 166 132 M200 188 C190 166 216 158 206 134 M240 186 C230 164 256 156 246 132\" stroke=\"#fef3c7\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.85\"/><rect x=\"150\" y=\"326\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#92400e\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "One cold morning, Jaber wakes up and feels strange. His nose is red, and his throat hurts. He sneezes three times, and his head feels heavy like a stone. \"Mama,\" he says in a weak voice, \"I do not feel well.\"",
+      "His mother puts her hand on his head and looks at him with kind eyes. \"You have a cold, my son,\" she says. \"Today you will stay at home and rest. I will call your teacher.\" Jaber feels sad, because he wants to play with his friends.",
+      "His mother brings a warm blanket and a glass of water. \"Drink a lot of water,\" she says, \"and stay in bed.\" Jaber closes his eyes, but he cannot sleep. The room is quiet, and he can hear the clock on the wall.",
+      "After an hour, a nice smell comes from the kitchen. It smells like chicken, carrots, and onions. His mother is making soup in the big pot. She says, \"Hot soup is good for a cold, and it is made with love.\"",
+      "She brings him a bowl of soup and a piece of soft bread. The soup is hot and a little salty, and it opens his nose. Jaber eats slowly, and he feels the warmth moving through his body from his chest to his toes.",
+      "In the afternoon, his grandfather visits him. He sits near the bed and tells him an old story about a clever fox. Jaber listens and smiles, and then he falls asleep with the blanket up to his chin.",
+      "Two days later, Jaber's nose is not red anymore, and his throat does not hurt. He runs to the kitchen and says, \"Mama, I am well! Thank you for the soup.\" His mother laughs and says, \"Thank God. Now wash your hands before you eat.\""
+    ],
+    "arParas": [
+      "في صباح بارد يستيقظ جابر ويشعر بشيء غريب. أنفه أحمر وحلقه يؤلمه. يعطس ثلاث مرات، ورأسه ثقيل كحجر. يقول بصوت ضعيف: «ماما، لا أشعر أنني بخير».",
+      "تضع أمه يدها على رأسه وتنظر إليه بعينين حنونتين. تقول: «عندك زكام يا بني. اليوم ستبقى في البيت وترتاح. سأتصل بمعلمك». يشعر جابر بالحزن لأنه يريد أن يلعب مع أصدقائه.",
+      "تحضر أمه بطانية دافئة وكأس ماء. تقول: «اشرب ماءً كثيراً وابقَ في السرير». يغمض جابر عينيه لكنه لا يستطيع النوم. الغرفة هادئة، ويسمع الساعة على الجدار.",
+      "بعد ساعة تأتي رائحة طيبة من المطبخ. رائحة دجاج وجزر وبصل. أمه تصنع حساءً في القدر الكبير. تقول: «الحساء الساخن مفيد للزكام، وهو مصنوع بحب».",
+      "تحضر له وعاء حساء وقطعة خبز طري. الحساء ساخن ومالح قليلاً، ويفتح أنفه. يأكل جابر ببطء، ويشعر بالدفء يتحرك في جسمه من صدره إلى أصابع قدميه.",
+      "بعد الظهر يزوره جده. يجلس قرب السرير ويحكي له قصة قديمة عن ثعلب ذكي. يصغي جابر ويبتسم، ثم ينام والبطانية إلى ذقنه.",
+      "بعد يومين لم يعد أنف جابر أحمر ولا يؤلمه حلقه. يركض إلى المطبخ ويقول: «ماما، أنا بخير! شكراً على الحساء». تضحك أمه وتقول: «الحمد لله. الآن اغسل يديك قبل أن تأكل»."
+    ],
+    "dict": [
+      "cold|/koʊld/|n.|زكام|",
+      "nose|/noʊz/|n.|أنف|",
+      "throat|/θroʊt/|n.|حلق|",
+      "sneeze|/sniːz/|v.|يعطس|",
+      "weak|/wiːk/|adj.|ضعيف|",
+      "rest|/rest/|v.|يرتاح|",
+      "blanket|/ˈblæŋkɪt/|n.|بطانية|",
+      "clock|/klɑːk/|n.|ساعة حائط|",
+      "soup|/suːp/|n.|حساء|",
+      "pot|/pɑːt/|n.|قدر|",
+      "bowl|/boʊl/|n.|وعاء|",
+      "salty|/ˈsɔːlti/|adj.|مالح|",
+      "warmth|/wɔːrmθ/|n.|دفء|",
+      "fox|/fɑːks/|n.|ثعلب|",
+      "chin|/tʃɪn/|n.|ذقن|"
+    ]
+  },
+  {
+    "id": "a1-sami-learns-to-ride",
+    "title": "Sami Learns to Ride",
+    "level": "A1",
+    "desc": "قصة عن سامي الذي ينزع العجلتين الصغيرتين من دراجته ويتعلم ركوبها مع أبيه، ويفهم أن السقوط ليس النهاية بل الدرس الأول.",
+    "poster": {
+      "gradient": [
+        "#2563eb",
+        "#0ea5e9",
+        "#172554"
+      ],
+      "accent": "#bfdbfe",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n19\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#93c5fd\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#93c5fd\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n19)\"/><circle cx=\"130\" cy=\"310\" r=\"52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\"/><circle cx=\"276\" cy=\"310\" r=\"52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\"/><path d=\"M130 310 L190 230 H250 L276 310 M190 230 L206 310 L130 310 M250 230 L240 200 H214\" stroke=\"#2563eb\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M276 310 L260 250\" stroke=\"#2563eb\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"206\" cy=\"310\" r=\"8\" fill=\"#fbbf24\"/><rect x=\"270\" y=\"236\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#f59e0b\"/><path d=\"M60 392 H340\" stroke=\"#16a34a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"100\" r=\"28\" fill=\"#fde047\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Sami is seven years old, and he has a new blue bicycle. His father bought it for him on his birthday. It has a bell, a small basket, and two little wheels on the sides. Sami loves it, but he wants to ride like the big boys.",
+      "\"Baba, please take off the small wheels,\" he says one Saturday. His father looks at him and smiles. \"Are you sure?\" he asks. Sami nods. They go to the empty field behind the school, where the ground is flat and soft.",
+      "Baba removes the small wheels and holds the back of the seat. \"Look in front of you, not at your feet,\" he says. Sami puts his feet on the pedals and pushes. The bicycle moves slowly and shakes from side to side. \"I am afraid!\" says Sami.",
+      "\"I am here,\" says his father. \"I will not let you fall.\" After a few turns, the bicycle feels lighter, and Sami goes faster. But suddenly he looks back, sees nobody holding the seat, and falls on the grass with a small cry.",
+      "His knee has a little scratch, and his eyes are wet. Baba sits next to him and says, \"Everybody falls, my son. The brave person is the one who stands up again.\" Sami wipes his eyes and holds the handlebar again.",
+      "He tries five times, and he falls twice more. On the sixth try, he looks in front and pushes with strength. The bicycle goes straight, and the wind touches his face. \"I am riding, Baba! I am riding!\" he shouts.",
+      "When he stops, his father claps loudly, and his mother, who is watching from far away, shouts, \"Bravo!\" Sami rings the bell with a big smile. That evening, he tells everyone, \"A fall is not the end. It is the first lesson.\""
+    ],
+    "arParas": [
+      "سامي عمره سبع سنوات، وعنده دراجة زرقاء جديدة. اشتراها له أبوه في عيد ميلاده. فيها جرس وسلة صغيرة وعجلتان صغيرتان على الجانبين. يحبها سامي، لكنه يريد أن يركب كالأولاد الكبار.",
+      "يقول في يوم سبت: «بابا، من فضلك انزع العجلتين الصغيرتين». ينظر أبوه إليه ويبتسم. يسأل: «هل أنت متأكد؟» يومئ سامي. يذهبان إلى الملعب الفارغ خلف المدرسة، حيث الأرض مسطحة وطرية.",
+      "ينزع بابا العجلتين الصغيرتين ويمسك مؤخرة المقعد. يقول: «انظر أمامك، لا إلى قدميك». يضع سامي قدميه على الدواستين ويدفع. تتحرك الدراجة ببطء وتهتز يميناً وشمالاً. يقول سامي: «أنا خائف!»",
+      "يقول أبوه: «أنا هنا. لن أدعك تقع». وبعد بضع دورات تصير الدراجة أخف، ويسرع سامي. لكنه فجأة ينظر إلى الخلف فلا يرى أحداً يمسك المقعد، ويقع على العشب بصرخة صغيرة.",
+      "في ركبته خدش صغير، وعيناه مبللتان. يجلس بابا بجانبه ويقول: «الجميع يقعون يا بني. الشجاع هو من يقف من جديد». يمسح سامي عينيه ويمسك المقود مرة أخرى.",
+      "يحاول خمس مرات ويقع مرتين أخريين. وفي المحاولة السادسة ينظر إلى الأمام ويدفع بقوة. تسير الدراجة مستقيمة، ويلمس الهواء وجهه. يصيح: «أنا أركب يا بابا! أنا أركب!»",
+      "عندما يتوقف يصفق أبوه بصوت عالٍ، وتصيح أمه، التي تراقب من بعيد: «أحسنت!» يرنّ سامي الجرس بابتسامة كبيرة. وفي المساء يقول للجميع: «السقوط ليس النهاية. إنه الدرس الأول»."
+    ],
+    "dict": [
+      "bicycle|/ˈbaɪsɪkl/|n.|دراجة هوائية|",
+      "bell|/bel/|n.|جرس|",
+      "basket|/ˈbæskɪt/|n.|سلة|",
+      "wheel|/wiːl/|n.|عجلة|",
+      "field|/fiːld/|n.|ملعب / حقل|",
+      "flat|/flæt/|adj.|مسطح|",
+      "seat|/siːt/|n.|مقعد|",
+      "pedal|/ˈpedl/|n.|دواسة|",
+      "shake|/ʃeɪk/|v.|يهتز|",
+      "grass|/ɡræs/|n.|عشب|",
+      "scratch|/skrætʃ/|n.|خدش|",
+      "handlebar|/ˈhændlbɑːr/|n.|مقود|",
+      "brave|/breɪv/|adj.|شجاع|",
+      "clap|/klæp/|v.|يصفق|",
+      "lesson|/ˈlesn/|n.|درس|"
+    ]
+  },
+  {
+    "id": "a1-the-old-clock",
+    "title": "The Old Clock",
+    "level": "A1",
+    "desc": "قصة عن باسل الذي يتعلم قراءة الساعة من ساعة جده الخشبية القديمة، ويفهم أن الوقت نعمة وأن العناية بالأشياء تشبه العناية بالنباتات.",
+    "poster": {
+      "gradient": [
+        "#92400e",
+        "#ca8a04",
+        "#292524"
+      ],
+      "accent": "#fde68a",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n20\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fcd34d\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fcd34d\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n20)\"/><rect x=\"130\" y=\"70\" width=\"140\" height=\"290\" rx=\"14\" fill=\"#92400e\" stroke=\"#451a03\" stroke-width=\"6\"/><circle cx=\"200\" cy=\"150\" r=\"52\" fill=\"#fef3c7\" stroke=\"#451a03\" stroke-width=\"5\"/><path d=\"M200 150 V114 M200 150 L226 164\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"150\" r=\"5\" fill=\"#0f172a\"/><path d=\"M200 106 V112 M200 188 V194 M148 150 H154 M246 150 H252\" stroke=\"#451a03\" stroke-width=\"4\"/><rect x=\"156\" y=\"226\" width=\"88\" height=\"110\" rx=\"8\" fill=\"#78350f\"/><path d=\"M200 240 V280\" stroke=\"#fbbf24\" stroke-width=\"5\"/><circle cx=\"200\" cy=\"302\" r=\"18\" fill=\"#fbbf24\"/><circle cx=\"200\" cy=\"302\" r=\"10\" fill=\"#92400e\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "In the living room of Basil's grandfather, there is an old wooden clock on the wall. It is brown, tall, and very beautiful. It has a round face with black numbers and two long hands. It says, \"Tick, tock, tick, tock,\" all day and all night.",
+      "Basil is six years old, and he does not know how to read the clock. When his grandfather says, \"It is three o'clock,\" Basil looks at the numbers and feels confused. \"How do you know?\" he asks.",
+      "Grandfather smiles and lifts him up. \"Look, my son. The short hand shows the hour, and the long hand shows the minutes. When the long hand is on twelve, it is exactly the hour.\" He points with his finger. \"Now the short hand is on three, and the long hand is on twelve. So it is three o'clock.\"",
+      "Basil tries to remember. Every day, Grandfather asks him a question. \"What time is it now?\" Basil looks carefully and answers, \"The short hand is on five, and the long hand is on twelve. It is five o'clock!\" Grandfather says, \"Excellent!\"",
+      "At noon, the clock makes a deep sound twelve times. \"Bong, bong, bong!\" Basil counts every sound with his fingers. Then Grandfather says, \"Now it is time for lunch, and soon it will be time for the noon prayer.\" Basil feels proud, because he knows the time.",
+      "One evening, Grandfather opens a small door at the bottom of the clock and shows him a golden key. Every week, he turns the key to wake the clock. \"A clock needs care, like a plant,\" he says. Basil turns the key with both hands, and the clock says tick, tock happily.",
+      "Years later, Basil still remembers that old clock. He understands that time is a gift, and that a person who knows the time can plan a good day. He smiles whenever he hears a clock ticking."
+    ],
+    "arParas": [
+      "في غرفة جلوس جد باسل ساعة خشبية قديمة على الجدار. إنها بنية وطويلة وجميلة جداً. لها وجه مستدير بأرقام سوداء وعقربان طويلان. تقول: «تك، تك، تك، تك»، طوال النهار والليل.",
+      "باسل عمره ست سنوات، ولا يعرف كيف يقرأ الساعة. وعندما يقول جده: «الساعة الثالثة» ينظر باسل إلى الأرقام ويشعر بالحيرة. يسأل: «كيف تعرف؟»",
+      "يبتسم الجد ويرفعه. «انظر يا بني. العقرب القصير يدل على الساعة، والعقرب الطويل يدل على الدقائق. عندما يكون العقرب الطويل على الاثني عشر تكون الساعة بالضبط». ويشير بإصبعه: «الآن العقرب القصير على الثلاثة والطويل على الاثني عشر. إذن الساعة الثالثة».",
+      "يحاول باسل أن يتذكر. وكل يوم يسأله جده سؤالاً: «كم الساعة الآن؟» ينظر باسل بانتباه ويجيب: «العقرب القصير على الخمسة والطويل على الاثني عشر. الساعة الخامسة!» يقول الجد: «ممتاز!»",
+      "عند الظهر تصدر الساعة صوتاً عميقاً اثنتي عشرة مرة. «بونغ، بونغ، بونغ!» يعدّ باسل كل صوت بأصابعه. ثم يقول الجد: «الآن وقت الغداء، وقريباً وقت صلاة الظهر». يشعر باسل بالفخر لأنه يعرف الوقت.",
+      "في إحدى الأمسيات يفتح الجد باباً صغيراً أسفل الساعة ويريه مفتاحاً ذهبياً. كل أسبوع يدير المفتاح ليوقظ الساعة. يقول: «الساعة تحتاج إلى عناية، كالنبتة». يدير باسل المفتاح بكلتا يديه، فتقول الساعة تك، تك بسعادة.",
+      "بعد سنوات ما يزال باسل يتذكر تلك الساعة القديمة. إنه يفهم أن الوقت نعمة، وأن من يعرف الوقت يستطيع أن يخطط يوماً جيداً. ويبتسم كلما سمع ساعة تدق."
+    ],
+    "dict": [
+      "clock|/klɑːk/|n.|ساعة|",
+      "wooden|/ˈwʊdn/|adj.|خشبي|",
+      "face|/feɪs/|n.|وجه الساعة|",
+      "number|/ˈnʌmbər/|n.|رقم|",
+      "hand|/hænd/|n.|عقرب (ساعة)|",
+      "confused|/kənˈfjuːzd/|adj.|حائر|",
+      "minute|/ˈmɪnɪt/|n.|دقيقة|",
+      "exactly|/ɪɡˈzæktli/|adv.|بالضبط|",
+      "point|/pɔɪnt/|v.|يشير|",
+      "excellent|/ˈeksələnt/|adj.|ممتاز|",
+      "noon|/nuːn/|n.|الظهر|",
+      "prayer|/prer/|n.|صلاة|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي|",
+      "key|/kiː/|n.|مفتاح|",
+      "gift|/ɡɪft/|n.|نعمة / هدية|"
+    ]
+  },
+  {
+    "id": "a1-wasims-piggy-bank",
+    "title": "Wasim's Piggy Bank",
+    "level": "A1",
+    "desc": "قصة عن واسم الذي يدّخر الفكّة في حصّالته الزرقاء ليشتري كرة حمراء، فيتعلم الصبر ويقتسم قطعة نقود مع أخته الصغيرة.",
+    "poster": {
+      "gradient": [
+        "#38bdf8",
+        "#2563eb",
+        "#172554"
+      ],
+      "accent": "#bae6fd",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n21\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#7dd3fc\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#7dd3fc\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n21)\"/><path d=\"M110 250 C110 190 170 170 220 176 C262 160 300 190 290 230 C310 240 312 280 290 292 C284 318 260 330 236 322 C210 332 160 332 140 312 C120 300 108 280 110 250Z\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"6\"/><path d=\"M290 232 L320 214 V250Z\" fill=\"#0ea5e9\"/><circle cx=\"148\" cy=\"234\" r=\"6\" fill=\"#0f172a\"/><path d=\"M190 172 H236\" stroke=\"#0369a1\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"212\" cy=\"118\" r=\"22\" fill=\"#fbbf24\" stroke=\"#b45309\" stroke-width=\"4\"/><circle cx=\"212\" cy=\"118\" r=\"12\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"360\" r=\"16\" fill=\"#fbbf24\"/><circle cx=\"130\" cy=\"372\" r=\"14\" fill=\"#fcd34d\"/><circle cx=\"320\" cy=\"364\" r=\"16\" fill=\"#fbbf24\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Wasim has a small blue piggy bank in the shape of a fish. It stands on the shelf in his room, and every morning he looks at it and smiles. Inside it, there are many small coins that he saves.",
+      "Wasim wants to buy a red football. It costs ten pounds in the shop near his school. He has only three pounds, so he asks his father, \"Baba, how can I get ten pounds?\" His father says, \"Save a little every day, and be patient.\"",
+      "Every morning, Wasim's father gives him one coin for school. Wasim spends half of it on a small biscuit and puts the other half into the fish. He does not buy sweets on Fridays. His friends laugh and say, \"Why do you not buy chocolate?\" He answers, \"I am waiting for my ball.\"",
+      "After two weeks, he opens the fish with his mother and counts the coins on the carpet. \"One, two, three...\" He puts them in small piles and counts again. There are six pounds. Wasim is happy, but he is also a little tired of waiting.",
+      "One afternoon, his little sister Rima asks him for a coin to buy a toy. Wasim looks at the fish, and for a moment he feels a small fight inside his heart. Then he gives her one coin and says, \"Take it, my sister. I can wait a few more days.\"",
+      "His father sees this and smiles. He says nothing, but the next day, he puts two extra coins in the fish. Wasim finds them and looks at his father with surprise. \"A good heart receives good things,\" says his father.",
+      "At the end of the month, Wasim opens the fish and counts ten pounds. He runs to the shop with his father and buys the red football. That evening, he plays with Rima in the yard, and he learns that patience makes a gift sweeter."
+    ],
+    "arParas": [
+      "عند واسم حصّالة زرقاء صغيرة على شكل سمكة. تقف على الرف في غرفته، وكل صباح ينظر إليها ويبتسم. في داخلها قطع نقود صغيرة كثيرة يدّخرها.",
+      "يريد واسم أن يشتري كرة قدم حمراء. ثمنها عشرة جنيهات في المحل قرب مدرسته. ليس معه إلا ثلاثة جنيهات، فيسأل أباه: «بابا، كيف أحصل على عشرة جنيهات؟» يقول أبوه: «ادّخر قليلاً كل يوم، وكن صبوراً».",
+      "كل صباح يعطي أبو واسم ابنه قطعة نقود واحدة للمدرسة. ينفق واسم نصفها على بسكويت صغير ويضع النصف الآخر في السمكة. لا يشتري الحلوى أيام الجمعة. يضحك أصدقاؤه ويقولون: «لماذا لا تشتري الشوكولاتة؟» فيجيب: «أنا أنتظر كرتي».",
+      "بعد أسبوعين يفتح السمكة مع أمه ويعدّ القطع على السجادة. «واحد، اثنان، ثلاثة...» يضعها في أكوام صغيرة ويعدّها مرة أخرى. هناك ستة جنيهات. واسم سعيد، لكنه متعب قليلاً من الانتظار.",
+      "في عصر أحد الأيام تطلب منه أخته الصغيرة ريما قطعة نقود لتشتري لعبة. ينظر واسم إلى السمكة، ويشعر لحظة بصراع صغير في قلبه. ثم يعطيها قطعة واحدة ويقول: «خذيها يا أختي. أستطيع أن أنتظر بضعة أيام أخرى».",
+      "يرى أبوه ذلك ويبتسم. لا يقول شيئاً، لكنه في اليوم التالي يضع قطعتين إضافيتين في السمكة. يجدهما واسم وينظر إلى أبيه بدهشة. يقول أبوه: «القلب الطيب يستقبل أشياء طيبة».",
+      "في نهاية الشهر يفتح واسم السمكة ويعدّ عشرة جنيهات. يركض إلى المحل مع أبيه ويشتري الكرة الحمراء. وفي المساء يلعب مع ريما في الفناء، ويتعلم أن الصبر يجعل الهدية أحلى."
+    ],
+    "dict": [
+      "piggy bank|/ˈpɪɡi bæŋk/|n.|حصّالة|",
+      "shape|/ʃeɪp/|n.|شكل|",
+      "shelf|/ʃelf/|n.|رف|",
+      "coin|/kɔɪn/|n.|قطعة نقود|",
+      "save|/seɪv/|v.|يدّخر|",
+      "football|/ˈfʊtbɔːl/|n.|كرة قدم|",
+      "cost|/kɔːst/|v.|يكلّف|",
+      "patient|/ˈpeɪʃnt/|adj.|صبور|",
+      "biscuit|/ˈbɪskɪt/|n.|بسكويت|",
+      "carpet|/ˈkɑːrpɪt/|n.|سجادة|",
+      "pile|/paɪl/|n.|كومة|",
+      "toy|/tɔɪ/|n.|لعبة|",
+      "fight|/faɪt/|n.|صراع|",
+      "surprise|/sərˈpraɪz/|n.|دهشة|",
+      "yard|/jɑːrd/|n.|فناء|"
+    ]
+  },
+  {
+    "id": "a1-watermelon-on-a-hot-day",
+    "title": "Watermelon on a Hot Day",
+    "level": "A1",
+    "desc": "قصة صيفية عن طلال وعائلته في يوم شديد الحر، يقطعون بطيخة كبيرة ويقتسمونها مع أولاد الجيران، فيتعلم طلال أن الفرح يكبر حين نتشارك.",
+    "poster": {
+      "gradient": [
+        "#ef4444",
+        "#16a34a",
+        "#14532d"
+      ],
+      "accent": "#fecaca",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n22\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#fca5a5\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#fca5a5\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n22)\"/><path d=\"M70 230 H330 C330 320 270 372 200 372 C130 372 70 320 70 230Z\" fill=\"#16a34a\"/><path d=\"M84 230 H316 C316 308 262 356 200 356 C138 356 84 308 84 230Z\" fill=\"#fef9c3\"/><path d=\"M96 230 H304 C304 298 256 342 200 342 C144 342 96 298 96 230Z\" fill=\"#ef4444\"/><ellipse cx=\"160\" cy=\"266\" rx=\"6\" ry=\"10\" fill=\"#0f172a\"/><ellipse cx=\"200\" cy=\"290\" rx=\"6\" ry=\"10\" fill=\"#0f172a\"/><ellipse cx=\"240\" cy=\"264\" rx=\"6\" ry=\"10\" fill=\"#0f172a\"/><ellipse cx=\"200\" cy=\"248\" rx=\"6\" ry=\"10\" fill=\"#0f172a\"/><circle cx=\"330\" cy=\"100\" r=\"34\" fill=\"#fde047\"/><path d=\"M330 46 V30 M376 100 H392 M284 100 H268\" stroke=\"#fde047\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It is a very hot day in July. The sun is strong, and the street is empty. Talal sits in the shade of the porch with his little brother, and they drink water again and again. They cannot play outside because the ground is too hot.",
+      "In the afternoon, Baba comes home with a big green watermelon in his arms. \"Look what I bought,\" he says with a smile. The watermelon is round and heavy. Talal knocks on it with his fingers, and it makes a deep sound, like a drum.",
+      "Baba puts the watermelon on the kitchen table and cuts it with a long knife. Inside, the fruit is red and shiny, and the smell is sweet and fresh. Talal's mouth waters. \"Can I have a piece?\" he asks. Baba laughs and says, \"Of course.\"",
+      "Talal takes a big slice, and the juice runs down his hands. It is cold, sweet, and wonderful. His little brother eats with both hands and gets watermelon on his nose. They both laugh, and their mother brings a towel.",
+      "Then Talal looks at the table and sees that there are many slices left. He remembers the three boys who live next door. \"Mama, may I give some to our neighbors?\" he asks. His mother smiles and says, \"That is a good idea, my son.\"",
+      "Talal carries a tray with six slices across the street. The neighbor boys open the door and shout with joy. Soon they all sit on the porch together and eat the watermelon. They count the black seeds and make a game of it.",
+      "In the evening, the sun is lower, and the air is a little cooler. Talal washes his hands and says to his mother, \"The watermelon was sweet, but sharing it was sweeter.\" His mother kisses his head and says, \"Thank God for His blessings.\""
+    ],
+    "arParas": [
+      "إنه يوم حار جداً في يوليو. الشمس قوية والشارع فارغ. يجلس طلال في ظل الشرفة مع أخيه الصغير، ويشربان الماء مراراً وتكراراً. لا يستطيعان اللعب في الخارج لأن الأرض ساخنة جداً.",
+      "بعد الظهر يعود بابا إلى البيت وفي ذراعيه بطيخة خضراء كبيرة. يقول بابتسامة: «انظروا ماذا اشتريت». البطيخة مستديرة وثقيلة. يطرق طلال عليها بأصابعه فتصدر صوتاً عميقاً كالطبل.",
+      "يضع بابا البطيخة على طاولة المطبخ ويقطعها بسكين طويلة. في الداخل الثمرة حمراء لامعة، ورائحتها حلوة منعشة. يسيل لعاب طلال. يسأل: «هل أستطيع أن آخذ قطعة؟» يضحك بابا ويقول: «بالطبع».",
+      "يأخذ طلال شريحة كبيرة، ويسيل العصير على يديه. إنها باردة وحلوة ورائعة. يأكل أخوه الصغير بيديه معاً ويصير على أنفه بطيخ. يضحكان معاً، وتحضر أمهما منشفة.",
+      "ثم ينظر طلال إلى الطاولة ويرى أن هناك شرائح كثيرة بقيت. يتذكر الأولاد الثلاثة الذين يسكنون في البيت المجاور. يسأل: «ماما، هل أستطيع أن أعطي جيراننا بعضاً منها؟» تبتسم أمه وتقول: «هذه فكرة طيبة يا بني».",
+      "يحمل طلال صينية فيها ست شرائح عبر الشارع. يفتح أولاد الجيران الباب ويصيحون من الفرح. وسريعاً يجلسون جميعاً معاً على الشرفة ويأكلون البطيخ. يعدّون البذور السوداء ويجعلون ذلك لعبة.",
+      "في المساء تنخفض الشمس ويصير الهواء أبرد قليلاً. يغسل طلال يديه ويقول لأمه: «كان البطيخ حلواً، لكن مشاركته كانت أحلى». تقبّل أمه رأسه وتقول: «الحمد لله على نعمه»."
+    ],
+    "dict": [
+      "hot|/hɑːt/|adj.|حار|",
+      "shade|/ʃeɪd/|n.|ظل|",
+      "porch|/pɔːrtʃ/|n.|شرفة أمامية|",
+      "watermelon|/ˈwɔːtərmelən/|n.|بطيخ|",
+      "heavy|/ˈhevi/|adj.|ثقيل|",
+      "knock|/nɑːk/|v.|يطرق|",
+      "knife|/naɪf/|n.|سكين|",
+      "shiny|/ˈʃaɪni/|adj.|لامع|",
+      "slice|/slaɪs/|n.|شريحة|",
+      "juice|/dʒuːs/|n.|عصير|",
+      "towel|/ˈtaʊəl/|n.|منشفة|",
+      "neighbor|/ˈneɪbər/|n.|جار|",
+      "tray|/treɪ/|n.|صينية|",
+      "seed|/siːd/|n.|بذرة|",
+      "blessing|/ˈblesɪŋ/|n.|نعمة|"
+    ]
+  },
+  {
+    "id": "a1-the-night-light",
+    "title": "The Night Light",
+    "level": "A1",
+    "desc": "قصة عن هبة التي تخاف من الظلام، فيعطيها أبوها مصباح ليل صغيراً، وتكتشف أن «الوحش» على الجدار ليس إلا معطفها المعلق.",
+    "poster": {
+      "gradient": [
+        "#6366f1",
+        "#a855f7",
+        "#1e1b4b"
+      ],
+      "accent": "#ddd6fe",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n23\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#c4b5fd\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#c4b5fd\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n23)\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"460\" fill=\"#1e1b4b\" opacity=\"0.25\"/><path d=\"M170 260 C170 220 230 220 230 260 V330 H170Z\" fill=\"#fde68a\"/><ellipse cx=\"200\" cy=\"330\" rx=\"44\" ry=\"12\" fill=\"#a16207\"/><circle cx=\"200\" cy=\"230\" r=\"70\" fill=\"#fde047\" opacity=\"0.2\"/><circle cx=\"200\" cy=\"230\" r=\"44\" fill=\"#fde047\" opacity=\"0.28\"/><path d=\"M60 120 L90 80 L110 130 L130 92 L146 140 L90 170Z\" fill=\"#0f172a\" opacity=\"0.7\"/><circle cx=\"84\" cy=\"110\" r=\"5\" fill=\"#fde047\"/><circle cx=\"106\" cy=\"104\" r=\"5\" fill=\"#fde047\"/><circle cx=\"310\" cy=\"90\" r=\"22\" fill=\"#fef3c7\"/><circle cx=\"322\" cy=\"84\" r=\"18\" fill=\"#312e81\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Hiba is six years old, and she is afraid of the dark. In the daytime, her room is bright and happy, with a pink bed and a shelf full of toys. But at night, when the lights go out, everything looks strange and big.",
+      "Tonight, she lies in bed, and her mother says, \"Good night, my daughter.\" The door closes, and the room becomes very dark. Hiba pulls the blanket over her head. She hears a small sound, and her heart begins to beat fast.",
+      "She opens one eye and looks at the wall. There is a big black shape near the window. It has two long arms and a tall head. \"A monster!\" she whispers. She cannot move, and she cannot call for help because her voice is very small.",
+      "After a minute, she gathers her courage and shouts, \"Baba!\" Her father comes quickly and sits on her bed. \"What is wrong, Hiba?\" he asks softly. She points to the wall with a shaking finger. \"There is a monster,\" she says.",
+      "Baba smiles and takes a small yellow lamp from the shelf. He turns it on, and a warm light fills the room. The black shape does not move, and now Hiba can see it clearly. It is only her winter coat, hanging on the hook behind the door.",
+      "\"Do you see?\" says her father gently. \"In the dark, our eyes make strange pictures, but the light tells the truth.\" Hiba laughs a little and feels shy. Baba puts the lamp near her bed and says, \"This is your night light. It will stay with you.\"",
+      "That night, Hiba sleeps well, and the next night too. Sometimes she still sees a strange shape, but she looks at the little lamp and remembers the coat. She learns that fear becomes small when we look at it with light."
+    ],
+    "arParas": [
+      "هبة عمرها ست سنوات، وهي تخاف من الظلام. في النهار تكون غرفتها مضيئة وسعيدة، بسرير وردي ورف ممتلئ بالألعاب. لكن في الليل، عندما تنطفئ الأنوار، يبدو كل شيء غريباً وكبيراً.",
+      "في هذه الليلة تستلقي في سريرها، وتقول أمها: «تصبحين على خير يا ابنتي». يُغلق الباب وتصير الغرفة مظلمة جداً. تسحب هبة البطانية فوق رأسها. تسمع صوتاً صغيراً، ويبدأ قلبها يخفق بسرعة.",
+      "تفتح عيناً واحدة وتنظر إلى الجدار. هناك شكل أسود كبير قرب النافذة. له ذراعان طويلتان ورأس طويل. تهمس: «وحش!» لا تستطيع أن تتحرك، ولا تستطيع أن تنادي طالبة النجدة لأن صوتها صغير جداً.",
+      "بعد دقيقة تجمع شجاعتها وتصيح: «بابا!» يأتي أبوها بسرعة ويجلس على سريرها. يسأل بلطف: «ما الأمر يا هبة؟» تشير إلى الجدار بإصبع مرتعش. تقول: «هناك وحش».",
+      "يبتسم بابا ويأخذ مصباحاً أصفر صغيراً من الرف. يشغّله، فيملأ ضوء دافئ الغرفة. لا يتحرك الشكل الأسود، والآن تستطيع هبة أن تراه بوضوح. إنه مجرد معطفها الشتوي معلقاً على الخطاف خلف الباب.",
+      "يقول أبوها بلطف: «هل ترين؟ في الظلام تصنع عيوننا صوراً غريبة، لكن الضوء يقول الحقيقة». تضحك هبة قليلاً وتشعر بالخجل. يضع بابا المصباح قرب سريرها ويقول: «هذا مصباح ليلك. سيبقى معك».",
+      "في تلك الليلة تنام هبة جيداً، وفي الليلة التالية أيضاً. أحياناً ما تزال ترى شكلاً غريباً، لكنها تنظر إلى المصباح الصغير وتتذكر المعطف. وتتعلم أن الخوف يصغر حين ننظر إليه بالضوء."
+    ],
+    "dict": [
+      "afraid|/əˈfreɪd/|adj.|خائف|",
+      "dark|/dɑːrk/|n.|الظلام|",
+      "bright|/braɪt/|adj.|مضيء|",
+      "blanket|/ˈblæŋkɪt/|n.|بطانية|",
+      "shape|/ʃeɪp/|n.|شكل|",
+      "monster|/ˈmɑːnstər/|n.|وحش|",
+      "whisper|/ˈwɪspər/|v.|يهمس|",
+      "courage|/ˈkɜːrɪdʒ/|n.|شجاعة|",
+      "shaking|/ˈʃeɪkɪŋ/|adj.|مرتعش|",
+      "lamp|/læmp/|n.|مصباح|",
+      "coat|/koʊt/|n.|معطف|",
+      "hook|/hʊk/|n.|خطاف|",
+      "gently|/ˈdʒentli/|adv.|بلطف|",
+      "shy|/ʃaɪ/|adj.|خجول|",
+      "truth|/truːθ/|n.|حقيقة|"
+    ]
+  },
+  {
+    "id": "a1-the-two-different-socks",
+    "title": "The Two Different Socks",
+    "level": "A1",
+    "desc": "قصة طريفة عن مروان الذي يرتدي جوربين مختلفين في الصباح المستعجل، ويضحك عليه زملاؤه، ثم يضحك معهم ويحوّل الموقف إلى لحظة مرحة في الصف.",
+    "poster": {
+      "gradient": [
+        "#14b8a6",
+        "#3b82f6",
+        "#134e4a"
+      ],
+      "accent": "#99f6e4",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n24\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#5eead4\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#5eead4\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n24)\"/><path d=\"M110 100 H170 V250 L210 300 Q230 330 200 346 L130 350 Q100 340 110 310Z\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"5\"/><path d=\"M110 100 H170 V138 H110Z\" fill=\"#1d4ed8\"/><path d=\"M230 100 H290 V250 L330 300 Q350 330 320 346 L250 350 Q220 340 230 310Z\" fill=\"#22c55e\" stroke=\"#15803d\" stroke-width=\"5\"/><path d=\"M230 100 H290 V138 H230Z\" fill=\"#15803d\"/><path d=\"M60 400 H340\" stroke=\"#99f6e4\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"70\" r=\"22\" fill=\"#fde047\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "It is Tuesday morning, and Marwan is late. He jumps out of bed, washes his face quickly, and puts on his school clothes. His mother calls from the kitchen, \"Breakfast is ready, Marwan! Hurry, or you will miss the bus!\"",
+      "He does not look carefully at his feet. He takes two socks from the drawer and puts them on in the dark corner of his room. Then he puts on his black shoes, grabs his bag, and eats a quick piece of bread at the door.",
+      "On the bus, Marwan sits next to his friend Karim. The bus is noisy, and nobody looks at the floor. Marwan feels happy, because he arrives at school on time, and he walks to the classroom with a big smile.",
+      "In the classroom, the teacher says, \"Please take off your shoes, children. Today we are sitting on the carpet for the story.\" Marwan takes off his black shoes and looks down. One of his socks is blue, and the other one is green!",
+      "Karim sees them first and starts to laugh. \"Marwan, look at your feet!\" he says. Soon the children around them look and laugh too. Marwan feels his face become hot. He wants to hide under the carpet.",
+      "But the teacher smiles kindly. \"Everybody makes mistakes in the morning,\" she says. Then Marwan looks at the two colorful socks and starts to laugh with them. \"I am the first boy with a blue sea and a green garden on my feet,\" he says.",
+      "After a moment, all the children are laughing happily, and nobody is laughing at him. At home, Marwan tells his mother the story. She hugs him and says, \"A mistake is not a problem when you can laugh about it.\""
+    ],
+    "arParas": [
+      "إنه صباح الثلاثاء، ومروان متأخر. يقفز من السرير ويغسل وجهه بسرعة ويرتدي ثياب المدرسة. تنادي أمه من المطبخ: «الفطور جاهز يا مروان! أسرع وإلا فاتتك الحافلة!»",
+      "لا ينظر بعناية إلى قدميه. يأخذ جوربين من الدرج ويرتديهما في الزاوية المظلمة من غرفته. ثم يلبس حذاءه الأسود ويأخذ حقيبته ويأكل قطعة خبز سريعة عند الباب.",
+      "في الحافلة يجلس مروان بجانب صديقه كريم. الحافلة صاخبة ولا أحد ينظر إلى الأرض. يشعر مروان بالسعادة لأنه يصل إلى المدرسة في الوقت المناسب، ويمشي إلى الصف بابتسامة كبيرة.",
+      "في الصف تقول المعلمة: «من فضلكم اخلعوا أحذيتكم يا أطفال. اليوم سنجلس على السجادة للقصة». يخلع مروان حذاءه الأسود وينظر إلى الأسفل. أحد جوربيه أزرق، والآخر أخضر!",
+      "يراهما كريم أولاً ويبدأ بالضحك. يقول: «يا مروان، انظر إلى قدميك!» وسريعاً ينظر الأطفال حولهما ويضحكون أيضاً. يشعر مروان بوجهه يسخن. يريد أن يختبئ تحت السجادة.",
+      "لكن المعلمة تبتسم بلطف. تقول: «الجميع يخطئون في الصباح». ثم ينظر مروان إلى الجوربين الملونين ويبدأ الضحك معهم. يقول: «أنا أول ولد عنده بحر أزرق وحديقة خضراء على قدميه».",
+      "بعد لحظة يضحك كل الأطفال بسعادة، ولا أحد يضحك عليه. وفي البيت يحكي مروان القصة لأمه. تعانقه وتقول: «الخطأ ليس مشكلة حين نستطيع أن نضحك منه»."
+    ],
+    "dict": [
+      "late|/leɪt/|adj.|متأخر|",
+      "jump|/dʒʌmp/|v.|يقفز|",
+      "wash|/wɑːʃ/|v.|يغسل|",
+      "hurry|/ˈhɜːri/|v.|يسرع|",
+      "bus|/bʌs/|n.|حافلة|",
+      "sock|/sɑːk/|n.|جورب|",
+      "drawer|/drɔːr/|n.|درج|",
+      "corner|/ˈkɔːrnər/|n.|زاوية|",
+      "noisy|/ˈnɔɪzi/|adj.|صاخب|",
+      "carpet|/ˈkɑːrpɪt/|n.|سجادة|",
+      "laugh|/læf/|v.|يضحك|",
+      "hide|/haɪd/|v.|يختبئ|",
+      "colorful|/ˈkʌlərfl/|adj.|ملوّن|",
+      "mistake|/mɪˈsteɪk/|n.|خطأ|",
+      "hug|/hʌɡ/|v.|يعانق|"
+    ]
+  },
+  {
+    "id": "a1-the-new-pencil-case",
+    "title": "The New Pencil Case",
+    "level": "A1",
+    "desc": "قصة عن ياسمين التي تحصل على علبة أقلام جديدة، فتلاحظ أن زميلتها هالة فقدت أقلامها، فتتقاسم معها أقلامها وتتعلم أن العطاء لا ينقص ما نملك.",
+    "poster": {
+      "gradient": [
+        "#ec4899",
+        "#8b5cf6",
+        "#4a044e"
+      ],
+      "accent": "#fbcfe8",
+      "badge": "A1 · المبتدئ",
+      "svg": "<svg viewBox=\"0 0 400 460\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><radialGradient id=\"a1n25\" cx=\"50%\" cy=\"32%\" r=\"50%\"><stop offset=\"0%\" stop-color=\"#f9a8d4\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#f9a8d4\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"400\" height=\"460\" fill=\"url(#a1n25)\"/><rect x=\"90\" y=\"210\" width=\"220\" height=\"90\" rx=\"28\" fill=\"#ec4899\" stroke=\"#9d174d\" stroke-width=\"6\"/><path d=\"M90 250 H310\" stroke=\"#9d174d\" stroke-width=\"5\"/><rect x=\"190\" y=\"238\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#fde047\"/><rect x=\"120\" y=\"108\" width=\"14\" height=\"108\" rx=\"3\" fill=\"#ef4444\" transform=\"rotate(-12 127 162)\"/><rect x=\"160\" y=\"96\" width=\"14\" height=\"116\" rx=\"3\" fill=\"#3b82f6\" transform=\"rotate(-4 167 154)\"/><rect x=\"204\" y=\"92\" width=\"14\" height=\"120\" rx=\"3\" fill=\"#22c55e\" transform=\"rotate(4 211 152)\"/><rect x=\"248\" y=\"100\" width=\"14\" height=\"112\" rx=\"3\" fill=\"#eab308\" transform=\"rotate(12 255 156)\"/><path d=\"M120 330 H280\" stroke=\"#f9a8d4\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M0 392 Q120 370 240 395 T400 386 V460 H0Z\" fill=\"#fff\" opacity=\"0.16\"/></svg>"
+    },
+    "paras": [
+      "Yasmin has a new pencil case. Her uncle gave it to her for her birthday. It is pink with a small golden zip, and it has two pockets inside. Yasmin puts in six colored pencils, a red pen, a sharpener, and a soft eraser.",
+      "On Sunday, she takes it to school and puts it proudly on her desk. Her friends look at it and say, \"How beautiful!\" Yasmin feels happy and a little proud. She opens it slowly so that everyone can see the colors.",
+      "During the first lesson, the teacher says, \"Please draw a picture of your family.\" Yasmin takes her pencils and starts to draw. Next to her, her classmate Hala is looking in her bag again and again. Her face looks worried.",
+      "\"What is wrong, Hala?\" asks Yasmin quietly. Hala answers, \"I cannot find my pencils. I think I left them at home. My mother is at work, and I cannot ask her to bring them.\" Her eyes are full of tears.",
+      "Yasmin looks at her new pencil case. She wants to keep it nice and tidy. But then she looks at Hala's sad face and remembers that her mother always says, \"Kindness is worth more than a beautiful thing.\"",
+      "She opens the pink case and takes out three pencils, the red pen, and the eraser. \"Take these,\" she says with a smile. \"We can use them together.\" Hala wipes her eyes and says, \"Thank you, Yasmin. You are a true friend.\"",
+      "The two girls draw happily, side by side. At the end of the lesson, the teacher looks at both pictures and says, \"Beautiful work.\" On the way home, Yasmin sees that her pencil case is not empty. It is full of something better than pencils."
+    ],
+    "arParas": [
+      "عند ياسمين علبة أقلام جديدة. أعطاها إياها عمها في عيد ميلادها. إنها وردية بسحّاب ذهبي صغير، وفيها جيبان في الداخل. وضعت ياسمين فيها ستة أقلام ملونة وقلماً أحمر وبرّاية وممحاة ناعمة.",
+      "يوم الأحد تأخذها إلى المدرسة وتضعها بفخر على مقعدها. ينظر أصدقاؤها إليها ويقولون: «ما أجملها!» تشعر ياسمين بالسعادة وبشيء من الفخر. وتفتحها ببطء ليرى الجميع الألوان.",
+      "خلال الحصة الأولى تقول المعلمة: «من فضلكم ارسموا صورة لأسرتكم». تأخذ ياسمين أقلامها وتبدأ الرسم. وبجانبها تبحث زميلتها هالة في حقيبتها مراراً وتكراراً. يبدو وجهها قلقاً.",
+      "تسأل ياسمين بهدوء: «ما الأمر يا هالة؟» تجيب هالة: «لا أستطيع أن أجد أقلامي. أظن أنني تركتها في البيت. أمي في العمل ولا أستطيع أن أطلب منها أن تحضرها». عيناها ممتلئتان بالدموع.",
+      "تنظر ياسمين إلى علبة أقلامها الجديدة. تريد أن تبقيها جميلة ومرتبة. لكنها تنظر إلى وجه هالة الحزين وتتذكر أن أمها تقول دائماً: «اللطف أغلى من الشيء الجميل».",
+      "تفتح العلبة الوردية وتخرج ثلاثة أقلام والقلم الأحمر والممحاة. تقول بابتسامة: «خذي هذه. نستطيع أن نستعملها معاً». تمسح هالة عينيها وتقول: «شكراً يا ياسمين. أنت صديقة حقيقية».",
+      "ترسم الفتاتان بسعادة جنباً إلى جنب. وفي نهاية الحصة تنظر المعلمة إلى الصورتين وتقول: «عمل جميل». وفي طريق العودة ترى ياسمين أن علبتها ليست فارغة. إنها مليئة بشيء أفضل من الأقلام."
+    ],
+    "dict": [
+      "pencil case|/ˈpensl keɪs/|n.|علبة أقلام|",
+      "uncle|/ˈʌŋkl/|n.|عم / خال|",
+      "golden|/ˈɡoʊldən/|adj.|ذهبي|",
+      "pocket|/ˈpɑːkɪt/|n.|جيب|",
+      "sharpener|/ˈʃɑːrpənər/|n.|براية|",
+      "eraser|/ɪˈreɪzər/|n.|ممحاة|",
+      "proudly|/ˈpraʊdli/|adv.|بفخر|",
+      "draw|/drɔː/|v.|يرسم|",
+      "worried|/ˈwɜːrid/|adj.|قلق|",
+      "tears|/tɪrz/|n.|دموع|",
+      "tidy|/ˈtaɪdi/|adj.|مرتب|",
+      "kindness|/ˈkaɪndnəs/|n.|لطف|",
+      "wipe|/waɪp/|v.|يمسح|",
+      "together|/təˈɡeðər/|adv.|معاً|",
+      "empty|/ˈempti/|adj.|فارغ|"
+    ]
   }
 ]);
